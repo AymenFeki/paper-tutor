@@ -2,6 +2,21 @@
 
 How well paper-tutor finds relevant papers, refuses off-topic questions and cites its sources. The data lives in this folder: test questions (`questions.yaml`, `out_of_scope.yaml`, `keyword_queries.yaml`), relevance judgments (`judgments.yaml`), retrieval results (`results/`) and faithfulness runs (`faithfulness/`). Back to the [main README](../README.md).
 
+## Held-out test set
+
+The numbers to rely on are in [report/report.md](report/report.md): 190 held-out queries
+(`testset/queries.yaml`), blind relevance labels for the top 5 of both arms
+(`testset/relevance_labels.csv`, LLM-generated, not yet validated by a human), Wilson and
+bootstrap intervals, a paired test of the reranker with its power, scope results and a
+failure taxonomy. How the set was built: [docs/labelling-protocol.md](../docs/labelling-protocol.md).
+`make eval-report` regenerates the report from the files in this folder.
+
+Everything below is the **development set**: the 34 questions on which the reranker, the
+hybrid switch and the thresholds were chosen. Its results describe how those choices were
+made; they overstate how well the choices work on new queries. In particular, the reranker's
+gain below (25/34 → 30/34 pooled hit@5; exact McNemar p = 0.125) shrinks to +1.9 points on
+the test set (bootstrap interval [−3.1, +6.9] points; McNemar p = 0.63).
+
 ## Retrieval
 
 34 test questions (`eval/questions.yaml`): 32 written for one specific paper each (4 per

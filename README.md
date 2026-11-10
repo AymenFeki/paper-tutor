@@ -10,8 +10,8 @@ research papers instead of from the open web. It downloads papers from
 stores them in Postgres with vector embeddings, and answers questions with an LLM
 that must cite the papers it used, or say that the database has nothing relevant. It is
 built the way a company would build an internal AI system over its own documents: a data
-pipeline, a database, an HTTP API, a chat UI, a tool for an AI assistant, an evaluation of
-retrieval quality, and a cloud deployment on Azure.
+pipeline, a database, an HTTP API, a chat UI, a tool for an AI assistant, a statistical
+evaluation of retrieval quality on a held-out test set, and a cloud deployment on Azure.
 The current corpus has 7,186 papers in statistics, econometrics, machine learning, deep
 learning, LLMs and agents, economics, finance and cloud infrastructure: 7,163 from the
 initial download, 20 added by the first weekly refresh and 3 by the first cloud refresh.
@@ -54,7 +54,9 @@ This README is the overview. The details are in these files:
 | File | What it contains |
 |---|---|
 | [docs/features.md](docs/features.md) | Every feature in detail: credibility rules, deduplication, the LLMs and agents area, weekly refresh, automations, retrieval, API endpoints, LLM provider, LangGraph tutor, MCP tool |
-| [eval/README.md](eval/README.md) | Evaluation method, all result tables and caveats |
+| [eval/report/report.md](eval/report/report.md) | The statistical evaluation report on the held-out test set: intervals, paired test, power, failure taxonomy |
+| [docs/labelling-protocol.md](docs/labelling-protocol.md) | How the test set was built and labelled, and the analysis fixed in advance |
+| [eval/README.md](eval/README.md) | Development-set evaluation: method, all result tables and caveats |
 | [docs/data-checks.md](docs/data-checks.md) | Automated data-quality checks (reviews, title-abstract mismatches, area labels, corrupted arXiv records) and what to do about them |
 | [sql/analytics/README.md](sql/analytics/README.md) | SQL analytics over the corpus: composition, impact (FWCI), missing data, trends, top authors and query performance |
 | [docs/deployment.md](docs/deployment.md) | Azure cloud deployment, configuration and secrets, running the API in Docker, using it from Claude Desktop (MCP), and the n8n/Telegram automations |
@@ -130,15 +132,73 @@ settings measured. Full details: [docs/features.md](docs/features.md).
 
 ## Evaluation
 
-34 test questions, 444 pooled relevance judgments (75 by hand), plus 50 out-of-scope and
-keyword queries. Full method, all tables and caveats: [eval/README.md](eval/README.md).
+How good is the retrieval, and how sure are we? A held-out test set of 190 queries (160 in
+scope, 20 per research area, and 30 out of scope) was written and frozen before it was run,
+and every paper in either system's top 5 was labelled for relevance, blind to the system
+that found it (1,210 labels). Method: [docs/labelling-protocol.md](docs/labelling-protocol.md);
+every number below, with more detail: [eval/report/report.md](eval/report/report.md).
 
-| What is measured | Result |
+**All relevance labels are LLM-generated (Claude subagents) and not yet validated by a
+human.**
+
+| What is measured (default settings, reranker on) | Result | 95% interval |
+|---|---|---|
+| Relevant paper in the top 5 (hit@5), in-scope queries | 129/160 = 0.81 | [0.74, 0.86] Wilson |
+| Mean reciprocal rank of the first relevant paper (MRR@5) | 0.65 | [0.58, 0.71] bootstrap |
+| In-scope queries answered instead of refused | 158/160 = 0.99 | [0.96, 1.00] Wilson |
+| Everyday off-topic queries refused | 15/15 | [0.80, 1.00] Wilson |
+| Academic queries outside the eight areas refused | 11/15 = 0.73 | [0.48, 0.89] Wilson |
+
+| Reranker on vs off, same 160 queries | Result |
 |---|---|
-| Retrieval: relevant paper in the top 5 (pooled judgments) | 30/34 with the reranker (25/34 without) |
-| Retrieval: MRR (pooled judgments) | 0.76 with the reranker (0.64 without) |
-| In-scope queries answered, off-topic queries refused | 84/84 (30/30 on held-out queries) |
-| Citations supported by the cited abstract (8B judge) | 31/34 with the reranker (22/30 without; 24/30 before), strict prompt; a hand check finds the judge too lenient |
+| hit@5 without the reranker | 126/160 = 0.79, Wilson [0.72, 0.84] |
+| Queries only the reranker gets right / only vector search gets right | 10 / 7 |
+| Exact McNemar test (primary analysis, fixed in advance) | p = 0.63 |
+| Difference in hit@5 | +0.019, bootstrap [−0.031, +0.069] |
+| Difference in MRR@5 | −0.006, bootstrap [−0.062, +0.051] |
+
+![The reranker's effect on the development set and on the held-out test set](eval/report/reranker_effect.png)
+
+What the numbers say:
+
+- **The retriever finds a relevant paper in the top 5 for about four in five questions**,
+  and the true rate is plausibly anywhere between 74% and 86%.
+- **The reranker's gain did not hold up.** On the 34 development questions it raised hit@5
+  from 25/34 to 30/34, and it was switched on because of that. On held-out queries the
+  difference is +1.9 points with an interval from −3 to +7. The test set had a 99% chance
+  of detecting a gain as large as the one on the development set, so that gain was mostly a
+  product of choosing the setting on a small sample. A small benefit (or harm) of a few
+  points cannot be ruled out; an effect of the size first reported can.
+- **Questions written without seeing a paper are harder**: hit@5 is 46/64 (0.72) for them
+  against 83/96 (0.86) for questions written from a paper's abstract. The earlier test
+  questions were all of the second kind.
+- **The refusal threshold has a gap.** It refuses everyday questions, but answers 4 of 15 academic questions from outside the corpus (Roman history,
+  legal systems, vaccines, diabetes) from papers that are not relevant.
+- **Where retrieval fails** (31 of 160 in-scope queries): 14 misses although a relevant
+  paper is known to be in the corpus, 15 misses where none is known (a gap in the corpus
+  or in retrieval; the labels cannot tell), and 2 questions wrongly refused.
+
+Limits of this evaluation:
+
+- No human has checked the labels yet. One check with a known answer passed: the blind
+  labellers marked all 96 papers that questions were written for as relevant.
+  `scripts/20_label.py` collects human labels, and the report then adds the human-vs-Claude
+  agreement (Cohen's kappa).
+- The queries were written by an LLM, not collected from students.
+- The intervals cover only which queries happened to be drawn, not label errors.
+- Per-area results (20 queries each) are too imprecise to rank the areas.
+
+Reproduce every number and the figure from the files in `eval/` (no database, no LLM;
+bootstrap seed 20261110, 10,000 resamples):
+
+```bash
+make eval-report
+```
+
+The development set (34 questions, on which the settings were chosen), the threshold
+experiments and the citation checks are in [eval/README.md](eval/README.md). The citation
+check on 10 development questions found 31/34 citations supported (Wilson [0.77, 0.97]) with
+an 8B judge that a hand check found too lenient.
 
 ### LangSmith experiments and tracing
 
@@ -153,6 +213,8 @@ uv run python scripts/17_langsmith_eval.py answers     # full tutor on 10 questi
 
 The dataset is synced from `eval/questions.yaml` and the pooled judgments on every run
 (idempotent). The retrieval experiments run only the retriever and score its top 5:
+
+On the 34 development questions:
 
 | Experiment | hit@5 (pooled) | MRR@5 |
 |---|---|---|
@@ -206,8 +268,10 @@ All `make` targets, running the API in Docker, MCP setup and the automations:
 
 The most important ones; the full list is in [docs/limitations.md](docs/limitations.md).
 
-- **Most relevance judgments come from an LLM.** 75 of 444 are human; a hand-checked
-  sample agreed 19/20 with the LLM labels, but the set is still small (34 questions).
+- **Relevance labels come from an LLM.** The 1,210 labels of the test set are not yet
+  validated by a human; of the 444 development-set judgments, 75 are human.
+- **The reranker is on by default without evidence that it helps**: on held-out queries
+  its effect on hit@5 is +1.9 points, with an interval from −3 to +7.
 - **Citations from the 8B model are not always faithful**, even with the strict prompt,
   and the faithfulness check uses the same 8B model as judge
   ([#7](https://github.com/AymenFeki/paper-tutor/issues/7)).

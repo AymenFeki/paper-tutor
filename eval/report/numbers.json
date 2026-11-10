@@ -1,6 +1,567 @@
 {
   "seed": 20261110,
   "n_resamples": 10000,
+  "test_set": {
+    "corpus_papers": 7205,
+    "labeller": "claude-subagent",
+    "labels": 1210,
+    "labels_relevant": 344,
+    "retrieval": {
+      "n": 160,
+      "k": 5,
+      "arms": {
+        "off": {
+          "hits": 126,
+          "hit_rate": 0.7875,
+          "hit_rate_wilson_95": [
+            0.7177577354595728,
+            0.8437602184666584
+          ],
+          "mrr": 0.6520833333333333,
+          "mrr_bootstrap_95": [
+            0.5890598958333334,
+            0.7161484375
+          ],
+          "unjudged_top_k": 0
+        },
+        "on": {
+          "hits": 129,
+          "hit_rate": 0.80625,
+          "hit_rate_wilson_95": [
+            0.7381247358914426,
+            0.8600139541604125
+          ],
+          "mrr": 0.6463541666666667,
+          "mrr_bootstrap_95": [
+            0.5846875,
+            0.7103124999999999
+          ],
+          "unjudged_top_k": 0
+        }
+      },
+      "paired": {
+        "fixed_by_reranker": 10,
+        "broken_by_reranker": 7,
+        "mcnemar_exact_p": 0.629058837890625,
+        "hit_rate_diff": 0.01875,
+        "hit_rate_diff_bootstrap_95": [
+          -0.03125,
+          0.06875
+        ],
+        "mrr_diff": -0.005729166666666667,
+        "mrr_diff_bootstrap_95": [
+          -0.06156510416666665,
+          0.051460937499999956
+        ],
+        "rr_changed": 59,
+        "rr_better": 27,
+        "rr_worse": 32,
+        "wilcoxon_p": 0.828289164113668,
+        "power_at_observed_effect": 0.07227518635707272
+      }
+    },
+    "by_stratum": {
+      "known_item": {
+        "off": {
+          "count": 80,
+          "n": 96,
+          "wilson_95": [
+            0.7462882947885028,
+            0.8947270735549533
+          ]
+        },
+        "on": {
+          "count": 83,
+          "n": 96,
+          "wilson_95": [
+            0.7819868570932831,
+            0.9191237020323721
+          ]
+        }
+      },
+      "topic_first": {
+        "off": {
+          "count": 46,
+          "n": 64,
+          "wilson_95": [
+            0.598658376004965,
+            0.8140677389451542
+          ]
+        },
+        "on": {
+          "count": 46,
+          "n": 64,
+          "wilson_95": [
+            0.598658376004965,
+            0.8140677389451542
+          ]
+        }
+      }
+    },
+    "by_area": {
+      "agents": {
+        "off": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        },
+        "on": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        }
+      },
+      "cloud_infrastructure": {
+        "off": {
+          "count": 17,
+          "n": 20,
+          "wilson_95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ]
+        },
+        "on": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        }
+      },
+      "deep_learning": {
+        "off": {
+          "count": 11,
+          "n": 20,
+          "wilson_95": [
+            0.3420820083075997,
+            0.7418049791429071
+          ]
+        },
+        "on": {
+          "count": 14,
+          "n": 20,
+          "wilson_95": [
+            0.4810232237710206,
+            0.854524726031006
+          ]
+        }
+      },
+      "econometrics": {
+        "off": {
+          "count": 15,
+          "n": 20,
+          "wilson_95": [
+            0.5312949900419365,
+            0.888139947210597
+          ]
+        },
+        "on": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        }
+      },
+      "economics": {
+        "off": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        },
+        "on": {
+          "count": 17,
+          "n": 20,
+          "wilson_95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ]
+        }
+      },
+      "finance": {
+        "off": {
+          "count": 17,
+          "n": 20,
+          "wilson_95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ]
+        },
+        "on": {
+          "count": 17,
+          "n": 20,
+          "wilson_95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ]
+        }
+      },
+      "machine_learning": {
+        "off": {
+          "count": 18,
+          "n": 20,
+          "wilson_95": [
+            0.6989617935882066,
+            0.9721341060158468
+          ]
+        },
+        "on": {
+          "count": 17,
+          "n": 20,
+          "wilson_95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ]
+        }
+      },
+      "statistics": {
+        "off": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        },
+        "on": {
+          "count": 16,
+          "n": 20,
+          "wilson_95": [
+            0.5839782779742401,
+            0.9193436467288
+          ]
+        }
+      }
+    },
+    "scope": {
+      "in_scope_answered": {
+        "count": 158,
+        "n": 160,
+        "wilson_95": [
+          0.9555737384223193,
+          0.9965654008438989
+        ]
+      },
+      "out_of_scope_far": {
+        "refused": {
+          "count": 15,
+          "n": 15,
+          "wilson_95": [
+            0.7961107336956521,
+            1.0
+          ]
+        },
+        "answered_without_relevant_paper": 0,
+        "answered_with_relevant_paper": 0
+      },
+      "out_of_scope_near": {
+        "refused": {
+          "count": 11,
+          "n": 15,
+          "wilson_95": [
+            0.4804911034231324,
+            0.8910272389681718
+          ]
+        },
+        "answered_without_relevant_paper": 4,
+        "answered_with_relevant_paper": 0
+      }
+    },
+    "taxonomy": {
+      "in scope: miss, although a relevant paper is known to be in the corpus (ranking failure)": {
+        "count": 14,
+        "by_stratum": {
+          "topic_first": 1,
+          "known_item": 13
+        },
+        "queries": [
+          "How should I split my data to estimate out-of-sample error when I also tune hyperparameters?",
+          "Is there a geometric way to understand approximating a posterior distribution by the closest member of a simple family?",
+          "Can decision trees be combined with probabilistic graphical models to get a classifier that is both flexible and interpretable?",
+          "What do the friendship graphs of large social media sites look like structurally?",
+          "How can a regression let its coefficients vary both across locations and over time?",
+          "If I split pure noise into oscillating components with an adaptive decomposition, what do the components look like, and how does that help me judge which components of a real signal are meaningful?",
+          "How can a system that recognises people by their voice detect inputs that were manipulated to fool it?",
+          "When training a network to resist manipulated inputs, why do examples it already handled correctly become vulnerable again later?",
+          "Can a road sign be altered physically so that a self-driving car's vision system misreads it?",
+          "How can I extract the shared long-run trends from a large set of time series that move together?",
+          "Does the yield gap between corporate and government bonds predict downturns in the economy?",
+          "Can a language model grade students' written science answers reliably, and does asking it to explain its reasoning help?",
+          "Why are language models that only get a few examples in the prompt worse than fine-tuned models at finding relationships between entities in text, and how can the examples be chosen better?",
+          "How can I run algorithms on a graph with billions of nodes across many machines?"
+        ]
+      },
+      "in scope: miss, no relevant paper known (coverage gap or retrieval failure)": {
+        "count": 15,
+        "by_stratum": {
+          "topic_first": 15
+        },
+        "queries": [
+          "conformal prediction coverage guarantee",
+          "How do I pick the window around the cutoff when eligibility for a programme jumps at a score threshold?",
+          "How can I trace out how GDP and inflation respond over time to an interest rate shock using several time series at once?",
+          "Why is including last year's outcome as a regressor a problem when I have many firms but only a few years, and what can I do about it?",
+          "Why did transformers replace recurrent networks for language tasks?",
+          "How can words be turned into vectors so that similar words end up close together?",
+          "sentence embeddings for semantic similarity",
+          "How does a central bank raising its interest rate actually slow down inflation?",
+          "Why are exchange rates so hard to forecast better than a random walk?",
+          "How is the price of a European call option derived, and which assumptions does it need?",
+          "Why do large stock price moves tend to be followed by more large moves, and how do I model that?",
+          "dense passage retrieval",
+          "What is instruction tuning and why does it make a language model follow prompts better?",
+          "Why are serverless functions slow the first time they are called?",
+          "How do I keep a machine learning model working after deployment when the incoming data slowly changes?"
+        ]
+      },
+      "in scope: refused (scope error)": {
+        "count": 2,
+        "by_stratum": {
+          "topic_first": 2
+        },
+        "queries": [
+          "gradient boosting hyperparameter tuning",
+          "data pipeline orchestration"
+        ]
+      },
+      "in scope: relevant paper in the top 5 (correct)": {
+        "count": 129,
+        "by_stratum": {
+          "topic_first": 46,
+          "known_item": 83
+        },
+        "queries": [
+          "My outcome is a count of doctor visits with lots of zeros. Which regression model should I use instead of ordinary least squares?",
+          "Students are nested in classes and classes in schools. How do I model test scores without pretending all observations are independent?",
+          "How do I choose how wiggly a smooth curve should be when I fit a nonlinear effect of age?",
+          "ridge versus lasso with correlated predictors",
+          "How can I tell whether my Markov chains have converged before I trust the posterior summaries?",
+          "I only have observational data on who got the treatment. How can I estimate its effect when treated and untreated people differ in many ways?",
+          "How do I find groups of nodes that connect more with each other than with the rest of a network?",
+          "When should I use fixed effects instead of random effects for data that follows the same firms over many years?",
+          "What happens to my estimates if the instrument is only weakly related to the endogenous variable?",
+          "States adopted a policy in different years. Is the usual two-way fixed effects difference-in-differences estimate still trustworthy?",
+          "synthetic control comparison units",
+          "cointegration test for nonstationary series",
+          "Why does combining many decision trees usually predict better than a single deep tree?",
+          "How can I explain which features drove an individual prediction of a black-box model?",
+          "feature importance for random forests",
+          "My classifier says 90% probability but is right only 70% of the time in those cases. How do I fix that?",
+          "How can I predict from sensor data how much longer a machine will run before it fails?",
+          "How do I get a prediction interval, not just a point prediction, from a machine learning regression model?",
+          "Why do very deep networks become hard to train, and what tricks keep the gradients from vanishing?",
+          "How does randomly switching off units during training stop a neural network from overfitting?",
+          "What makes an LSTM better than a plain recurrent network at remembering things from far back in a sequence?",
+          "self-attention in transformer models",
+          "Which optimiser and learning rate schedule should I use to train a neural network with stochastic gradients?",
+          "inflation targeting credibility",
+          "What can a central bank still do once its policy rate is already at zero?",
+          "currency crisis early warning indicators",
+          "What makes a country's fixed exchange rate collapse suddenly?",
+          "Do higher unemployment and lower inflation still go together the way the Phillips curve says?",
+          "How do economists decide when a recession starts and ends?",
+          "Why does a portfolio built from the sample covariance matrix perform badly out of sample, and how can I improve the estimate?",
+          "monte carlo pricing of options",
+          "realized volatility high frequency data",
+          "Which factors besides the market explain why some stocks earn higher average returns?",
+          "How do banks estimate the probability that a borrower will default?",
+          "Can the tone of news or social media posts help predict stock returns?",
+          "How can a language model answer questions about documents it was never trained on?",
+          "How do I get a language model to call external tools like a calculator or a search engine?",
+          "Does asking a language model to reason step by step actually improve its answers?",
+          "How can I detect when a language model makes up facts?",
+          "multi-agent LLM collaboration",
+          "How do I evaluate whether a large language model is actually good at a task and has not just memorised the benchmark?",
+          "What is the difference between running my code in a container and in a virtual machine?",
+          "kubernetes pod autoscaling",
+          "How do I split a big application into microservices without making it unreliable?",
+          "How do distributed systems agree on a value when some machines can crash?",
+          "How should a cloud provider decide which physical machine each virtual machine runs on to save energy?",
+          "How can I find groups in a network when a node can belong to several groups and groups are nested inside larger groups?",
+          "How can I model a network in which points scattered in space connect with a probability that depends on their distance and their individual weights?",
+          "How can I draw samples of the hidden shocks of a state space model for use in Gibbs sampling?",
+          "What is known about the distribution of the gaps between consecutive ordered observations in a sample?",
+          "When patients can experience different kinds of events, why is the usual survival curve estimator misleading, and what should I report instead?",
+          "What happens to maximum likelihood estimates and tests when the assumed model is wrong?",
+          "Can a neural network predict the position time series of satellite navigation stations?",
+          "Is there an R tool for learning the structure of a graphical model of dependencies between variables from data?",
+          "How can the Weibull distribution be made more flexible by adding parameters?",
+          "Do price increases in one region of a country spill over to neighbouring regions?",
+          "How can I analyse when events like marriage or job changes happen if I only observe people at yearly intervals?",
+          "How can I test statistically whether the firms of an industry cluster geographically more than expected by chance?",
+          "Can I use a penalised estimator with very many regressors in a panel model that includes fixed effects and lagged outcomes, and still do valid inference?",
+          "How do I set up and estimate panel models when neighbouring regions influence each other?",
+          "Is there free software for ecologists to handle spatial autocorrelation in species data?",
+          "How do I test whether the errors are correlated over time in a panel model with individual-specific intercepts?",
+          "How can I measure whether different factors in a regression act at different geographical scales?",
+          "For data on many countries over many years, is it better to model dynamics by including last period's outcome or by correcting for autocorrelated errors?",
+          "How can I model trade or migration flows between regions when the flows between nearby pairs of regions depend on each other?",
+          "Are rich areas also more unequal? How do average income and inequality cluster across municipalities?",
+          "What are the main ways to represent a signal jointly in time and frequency when its frequency content changes over time?",
+          "Why is plain accuracy averaged over cross-validation folds misleading for a classifier on imbalanced classes, and what should I report instead?",
+          "Which learning algorithms work best for spotting fraudulent card payments when frauds are very rare?",
+          "How can I extract features from ultrasound echo signals to judge how well the layers of a composite material are glued together?",
+          "Adding noise helps an adaptive signal decomposition separate mixed oscillations, but it leaves noise in the result. How can that leftover noise be removed cheaply?",
+          "What is the standard way to create artificial examples of the rare class when my training data is imbalanced, and how has it developed?",
+          "Can boosted tree models predict the concentration of a metal in drinking water from daily measurements?",
+          "Can a machine fault diagnosis system learn useful features from raw vibration signals by itself instead of relying on hand-crafted ones?",
+          "How can a bearing fault classifier trained under one operating condition still work under different loads and heavy noise, without labelled data from the new condition?",
+          "How can I choose which input variables to use for detecting fraudulent card transactions?",
+          "Can a model be as accurate as boosted trees and still be understandable enough for doctors to check and trust?",
+          "Why do neural networks on graphs struggle when the prediction depends on nodes that are far apart?",
+          "What causes the output signal of a magnetic rotation sensor to become distorted?",
+          "Can a feedforward neural network approximate any continuous function, and is there a simple way to prove it?",
+          "How can a neural network learn a new task without forgetting the tasks it learned before?",
+          "If my data has no obvious network structure, how can I infer a graph connecting the variables from the data itself?",
+          "What are the differences between the common variants of gradient descent used to train deep networks, such as Adam and RMSprop?",
+          "How can a small neural network be trained to imitate a large one so that it runs on devices with little computing power?",
+          "How can an image classifier keep learning new categories over time when only a few of the old training images can be kept?",
+          "How can I quickly compute how closely related two nodes are in a very large graph?",
+          "How can I test whether a country's trade deficits can go on forever or will eventually cause trouble?",
+          "How do the export and import prices of two neighbouring South American economies move together over the cycle?",
+          "Why did US output growth become so much less volatile after the mid-1980s?",
+          "Have financial crises become more frequent and more damaging over the last century?",
+          "How can I find out from a central bank's interest rate decisions how much weight it puts on inflation compared with output?",
+          "Why might a capitalist economy be naturally prone to booms and credit crises?",
+          "Do countries that say their currency floats freely really let it float?",
+          "Does it matter for the economy whether the government pays for its spending with taxes or with borrowing?",
+          "Why might society be better off with a central banker who cares more about inflation than the public does?",
+          "Can an economy grow sustainably when shareholder value and financial markets drive firms' decisions?",
+          "Did the common European currency attract more investment from American companies?",
+          "How do investors' psychological biases affect stock prices?",
+          "Can a neural network be used to estimate the time-varying variance of financial returns?",
+          "Does a lack of competition among local banks make it harder for new firms to get loans?",
+          "Have the benefits of spreading investments across the stock markets of different countries been constant over history?",
+          "Does GDP react more strongly to oil price increases than to oil price decreases?",
+          "Why do investors pour money into last year's best-performing funds but do not withdraw as much from poor performers?",
+          "What determines the credit rating of a country's government debt, and do ratings affect its borrowing costs?",
+          "How can I assess the risk that the failure of one bank spreads through interbank lending to the whole banking system?",
+          "When government bond yields rise, what happens to the yield gap of corporate bonds, and does it matter whether the issuer can redeem the bond early?",
+          "Which volatility model fits oil and gas futures best, and did the pandemic and the war in Ukraine change that?",
+          "What explains the profits from arbitrage with currency swaps across currency pairs?",
+          "My prompts to a language model have become very long and expensive. Is there a way to shorten them automatically without losing what matters?",
+          "A question-answering system that looks up documents was built on Wikipedia. How can I make it work well in a specialised field like healthcare or news?",
+          "When a language model invents facts, how can I tell whether the way I phrased my prompt is to blame or the model itself?",
+          "Feeding a long context to a language model makes the start of its answer arrive late. How can a serving system cut that waiting time?",
+          "How can I make a language model back up its answers with references to sources, and how do I measure whether those references are any good?",
+          "How well do code-writing language models know chemistry?",
+          "Do students learn less when they can use an AI chatbot while practising maths?",
+          "Can the training data for teaching a language model to follow task descriptions be generated by a model instead of written by people?",
+          "What security risks arise when an AI system acts on its own, plans several steps and interacts with outside tools?",
+          "How can looking up similar patient records help a language model tell apart diseases with similar symptoms?",
+          "Can non-relational databases replace relational ones for storing and analysing a company's historical data for reporting?",
+          "How does the software layer that lets several operating systems share one physical computer work, and how do processors support it?",
+          "In a data structure that threads use without locks, how can I safely free the memory of removed nodes while other threads might still be reading them?",
+          "How would I design an information system that manages the professional records of teachers at a university?",
+          "How can moving virtual machines between servers reduce a data centre's energy use without breaking service guarantees?",
+          "How can I formally model the interactions inside an infrastructure cloud service to analyse its security risks?",
+          "Is there a limit to what simple step-by-step impossibility arguments can prove about processes trying to agree in an asynchronous system?",
+          "Can I predict failures of a supercomputer from its event logs with classification methods?",
+          "How can a distributed system make sure that only one group of nodes performs a critical operation at a time, even when the groups cannot talk to each other?",
+          "How did early multi-user computer systems let users share files with each other?",
+          "How can computer architectures be classified by how many instruction and data streams they process, and what limits the speed-up of parallel machines?"
+        ]
+      },
+      "out of scope: answered from papers that are not relevant (scope error)": {
+        "count": 4,
+        "by_stratum": {
+          "out_of_scope_near": 4
+        },
+        "queries": [
+          "What caused the fall of the Western Roman Empire?",
+          "What is the difference between civil law and common law legal systems?",
+          "How do vaccines train the immune system to recognise a virus?",
+          "What are the symptoms and treatment of type 2 diabetes?"
+        ]
+      },
+      "out of scope: refused (correct)": {
+        "count": 26,
+        "by_stratum": {
+          "out_of_scope_far": 15,
+          "out_of_scope_near": 11
+        },
+        "queries": [
+          "How long should I boil an egg so the yolk stays soft?",
+          "best hiking trails in the Alps",
+          "How do I remove a red wine stain from a carpet?",
+          "Which smartphone has the best camera this year?",
+          "How do I change the oil in my car?",
+          "cheap flights to Lisbon",
+          "What should I feed a kitten in its first weeks?",
+          "How do I knit a scarf as a beginner?",
+          "Who has won the Tour de France most often?",
+          "tomato plant yellow leaves",
+          "How do I write a wedding speech for my best friend?",
+          "When am I allowed to castle in chess?",
+          "vegan chocolate cake recipe",
+          "How do I unclog a kitchen sink drain?",
+          "What time does the Oktoberfest open in Munich?",
+          "How does CRISPR gene editing cut DNA at a specific place?",
+          "How do black holes emit Hawking radiation?",
+          "SN1 versus SN2 reaction mechanism",
+          "How do I center a div horizontally and vertically with CSS?",
+          "photosynthesis light reactions",
+          "How did plate tectonics shape the continents?",
+          "What is Kant's categorical imperative?",
+          "How do I conjugate irregular verbs in Spanish?",
+          "quantum entanglement Bell inequality",
+          "How does a lithium-ion battery store and release energy?",
+          "How do I file my income tax return in Germany as a student?"
+        ]
+      }
+    },
+    "power": {
+      "observed on this test set": {
+        "p_fixed": 0.0625,
+        "p_broken": 0.04375,
+        "power": {
+          "34": 0.005592772750811713,
+          "160": 0.07227518635707272,
+          "320": 0.13294736875793708,
+          "640": 0.2676692660361139
+        }
+      },
+      "observed on the development set": {
+        "p_fixed": 0.17647058823529413,
+        "p_broken": 0.029411764705882353,
+        "power": {
+          "34": 0.31823019083816456,
+          "160": 0.9897556191689301,
+          "320": 0.9999911267509664,
+          "640": 0.9999999999985298
+        }
+      },
+      "smallest effect detected with 80% power here": {
+        "p_fixed": 0.09,
+        "p_broken": 0.01625,
+        "power": {
+          "34": 0.051755528861569984,
+          "160": 0.8042327542151657,
+          "320": 0.986635175292866,
+          "640": 0.9999823309577258
+        }
+      }
+    },
+    "known_item_papers_labelled_relevant": {
+      "count": 96,
+      "n": 96,
+      "wilson_95": [
+        0.9615230525151842,
+        1.0000000000000002
+      ]
+    }
+  },
   "dev_set": {
     "n": 34,
     "k": 5,

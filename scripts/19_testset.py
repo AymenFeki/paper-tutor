@@ -2,13 +2,17 @@
 
     uv run python scripts/19_testset.py sample     # draw the known-item papers (needs the database)
     uv run python scripts/19_testset.py run        # retrieve for every query, reranker off and on
+    uv run python scripts/19_testset.py batches    # blind batches of (question, paper) items to label
+    uv run python scripts/19_testset.py collect    # labelled batches -> eval/testset/relevance_labels.csv
 
 sample writes data/testset/sample.json (not in git): 16 papers per area in random order, for
 writing the known-item questions. run writes eval/testset/runs/rerank-{off,on}.json (the top 5
 of each query) and eval/testset/papers.json (title, year, venue and abstract of every paper to
-label). Nothing here calls an LLM.
+label). batches and collect prepare and gather the work of the LLM labellers (Claude subagents,
+started by hand, one per batch file in data/testset/batches/); nothing here calls an LLM.
 """
 
+import csv
 import json
 import random
 import sys
@@ -19,12 +23,15 @@ import yaml
 from paper_tutor.corpus import load_config
 from paper_tutor.db import connect
 from paper_tutor.embed import active_model, load_model
+from paper_tutor.evaluation import label_items
 from paper_tutor.rag import build_retriever
 
 SEED = 20261110
 PER_AREA = 16  # drawn per area; the first 12 usable ones get a question
 K = 5
+BATCH_SIZE = 45
 TESTSET = Path("eval/testset")
+WORK = Path("data/testset")  # not in git: the sample, the blind batches and their key
 
 PAPERS_BY_AREA = """
     SELECT p.id, p.title, p.year, p.venue, p.abstract, t.area
@@ -86,8 +93,64 @@ def run():
     print(f"{len(papers)} papers to label written to {TESTSET / 'papers.json'}")
 
 
+def load_items():
+    """Every (query, paper) pair that needs a relevance label."""
+    queries = yaml.safe_load((TESTSET / "queries.yaml").read_text())
+    runs = [json.loads((TESTSET / "runs" / f"rerank-{arm}.json").read_text()) for arm in ("off", "on")]
+    return queries, label_items(queries, runs)
+
+
+def batches():
+    """Shuffle the items and deal them into batch files that show one question and one paper per item.
+
+    An item carries only a random id, the question and the paper: not the arm, rank or score, and
+    not whether the question was written for this paper. Dealing the items in turn, query after
+    query, puts the papers of one query into different batches.
+    """
+    queries, items = load_items()
+    question = {q["id"]: q["query"] for q in queries}
+    papers = json.loads((TESTSET / "papers.json").read_text())
+    rng = random.Random(SEED)
+    item_ids = rng.sample(range(10**6), len(items))  # random ids, so an id says nothing about the query
+    n_batches = -(-len(items) // BATCH_SIZE)
+    dealt = [[] for _ in range(n_batches)]
+    key = {}
+    for i, ((query_id, paper_id), number) in enumerate(zip(items, item_ids)):
+        item_id = f"item-{number:06d}"
+        key[item_id] = {"query_id": query_id, "paper_id": paper_id}
+        dealt[i % n_batches].append({"item_id": item_id, "question": question[query_id], **papers[paper_id]})
+    (WORK / "batches").mkdir(parents=True, exist_ok=True)
+    for number, batch in enumerate(dealt, start=1):
+        rng.shuffle(batch)
+        (WORK / "batches" / f"batch_{number:02d}.json").write_text(json.dumps(batch, indent=1, ensure_ascii=False))
+    (WORK / "label_key.json").write_text(json.dumps(key, indent=1))
+    print(f"{len(items)} items in {n_batches} batches in {WORK / 'batches'}; key in {WORK / 'label_key.json'}")
+
+
+def collect():
+    """Check that every item has exactly one label and write eval/testset/relevance_labels.csv."""
+    key = json.loads((WORK / "label_key.json").read_text())
+    rows = {}
+    for path in sorted((WORK / "labels").glob("batch_*.json")):
+        for label in json.loads(path.read_text()):
+            item = key[label["item_id"]]
+            if label["item_id"] in rows or not isinstance(label["relevant"], bool):
+                raise SystemExit(f"{path}: duplicate or invalid label for {label['item_id']}")
+            rows[label["item_id"]] = {**item, "relevant": int(label["relevant"]), "labeller": "claude-subagent",
+                                      "reason": " ".join(label["reason"].split())}
+    missing = sorted(set(key) - set(rows))
+    if missing:
+        raise SystemExit(f"{len(missing)} of {len(key)} items have no label yet, e.g. {missing[:3]}")
+    with open(TESTSET / "relevance_labels.csv", "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=["query_id", "paper_id", "relevant", "labeller", "reason"])
+        writer.writeheader()
+        writer.writerows(sorted(rows.values(), key=lambda row: (row["query_id"], row["paper_id"])))
+    print(f"{len(rows)} labels ({sum(row['relevant'] for row in rows.values())} relevant) "
+          f"written to {TESTSET / 'relevance_labels.csv'}")
+
+
 if __name__ == "__main__":
-    commands = {"sample": sample, "run": run}
+    commands = {"sample": sample, "run": run, "batches": batches, "collect": collect}
     if len(sys.argv) != 2 or sys.argv[1] not in commands:
         raise SystemExit(f"Usage: 19_testset.py {' | '.join(commands)}")
     commands[sys.argv[1]]()

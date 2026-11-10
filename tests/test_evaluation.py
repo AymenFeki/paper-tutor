@@ -7,6 +7,7 @@ from paper_tutor.evaluation import (
     citations,
     first_relevant_rank,
     judgment_yaml,
+    label_items,
     metrics,
     pooled_relevant,
     split_sentences,
@@ -209,3 +210,23 @@ def test_judgment_yaml_round_trip():
     assert yaml.safe_load(text) == [{"question": "How should I choose a prior?", "paper_id": "W2008640468",
                                      "relevant": True, "judge": "human"}]
     assert text.startswith("- question:") and text.endswith("\n")
+
+
+# label_items
+
+
+def test_label_items_pools_both_runs_and_adds_the_seed_paper():
+    queries = [{"id": "k1", "seed_paper": "S"}, {"id": "t1"}, {"id": "o1"}]
+    off = {"queries": [{"id": "k1", "retrieved": [{"id": "B"}, {"id": "A"}]},
+                       {"id": "t1", "retrieved": [{"id": "C"}]}, {"id": "o1", "retrieved": []}]}
+    on = {"queries": [{"id": "k1", "retrieved": [{"id": "A"}, {"id": "D"}]},
+                      {"id": "t1", "retrieved": [{"id": "C"}]}, {"id": "o1", "retrieved": []}]}
+    assert label_items(queries, [off, on]) == [
+        ("k1", "A"), ("k1", "B"), ("k1", "D"), ("k1", "S"), ("t1", "C"),
+    ]
+
+
+def test_label_items_only_looks_at_the_top_depth():
+    queries = [{"id": "t1"}]
+    run = {"queries": [{"id": "t1", "retrieved": [{"id": "A"}, {"id": "B"}, {"id": "C"}]}]}
+    assert label_items(queries, [run], depth=2) == [("t1", "A"), ("t1", "B")]

@@ -120,3 +120,18 @@ def judgment_yaml(question, paper_id, relevant):
     """One human judgment as YAML text, ready to append to eval/judgments.yaml."""
     entry = {"question": question, "paper_id": paper_id, "relevant": relevant, "judge": "human"}
     return yaml.safe_dump([entry], sort_keys=False, allow_unicode=True, width=1000)
+
+
+def label_items(queries, runs, depth=5):
+    """(query id, paper id) pairs of the test set that need a relevance label, in a fixed order.
+
+    queries: the list in eval/testset/queries.yaml; runs: the run dictionaries of both arms
+    (eval/testset/runs/). For every query: the top `depth` papers of every run, pooled, plus the
+    paper a known-item question was written for. Sorted by paper id inside a query, so the order
+    does not reveal which arm found a paper or at which rank.
+    """
+    pools = {q["id"]: {q["seed_paper"]} if q.get("seed_paper") else set() for q in queries}
+    for run in runs:
+        for result in run["queries"]:
+            pools[result["id"]].update(paper["id"] for paper in result["retrieved"][:depth])
+    return [(query_id, paper_id) for query_id, pool in pools.items() for paper_id in sorted(pool)]

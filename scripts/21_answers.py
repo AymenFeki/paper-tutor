@@ -43,7 +43,8 @@ from paper_tutor.tutor import build_tutor
 SEED = 20261110
 PER_AREA = {"known_item": 7, "topic_first": 5}
 PAUSE = 35  # seconds between queries: two calls of about 2,200 tokens each stay under 8,000 per minute
-JUDGE_MAX_TOKENS = 200  # the verdict is short; without a cap Groq may reserve more output than allowed
+JUDGE_MAX_TOKENS = 400  # room for three sentences and the verdict; without a cap Groq may reserve more
+# output than its limit allows (200 was too little: a long reasoning got cut off before the verdict)
 RETRY = {"retry_if_exception_type": (RateLimitError,), "stop_after_attempt": 6,
          "exponential_jitter_params": {"initial": 10, "max": 60}}
 TESTSET = Path("eval/testset")
@@ -83,9 +84,12 @@ def run():
         answer = {"id": q["id"], "answer": result["messages"][-1].content,
                   "paper_ids": [p["id"] for p in result["papers"]], "context": format_context(result["papers"])}
         if result["papers"]:  # no papers = the tutor refused; nothing to judge
-            verdict = parse_verdict(judge.invoke(
-                {"question": q["query"], "context": answer["context"], "answer": answer["answer"]}))
-            answer["groq_grounded"], answer["groq_reasoning"] = verdict["is_grounded"], verdict["reasoning"]
+            reply = judge.invoke({"question": q["query"], "context": answer["context"], "answer": answer["answer"]})
+            try:
+                verdict = parse_verdict(reply)
+                answer["groq_grounded"], answer["groq_reasoning"] = verdict["is_grounded"], verdict["reasoning"]
+            except ValueError:  # a reply without a verdict: keep the answer, count it as not judged
+                answer["groq_grounded"], answer["groq_reasoning"] = None, reply
         results["answers"].append(answer)
         OUT.write_text(json.dumps(results, indent=1, ensure_ascii=False) + "\n")
         print(f"[{len(done) + i}/{len(done) + len(todo)}] grounded={answer.get('groq_grounded')}: {q['query'][:70]}",

@@ -194,7 +194,8 @@ def answer_numbers(rows):
     if not (TESTSET / "answers.json").exists() or not (TESTSET / "answer_labels.csv").exists():
         return None
     run = json.loads((TESTSET / "answers.json").read_text())
-    verdicts = {"groq-judge": {a["id"]: a["groq_grounded"] for a in run["answers"] if a["paper_ids"]}}
+    verdicts = {"groq-judge": {a["id"]: a["groq_grounded"] for a in run["answers"]
+                              if a["paper_ids"] and a["groq_grounded"] is not None}}
     reasons = {"groq-judge": {a["id"]: a.get("groq_reasoning", "") for a in run["answers"]}}
     with open(TESTSET / "answer_labels.csv", newline="") as f:
         for row in csv.DictReader(f):

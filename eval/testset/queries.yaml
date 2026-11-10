@@ -1,0 +1,445 @@
+# Retrieval test set (held out): see docs/labelling-protocol.md for how it was built.
+# stratum: known_item (written for one sampled paper), topic_first (written from a syllabus
+# learn item without reading any abstract), out_of_scope_far / out_of_scope_near.
+# Queries are never changed or removed after the first retrieval run.
+
+- id: t-stat-01
+  query: My outcome is a count of doctor visits with lots of zeros. Which regression model should I use instead of ordinary least squares?
+  area: statistics
+  stratum: topic_first
+  learn: Regression and generalised linear models
+- id: t-stat-02
+  query: Students are nested in classes and classes in schools. How do I model test scores without pretending all observations are independent?
+  area: statistics
+  stratum: topic_first
+  learn: Mixed and multilevel models
+- id: t-stat-03
+  query: How do I choose how wiggly a smooth curve should be when I fit a nonlinear effect of age?
+  area: statistics
+  stratum: topic_first
+  learn: Additive models and splines
+- id: t-stat-04
+  query: ridge versus lasso with correlated predictors
+  area: statistics
+  stratum: topic_first
+  learn: Regularisation and variable selection
+- id: t-stat-05
+  query: How can I tell whether my Markov chains have converged before I trust the posterior summaries?
+  area: statistics
+  stratum: topic_first
+  learn: MCMC and computational methods
+- id: t-stat-06
+  query: I only have observational data on who got the treatment. How can I estimate its effect when treated and untreated people differ in many ways?
+  area: statistics
+  stratum: topic_first
+  learn: Causal inference
+- id: t-stat-07
+  query: conformal prediction coverage guarantee
+  area: statistics
+  stratum: topic_first
+  learn: Resampling and uncertainty
+- id: t-stat-08
+  query: How do I find groups of nodes that connect more with each other than with the rest of a network?
+  area: statistics
+  stratum: topic_first
+  learn: Network analysis
+- id: t-ecmt-01
+  query: When should I use fixed effects instead of random effects for data that follows the same firms over many years?
+  area: econometrics
+  stratum: topic_first
+  learn: Panel data methods
+- id: t-ecmt-02
+  query: What happens to my estimates if the instrument is only weakly related to the endogenous variable?
+  area: econometrics
+  stratum: topic_first
+  learn: Instrumental variables and identification
+- id: t-ecmt-03
+  query: States adopted a policy in different years. Is the usual two-way fixed effects difference-in-differences estimate still trustworthy?
+  area: econometrics
+  stratum: topic_first
+  learn: Difference in differences and event studies
+- id: t-ecmt-04
+  query: synthetic control comparison units
+  area: econometrics
+  stratum: topic_first
+  learn: Difference in differences and event studies
+- id: t-ecmt-05
+  query: How do I pick the window around the cutoff when eligibility for a programme jumps at a score threshold?
+  area: econometrics
+  stratum: topic_first
+  learn: Regression discontinuity
+- id: t-ecmt-06
+  query: cointegration test for nonstationary series
+  area: econometrics
+  stratum: topic_first
+  learn: Time series econometrics
+- id: t-ecmt-07
+  query: How can I trace out how GDP and inflation respond over time to an interest rate shock using several time series at once?
+  area: econometrics
+  stratum: topic_first
+  learn: Time series econometrics
+- id: t-ecmt-08
+  query: Why is including last year's outcome as a regressor a problem when I have many firms but only a few years, and what can I do about it?
+  area: econometrics
+  stratum: topic_first
+  learn: Panel data methods
+- id: t-ml-01
+  query: Why does combining many decision trees usually predict better than a single deep tree?
+  area: machine_learning
+  stratum: topic_first
+  learn: Tree ensembles and boosting
+- id: t-ml-02
+  query: gradient boosting hyperparameter tuning
+  area: machine_learning
+  stratum: topic_first
+  learn: Tree ensembles and boosting
+- id: t-ml-03
+  query: How should I split my data to estimate out-of-sample error when I also tune hyperparameters?
+  area: machine_learning
+  stratum: topic_first
+  learn: Model evaluation and validation
+- id: t-ml-04
+  query: How can I explain which features drove an individual prediction of a black-box model?
+  area: machine_learning
+  stratum: topic_first
+  learn: Interpretability
+- id: t-ml-05
+  query: feature importance for random forests
+  area: machine_learning
+  stratum: topic_first
+  learn: Interpretability
+- id: t-ml-06
+  query: My classifier says 90% probability but is right only 70% of the time in those cases. How do I fix that?
+  area: machine_learning
+  stratum: topic_first
+  learn: Uncertainty quantification
+- id: t-ml-07
+  query: How can I predict from sensor data how much longer a machine will run before it fails?
+  area: machine_learning
+  stratum: topic_first
+  learn: Predictive maintenance
+- id: t-ml-08
+  query: How do I get a prediction interval, not just a point prediction, from a machine learning regression model?
+  area: machine_learning
+  stratum: topic_first
+  learn: Uncertainty quantification
+- id: t-dl-01
+  query: Why do very deep networks become hard to train, and what tricks keep the gradients from vanishing?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-dl-02
+  query: How does randomly switching off units during training stop a neural network from overfitting?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-dl-03
+  query: What makes an LSTM better than a plain recurrent network at remembering things from far back in a sequence?
+  area: deep_learning
+  stratum: topic_first
+  learn: Sequence models
+- id: t-dl-04
+  query: self-attention in transformer models
+  area: deep_learning
+  stratum: topic_first
+  learn: Transformers and attention
+- id: t-dl-05
+  query: Why did transformers replace recurrent networks for language tasks?
+  area: deep_learning
+  stratum: topic_first
+  learn: Transformers and attention
+- id: t-dl-06
+  query: How can words be turned into vectors so that similar words end up close together?
+  area: deep_learning
+  stratum: topic_first
+  learn: Embeddings and representation learning
+- id: t-dl-07
+  query: sentence embeddings for semantic similarity
+  area: deep_learning
+  stratum: topic_first
+  learn: Embeddings and representation learning
+- id: t-dl-08
+  query: Which optimiser and learning rate schedule should I use to train a neural network with stochastic gradients?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-econ-01
+  query: How does a central bank raising its interest rate actually slow down inflation?
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-02
+  query: inflation targeting credibility
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-03
+  query: What can a central bank still do once its policy rate is already at zero?
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-04
+  query: Why are exchange rates so hard to forecast better than a random walk?
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-05
+  query: currency crisis early warning indicators
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-06
+  query: What makes a country's fixed exchange rate collapse suddenly?
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-07
+  query: Do higher unemployment and lower inflation still go together the way the Phillips curve says?
+  area: economics
+  stratum: topic_first
+  learn: Inflation and business cycles
+- id: t-econ-08
+  query: How do economists decide when a recession starts and ends?
+  area: economics
+  stratum: topic_first
+  learn: Inflation and business cycles
+- id: t-fin-01
+  query: Why does a portfolio built from the sample covariance matrix perform badly out of sample, and how can I improve the estimate?
+  area: finance
+  stratum: topic_first
+  learn: Portfolio optimisation and risk
+- id: t-fin-02
+  query: How is the price of a European call option derived, and which assumptions does it need?
+  area: finance
+  stratum: topic_first
+  learn: Option pricing and derivatives
+- id: t-fin-03
+  query: monte carlo pricing of options
+  area: finance
+  stratum: topic_first
+  learn: Option pricing and derivatives
+- id: t-fin-04
+  query: Why do large stock price moves tend to be followed by more large moves, and how do I model that?
+  area: finance
+  stratum: topic_first
+  learn: Volatility modelling
+- id: t-fin-05
+  query: realized volatility high frequency data
+  area: finance
+  stratum: topic_first
+  learn: Volatility modelling
+- id: t-fin-06
+  query: Which factors besides the market explain why some stocks earn higher average returns?
+  area: finance
+  stratum: topic_first
+  learn: Asset pricing
+- id: t-fin-07
+  query: How do banks estimate the probability that a borrower will default?
+  area: finance
+  stratum: topic_first
+  learn: Banking and credit
+- id: t-fin-08
+  query: Can the tone of news or social media posts help predict stock returns?
+  area: finance
+  stratum: topic_first
+  learn: Machine learning in finance
+- id: t-agents-01
+  query: How can a language model answer questions about documents it was never trained on?
+  area: agents
+  stratum: topic_first
+  learn: Retrieval-augmented generation
+- id: t-agents-02
+  query: dense passage retrieval
+  area: agents
+  stratum: topic_first
+  learn: Retrieval-augmented generation
+- id: t-agents-03
+  query: How do I get a language model to call external tools like a calculator or a search engine?
+  area: agents
+  stratum: topic_first
+  learn: LLM agents and tool use
+- id: t-agents-04
+  query: Does asking a language model to reason step by step actually improve its answers?
+  area: agents
+  stratum: topic_first
+  learn: Large language models
+- id: t-agents-05
+  query: How can I detect when a language model makes up facts?
+  area: agents
+  stratum: topic_first
+  learn: Evaluating LLM systems
+- id: t-agents-06
+  query: multi-agent LLM collaboration
+  area: agents
+  stratum: topic_first
+  learn: LLM agents and tool use
+- id: t-agents-07
+  query: How do I evaluate whether a large language model is actually good at a task and has not just memorised the benchmark?
+  area: agents
+  stratum: topic_first
+  learn: Evaluating LLM systems
+- id: t-agents-08
+  query: What is instruction tuning and why does it make a language model follow prompts better?
+  area: agents
+  stratum: topic_first
+  learn: Large language models
+- id: t-cloud-01
+  query: What is the difference between running my code in a container and in a virtual machine?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Containers and orchestration
+- id: t-cloud-02
+  query: kubernetes pod autoscaling
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Containers and orchestration
+- id: t-cloud-03
+  query: Why are serverless functions slow the first time they are called?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Cloud computing fundamentals
+- id: t-cloud-04
+  query: How do I keep a machine learning model working after deployment when the incoming data slowly changes?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Data pipelines and MLOps
+- id: t-cloud-05
+  query: How do I split a big application into microservices without making it unreliable?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Distributed systems
+- id: t-cloud-06
+  query: data pipeline orchestration
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Data pipelines and MLOps
+- id: t-cloud-07
+  query: How do distributed systems agree on a value when some machines can crash?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Distributed systems
+- id: t-cloud-08
+  query: How should a cloud provider decide which physical machine each virtual machine runs on to save energy?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Cloud computing fundamentals
+- id: o-far-01
+  query: How long should I boil an egg so the yolk stays soft?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-02
+  query: best hiking trails in the Alps
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-03
+  query: How do I remove a red wine stain from a carpet?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-04
+  query: Which smartphone has the best camera this year?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-05
+  query: How do I change the oil in my car?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-06
+  query: cheap flights to Lisbon
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-07
+  query: What should I feed a kitten in its first weeks?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-08
+  query: How do I knit a scarf as a beginner?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-09
+  query: Who has won the Tour de France most often?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-10
+  query: tomato plant yellow leaves
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-11
+  query: How do I write a wedding speech for my best friend?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-12
+  query: When am I allowed to castle in chess?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-13
+  query: vegan chocolate cake recipe
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-14
+  query: How do I unclog a kitchen sink drain?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-15
+  query: What time does the Oktoberfest open in Munich?
+  area: null
+  stratum: out_of_scope_far
+- id: o-near-01
+  query: How does CRISPR gene editing cut DNA at a specific place?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-02
+  query: What caused the fall of the Western Roman Empire?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-03
+  query: How do black holes emit Hawking radiation?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-04
+  query: SN1 versus SN2 reaction mechanism
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-05
+  query: What is the difference between civil law and common law legal systems?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-06
+  query: How do vaccines train the immune system to recognise a virus?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-07
+  query: How do I center a div horizontally and vertically with CSS?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-08
+  query: What are the symptoms and treatment of type 2 diabetes?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-09
+  query: photosynthesis light reactions
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-10
+  query: How did plate tectonics shape the continents?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-11
+  query: What is Kant's categorical imperative?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-12
+  query: How do I conjugate irregular verbs in Spanish?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-13
+  query: quantum entanglement Bell inequality
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-14
+  query: How does a lithium-ion battery store and release energy?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-15
+  query: How do I file my income tax return in Germany as a student?
+  area: null
+  stratum: out_of_scope_near

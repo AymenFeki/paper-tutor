@@ -19,7 +19,7 @@ those questions cannot also confirm the choice. The new set is used only to meas
 | Stratum | Queries | How they are written |
 |---|---|---|
 | `known_item` | 96 (12 per area) | One question for a randomly sampled paper, written while reading its title and abstract |
-| `topic_first` | 64 (8 per area) | Written from the `learn` items in `config/syllabus.yaml` only, without reading any abstract or search result; 2 to 3 per area are short keyword queries (at most 5 words) |
+| `topic_first` | 64 (8 per area) | Written from the `learn` items in `config/syllabus.yaml` only, without reading any abstract or search result; 1 to 2 per area are short keyword queries (at most 5 words) |
 | `out_of_scope_far` | 15 | Everyday topics the corpus cannot cover (cooking, travel, sport) |
 | `out_of_scope_near` | 15 | Academic or technical topics outside the eight areas (biology, law, physics, web development) |
 

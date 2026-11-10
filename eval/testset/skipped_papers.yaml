@@ -1,0 +1,17 @@
+# Sampled papers that got no known-item question (docs/labelling-protocol.md), with the reason.
+- paper_id: W2058336014
+  title: Tobler's First Law and Spatial Analysis
+  area: econometrics
+  reason: abstract is only a quotation fragment
+- paper_id: W2027900249
+  title: 'Development: Which Way Now?'
+  area: economics
+  reason: abstract is journal page boilerplate, no content
+- paper_id: W4243079420
+  title: Speculation and Economic Stability
+  area: economics
+  reason: abstract is journal page boilerplate, no content
+- paper_id: W2070631858
+  title: A Contribution to the Theory of Economic Growth
+  area: economics
+  reason: abstract is a table of contents

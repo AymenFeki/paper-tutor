@@ -97,19 +97,29 @@ happened to look best.
 
 ## Answers: agreement between two LLM judges
 
-The tutor's answers on a sample of in-scope queries are judged for groundedness (is every
-claim supported by the cited papers?) twice: by the Groq judge of
-`scripts/17_langsmith_eval.py` and by blind Claude subagents using the same rubric, without
-seeing the Groq verdict. The report gives Cohen's kappa with a bootstrap interval and the
-table of agreements. This is **agreement between two LLM judges, not a calibration**: when
-they agree they can still both be wrong, and neither is a reference.
+`scripts/21_answers.py` asks the tutor (default settings) 96 in-scope test queries: 12 per
+area, 7 known-item and 5 topic-first, drawn with seed 20261110. Every answer is judged for
+groundedness (is every claim supported by the cited papers?) twice:
+
+- by the **Groq judge** of `scripts/17_langsmith_eval.py`, which is the model that wrote the
+  answers;
+- by **blind Claude subagents** (Claude Sonnet, 8 answers per batch) with the same rubric
+  (`eval/testset/answer_labeller_prompt.md`). They see the question, the sources and the
+  answer under a random id, not the Groq verdict and not the relevance labels.
+
+The report gives Cohen's kappa with a bootstrap interval and the table of agreements. This
+is **agreement between two LLM judges, not a calibration**: when they agree they can still
+both be wrong, and neither is a reference. Kappa corrects the raw agreement for what two
+judges would reach by chance; if nearly all answers fall into one class it becomes unstable
+(high raw agreement, low kappa), so the 2x2 table is always shown with it.
 
 ## Human labels
 
-`scripts/20_label.py` shows a random sample of items that have no human label yet (seeded,
-in the same blind form the subagents saw) and appends each answer with `labeller: human`.
-As soon as human labels exist, `make eval-report` adds the human-vs-Claude kappa with its
-interval. The metrics themselves keep using the `claude-subagent` labels, so that all
+`scripts/20_label.py relevance` and `scripts/20_label.py answers` show a random sample of
+items that have no human label yet (seeded, in the same blind form the subagents saw) and
+append each answer with `labeller: human`. As soon as human labels exist, `make eval-report`
+adds the human-vs-Claude kappa for relevance, and the human-vs-Groq-judge and human-vs-Claude
+kappa for answers, each with its interval. The metrics themselves keep using the `claude-subagent` labels, so that all
 queries are scored by one and the same labeller.
 
 ## What the labels cannot tell us

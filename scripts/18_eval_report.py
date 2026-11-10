@@ -186,6 +186,88 @@ def agreement_numbers(labels_a, labels_b):
     return numbers
 
 
+def answer_numbers(rows):
+    """The judged tutor answers: both LLM judges, their agreement, and answers against retrieval.
+
+    Returns None until scripts/21_answers.py has produced the answers and the Claude labels.
+    """
+    if not (TESTSET / "answers.json").exists() or not (TESTSET / "answer_labels.csv").exists():
+        return None
+    run = json.loads((TESTSET / "answers.json").read_text())
+    verdicts = {"groq-judge": {a["id"]: a["groq_grounded"] for a in run["answers"] if a["paper_ids"]}}
+    reasons = {"groq-judge": {a["id"]: a.get("groq_reasoning", "") for a in run["answers"]}}
+    with open(TESTSET / "answer_labels.csv", newline="") as f:
+        for row in csv.DictReader(f):
+            verdicts.setdefault(row["labeller"], {})[row["query_id"]] = row["grounded"] == "1"
+            reasons.setdefault(row["labeller"], {})[row["query_id"]] = row["reason"]
+    groq, claude = verdicts["groq-judge"], verdicts[METRIC_LABELLER]
+    by_id = {row["id"]: row for row in rows}
+    numbers = {
+        "answer_model": run["answer_model"], "judge_model": run["judge_model"],
+        "asked": len(run["answers"]), "refused": sum(not a["paper_ids"] for a in run["answers"]),
+        "grounded_groq_judge": proportion(sum(groq.values()), len(groq)),
+        "grounded_claude": proportion(sum(claude.values()), len(claude)),
+        "groq_vs_claude": agreement_numbers(groq, claude),
+    }
+    # answers against retrieval: was a relevant paper among the sources, and what do the judges say?
+    table = {}
+    for query_id in sorted(groq):
+        retrieved = "relevant paper among the sources" if by_id[query_id]["rank_on"] else "no relevant paper among the sources"
+        verdict = {2: "grounded (both judges)", 1: "judges disagree", 0: "not grounded (both judges)"}[
+            int(groq[query_id]) + int(claude[query_id])]
+        table.setdefault(retrieved, {}).setdefault(verdict, []).append(by_id[query_id]["query"])
+    numbers["answers_by_retrieval"] = table
+    numbers["disagreements"] = [
+        {"query": by_id[q]["query"], "groq_judge_grounded": groq[q], "groq_judge_reason": reasons["groq-judge"][q],
+         "claude_grounded": claude[q], "claude_reason": reasons[METRIC_LABELLER][q]}
+        for q in sorted(groq) if groq[q] != claude[q]]
+    if "human" in verdicts:
+        numbers["human_vs_groq"] = agreement_numbers(verdicts["human"], groq)
+        numbers["human_vs_claude"] = agreement_numbers(verdicts["human"], claude)
+    return numbers
+
+
+def answer_markdown(numbers):
+    """The answer section of the report."""
+    judged = numbers["grounded_groq_judge"]["n"]
+    verdicts = ["grounded (both judges)", "judges disagree", "not grounded (both judges)"]
+    lines = [
+        (f"The tutor ({numbers['answer_model']}) was asked {numbers['asked']} in-scope test queries, 12 per area; it "
+        f"refused {numbers['refused']} and answered {judged}. Each answer was judged twice: is every claim supported "
+        "by the cited sources?"),
+        "",
+        "| Judge | Answers judged grounded | 95% Wilson CI |", "|---|---|---|",
+        (f"| Groq judge ({numbers['judge_model']}, the model that wrote the answers) "
+        f"| {numbers['grounded_groq_judge']['count']}/{judged} | {interval(numbers['grounded_groq_judge']['wilson_95'])} |"),
+        (f"| Claude subagents (blind to the Groq verdict) | {numbers['grounded_claude']['count']}/{judged} "
+        f"| {interval(numbers['grounded_claude']['wilson_95'])} |"),
+        "",
+        ("**Agreement between the two LLM judges** (not a calibration: neither is a reference, and they can "
+        "agree and both be wrong):"),
+        "",
+        agreement_markdown(numbers["groq_vs_claude"], "Groq judge", "Claude", yes="grounded"),
+        "",
+        "Answers against retrieval (which failures come from retrieval, which from the answer):",
+        "",
+        "| Sources (relevance labels) | " + " | ".join(verdicts) + " |", "|---|---|---|---|",
+    ]
+    for retrieved, cells in numbers["answers_by_retrieval"].items():
+        lines.append(f"| {retrieved} | " + " | ".join(str(len(cells.get(v, []))) for v in verdicts) + " |")
+    lines += ["", "Examples where the judges disagree (all of them are in `numbers.json`):", ""]
+    for case in numbers["disagreements"][:3]:
+        lines += [f"- “{case['query']}”",
+                  (f"  - Groq judge: {'grounded' if case['groq_judge_grounded'] else 'not grounded'}. "
+                  f"{case['groq_judge_reason']}"),
+                  f"  - Claude: {'grounded' if case['claude_grounded'] else 'not grounded'}. {case['claude_reason']}"]
+    for name, other in (("human_vs_groq", "Groq judge"), ("human_vs_claude", "Claude")):
+        if name in numbers:
+            lines += ["", f"**Human vs {other}:**", "", agreement_markdown(numbers[name], "human", other, yes="grounded")]
+    if "human_vs_groq" not in numbers:
+        lines += ["", ("No human labels yet. Label a sample with `uv run python scripts/20_label.py answers` and "
+                  "run `make eval-report` again; the human-vs-judge agreement then appears here.")]
+    return "\n".join(lines)
+
+
 def retrieval_numbers(rows, stratify):
     """All retrieval statistics for one query set: each arm on its own, then the paired comparison.
 
@@ -313,11 +395,11 @@ def power_markdown(power):
     return "\n".join(lines)
 
 
-def agreement_markdown(numbers, first, second):
+def agreement_markdown(numbers, first, second, yes="relevant"):
     return "\n".join([
-        f"| {numbers['n']} items | {second}: relevant | {second}: not relevant |", "|---|---|---|",
-        f"| {first}: relevant | {numbers['both_yes']} | {numbers['only_first_yes']} |",
-        f"| {first}: not relevant | {numbers['only_second_yes']} | {numbers['both_no']} |", "",
+        f"| {numbers['n']} items | {second}: {yes} | {second}: not {yes} |", "|---|---|---|",
+        f"| {first}: {yes} | {numbers['both_yes']} | {numbers['only_first_yes']} |",
+        f"| {first}: not {yes} | {numbers['only_second_yes']} | {numbers['both_no']} |", "",
         (f"Raw agreement {numbers['raw_agreement']:.2f}; Cohen's kappa {numbers['kappa']:.2f}, "
         f"95% bootstrap CI {interval(numbers['kappa_bootstrap_95'])}."),
     ])
@@ -431,6 +513,10 @@ if __name__ == "__main__":
         "Every query of every outcome is listed in `numbers.json`.",
         "",
     ]
+    answers = answer_numbers(rows)
+    if answers:
+        test_numbers["answers"] = answers
+        report += ["### Answers: groundedness, judged by two LLM judges", "", answer_markdown(answers), ""]
     if "human" in labels:
         agreement = agreement_numbers(labels["human"], labels[METRIC_LABELLER])
         test_numbers["human_vs_claude_relevance"] = agreement

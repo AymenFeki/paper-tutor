@@ -7,6 +7,30 @@ import yaml
 
 HITS_AT = (1, 5, 10)
 
+# The groundedness judge of scripts/17_langsmith_eval.py and scripts/21_answers.py
+GROUNDEDNESS_SYSTEM = """You check whether a study tutor's answer is grounded in its sources.
+You get the question, the numbered sources (title and abstract of research papers) and the answer,
+which cites sources as [1], [2] and so on.
+
+Is every claim in the answer supported by the sources it cites?
+- A claim is supported only if a cited source's title or abstract states it or it follows directly from it.
+- A claim that is true but comes from outside knowledge, not from the cited sources, is NOT supported.
+- A claim without a citation is NOT supported, unless it only restates the question or says that
+  the sources do not cover something.
+- Citing a source number that does not exist is NOT supported.
+
+Reply in exactly this format, nothing else:
+reasoning: <one to three sentences; if something is unsupported, name the first unsupported claim>
+is_grounded: <true only if every claim is supported, otherwise false>"""
+
+GROUNDEDNESS_HUMAN = """Question: {question}
+
+Sources:
+{context}
+
+Answer:
+{answer}"""
+
 
 def first_relevant_rank(retrieved_ids, relevant):
     """1-based rank of the first relevant paper in the result list, or None."""
@@ -135,3 +159,18 @@ def label_items(queries, runs, depth=5):
         for result in run["queries"]:
             pools[result["id"]].update(paper["id"] for paper in result["retrieved"][:depth])
     return [(query_id, paper_id) for query_id, pool in pools.items() for paper_id in sorted(pool)]
+
+
+def parse_verdict(text):
+    """{"is_grounded": bool, "reasoning": str} from the judge's reply.
+
+    Parsed from plain text: with structured output (tool calling or JSON schema) the Groq model
+    often misnames or drops the boolean field. Raises ValueError if the reply has no verdict.
+    """
+    verdict = re.search(r"is_grounded\W*(true|false)", text, re.IGNORECASE)
+    if not verdict:
+        raise ValueError(f"no is_grounded verdict in the judge's reply: {text[:200]!r}")
+    before = text[:verdict.start()]
+    reasoning = re.search(r"reasoning\W*(.*)", before, re.IGNORECASE | re.DOTALL)
+    reasoning = reasoning.group(1) if reasoning else before
+    return {"is_grounded": verdict.group(1).lower() == "true", "reasoning": reasoning.strip().rstrip("*").strip()}

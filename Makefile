@@ -1,7 +1,7 @@
 # One-command setup for paper-tutor. Run `make rebuild` to build the database from scratch.
 # Needs: uv, Docker, Ollama with qwen3:8b, and a .env file with OPENALEX_API_KEY and POSTGRES_PASSWORD.
 
-.PHONY: db-up schema fetch load embed rebuild refresh pull-refreshed evaluate threshold keyword-queries faithfulness data-checks judge api ui test lint
+.PHONY: db-up schema fetch load embed rebuild refresh pull-refreshed evaluate threshold keyword-queries faithfulness eval-report data-checks judge api ui test lint
 
 # Start Postgres + pgvector in Docker and wait until it accepts connections
 db-up:
@@ -52,6 +52,10 @@ keyword-queries:
 # Share of the tutor's citations that the LLM judge finds supported (needs Ollama, takes minutes)
 faithfulness:
 	uv run python scripts/11_faithfulness.py
+
+# Statistical evaluation report from the saved results: intervals, paired tests, power (no database or LLM needed)
+eval-report:
+	uv run python scripts/18_eval_report.py
 
 # Data-quality report: reviews, title-abstract mismatches, area mismatches, wrong arXiv titles (no changes)
 data-checks:

@@ -1,0 +1,58 @@
+{
+  "seed": 20261110,
+  "n_resamples": 10000,
+  "dev_set": {
+    "n": 34,
+    "k": 5,
+    "arms": {
+      "off": {
+        "hits": 25,
+        "hit_rate": 0.7352941176470589,
+        "hit_rate_wilson_95": [
+          0.5688253783710155,
+          0.8539897245844621
+        ],
+        "mrr": 0.6225490196078431,
+        "mrr_bootstrap_95": [
+          0.4754901960784313,
+          0.7647058823529411
+        ],
+        "unjudged_top_k": 13
+      },
+      "on": {
+        "hits": 30,
+        "hit_rate": 0.8823529411764706,
+        "hit_rate_wilson_95": [
+          0.7337882520370121,
+          0.9532862902656388
+        ],
+        "mrr": 0.7583333333333334,
+        "mrr_bootstrap_95": [
+          0.6274509803921569,
+          0.8809068627450977
+        ],
+        "unjudged_top_k": 0
+      }
+    },
+    "paired": {
+      "fixed_by_reranker": 6,
+      "broken_by_reranker": 1,
+      "mcnemar_exact_p": 0.125,
+      "hit_rate_diff": 0.14705882352941177,
+      "hit_rate_diff_bootstrap_95": [
+        0.0,
+        0.29411764705882354
+      ],
+      "mrr_diff": 0.1357843137254902,
+      "mrr_diff_bootstrap_95": [
+        -0.022058823529411766,
+        0.296078431372549
+      ],
+      "rr_changed": 14,
+      "rr_better": 10,
+      "rr_worse": 4,
+      "wilcoxon_p": 0.11158379448906317,
+      "power_at_observed_effect": 0.31823019083816456
+    }
+  }
+}

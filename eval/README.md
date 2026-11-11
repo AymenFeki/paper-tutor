@@ -7,8 +7,9 @@ How well paper-tutor finds relevant papers, refuses off-topic questions and cite
 The numbers to rely on are in [report/report.md](report/report.md): 190 held-out queries
 (`testset/queries.yaml`), blind relevance labels for the top 5 of both arms
 (`testset/relevance_labels.csv`, LLM-generated, not yet validated by a human), Wilson and
-bootstrap intervals, a paired test of the reranker with its power, scope results and a
-failure taxonomy. How the set was built: [docs/labelling-protocol.md](../docs/labelling-protocol.md).
+bootstrap intervals, a paired test of the reranker with its power, scope results, a
+failure taxonomy, and 96 tutor answers judged for groundedness by two LLM judges
+(`testset/answers.json`, `testset/answer_labels.csv`) with their agreement. How the set was built: [docs/labelling-protocol.md](../docs/labelling-protocol.md).
 `make eval-report` regenerates the report from the files in this folder.
 
 Everything below is the **development set**: the 34 questions on which the reranker, the

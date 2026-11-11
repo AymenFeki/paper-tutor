@@ -81,6 +81,47 @@ Probability that the exact McNemar test rejects at the 5% level, by number of in
 
 Every query of every outcome is listed in `numbers.json`.
 
+### Answers: groundedness, judged by two LLM judges
+
+The tutor (qwen/qwen3.8-27b) was asked 96 in-scope test queries, 12 per area; it refused 0 and answered 96. Each answer was judged twice: is every claim supported by the cited sources? The Groq judge gave a usable verdict for 94.
+
+| Judge | Answers judged grounded | 95% Wilson CI |
+|---|---|---|
+| Groq judge (qwen/qwen3.8-27b, the model that wrote the answers) | 84/94 | [0.82, 0.94] |
+| Claude subagents (blind to the Groq verdict) | 74/96 | [0.68, 0.84] |
+
+**Agreement between the two LLM judges** (not a calibration: neither is a reference, and they can agree and both be wrong):
+
+| 94 items | Claude: grounded | Claude: not grounded |
+|---|---|---|
+| Groq judge: grounded | 69 | 15 |
+| Groq judge: not grounded | 3 | 7 |
+
+Raw agreement 0.81; Cohen's kappa 0.34, 95% bootstrap CI [0.10, 0.56].
+
+Of the 18 answers they disagree on, the Groq judge is the more lenient one in 15 (exact McNemar test for equal leniency: p = 0.008).
+
+Answers against retrieval (which failures come from retrieval, which from the answer):
+
+| Sources (relevance labels) | grounded (both judges) | judges disagree | not grounded (both judges) |
+|---|---|---|---|
+| relevant paper among the sources | 58 | 16 | 6 |
+| no relevant paper among the sources | 11 | 2 | 1 |
+
+Examples where the judges disagree (all of them are in `numbers.json`):
+
+- “How can moving virtual machines between servers reduce a data centre's energy use without breaking service guarantees?”
+  - Groq judge: not grounded. The claim that "Other approaches use combined forecasting techniques to predict resource requirements and place VMs appropriately during migration based on historical data and real-time workload variability [2][3]" is not fully supported. Source [2] describes using combined forecasting techniques to predict resource requirements, but it does not mention using "historical data" (which is a feature of the adaptive heuristics in Source [3]). Source [3] mentions using historical data for adaptive heuristics but does not mention "combined forecasting techniques." Therefore, attributing the use of historical data to the combined forecasting approach (or vice versa) by citing both sources for that specific combined claim is inaccurate.
+  - Claude: grounded. Consolidation with sleeping idle nodes and the energy-SLA trade-off are in [3] and [1]; ELM-based host-state prediction is in [1]; forecast-based placement is in [2]. No unsupported claim found.
+- “Is there a limit to what simple step-by-step impossibility arguments can prove about processes trying to agree in an asynchronous system?”
+  - Groq judge: grounded. The answer correctly identifies that extension-based proofs (simple step-by-step arguments) have limits, specifically citing [2] for the claim that the impossibility of deterministic k-set agreement in wait-free asynchronous models cannot be proven by such methods. It also accurately cites [1] for the classic FLP result and [4] for the extension regarding synchrony conditions. All claims are directly supported by the provided abstracts.
+  - Claude: not grounded. The extension-based-proof limit for k-set agreement is supported by [2], but the claim that these simpler techniques are 'still relevant' to the Fischer-Lynch-Paterson consensus result is not stated in any source; [1] does not say its proof is an extension-based or valency argument.
+- “How can I analyse when events like marriage or job changes happen if I only observe people at yearly intervals?”
+  - Groq judge: grounded. The answer correctly identifies that discrete-time methods are suitable for analyzing event histories observed at discrete intervals, citing source [1] which explicitly discusses "Discrete-Time Methods for the Analysis of Event Histories" and lists marriage and job changes as examples. It also correctly contrasts this with survival analysis, citing source [4] which notes that survival data often involves unknown exact times (censoring) and skewed distributions, implying the need for specific methods when exact timing is not observed continuously.
+  - Claude: not grounded. The claim that discrete-time methods are specifically designed for event histories observed in steps like yearly intervals is not stated in source [1]'s title or abstract. The claim that survival analysis typically assumes continuous observation [4] is also not stated.
+
+No human labels yet. Label a sample with `uv run python scripts/20_label.py answers` and run `make eval-report` again; the human-vs-judge agreement then appears here.
+
 ### Human vs Claude relevance labels
 
 No human labels yet. Label a sample with `uv run python scripts/20_label.py relevance` and run `make eval-report` again; the agreement (Cohen's kappa with interval) then appears here.

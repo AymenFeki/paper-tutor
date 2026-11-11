@@ -209,6 +209,9 @@ def answer_numbers(rows):
         "grounded_groq_judge": proportion(sum(groq.values()), len(groq)),
         "grounded_claude": proportion(sum(claude.values()), len(claude)),
         "groq_vs_claude": agreement_numbers(groq, claude),
+        # do the two judges call the same share of answers grounded? paired, on the answers both judged
+        "leniency_mcnemar_p": mcnemar_exact([groq[q] for q in sorted(groq)],
+                                            [claude[q] for q in sorted(groq)])["p_value"],
     }
     # answers against retrieval: was a relevant paper among the sources, and what do the judges say?
     table = {}
@@ -234,19 +237,24 @@ def answer_markdown(numbers):
     verdicts = ["grounded (both judges)", "judges disagree", "not grounded (both judges)"]
     lines = [
         (f"The tutor ({numbers['answer_model']}) was asked {numbers['asked']} in-scope test queries, 12 per area; it "
-        f"refused {numbers['refused']} and answered {judged}. Each answer was judged twice: is every claim supported "
-        "by the cited sources?"),
+        f"refused {numbers['refused']} and answered {numbers['asked'] - numbers['refused']}. Each answer was judged "
+        f"twice: is every claim supported by the cited sources? The Groq judge gave a usable verdict for {judged}."),
         "",
         "| Judge | Answers judged grounded | 95% Wilson CI |", "|---|---|---|",
         (f"| Groq judge ({numbers['judge_model']}, the model that wrote the answers) "
         f"| {numbers['grounded_groq_judge']['count']}/{judged} | {interval(numbers['grounded_groq_judge']['wilson_95'])} |"),
-        (f"| Claude subagents (blind to the Groq verdict) | {numbers['grounded_claude']['count']}/{judged} "
+        (f"| Claude subagents (blind to the Groq verdict) | {numbers['grounded_claude']['count']}/{numbers['grounded_claude']['n']} "
         f"| {interval(numbers['grounded_claude']['wilson_95'])} |"),
         "",
         ("**Agreement between the two LLM judges** (not a calibration: neither is a reference, and they can "
         "agree and both be wrong):"),
         "",
         agreement_markdown(numbers["groq_vs_claude"], "Groq judge", "Claude", yes="grounded"),
+        "",
+        (f"Of the {numbers['groq_vs_claude']['only_first_yes'] + numbers['groq_vs_claude']['only_second_yes']} "
+         f"answers they disagree on, the Groq judge is the more lenient one in "
+         f"{numbers['groq_vs_claude']['only_first_yes']} (exact McNemar test for equal leniency: "
+         f"p = {numbers['leniency_mcnemar_p']:.3f})."),
         "",
         "Answers against retrieval (which failures come from retrieval, which from the answer):",
         "",

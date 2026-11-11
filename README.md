@@ -148,6 +148,9 @@ human.**
 | In-scope queries answered instead of refused | 158/160 = 0.99 | [0.96, 1.00] Wilson |
 | Everyday off-topic queries refused | 15/15 | [0.80, 1.00] Wilson |
 | Academic queries outside the eight areas refused | 11/15 = 0.73 | [0.48, 0.89] Wilson |
+| Answers fully grounded in their sources, Groq judge (the answer model) | 84/94 = 0.89 | [0.82, 0.94] Wilson |
+| Answers fully grounded in their sources, blind Claude judge | 74/96 = 0.77 | [0.68, 0.84] Wilson |
+| Agreement of the two LLM judges (Cohen's kappa) | 0.34 | [0.10, 0.56] bootstrap |
 
 | Reranker on vs off, same 160 queries | Result |
 |---|---|
@@ -174,16 +177,26 @@ What the numbers say:
   questions were all of the second kind.
 - **The refusal threshold has a gap.** It refuses everyday questions, but answers 4 of 15 academic questions from outside the corpus (Roman history,
   legal systems, vaccines, diabetes) from papers that are not relevant.
+- **How grounded the answers are depends on who judges.** On 96 answers, the answer model
+  judging itself finds 89% fully grounded and a blind Claude judge 77%. They agree on 81%
+  of answers, but kappa, which removes the agreement expected by chance, is only 0.34:
+  most answers are grounded, so two judges agree often without agreeing on which ones are
+  not. Where they disagree, the Groq judge is the more lenient in 15 of 18 answers (exact
+  McNemar p = 0.008). This is agreement between two LLM judges, not a calibration: neither
+  is a reference. Typical disputed claims are a closing sentence that generalises beyond
+  the abstracts, or a citation attached to the wrong source.
+- **Ungrounded answers are mostly not a retrieval problem**: of the 7 answers both judges
+  call ungrounded, 6 had a relevant paper among their sources.
 - **Where retrieval fails** (31 of 160 in-scope queries): 14 misses although a relevant
   paper is known to be in the corpus, 15 misses where none is known (a gap in the corpus
   or in retrieval; the labels cannot tell), and 2 questions wrongly refused.
 
 Limits of this evaluation:
 
-- No human has checked the labels yet. One check with a known answer passed: the blind
+- No human has checked the labels or the answer verdicts yet. One check with a known answer passed: the blind
   labellers marked all 96 papers that questions were written for as relevant.
-  `scripts/20_label.py` collects human labels, and the report then adds the human-vs-Claude
-  agreement (Cohen's kappa).
+  `scripts/20_label.py` collects human labels for relevance and for answers, and the report
+  then adds the human-vs-LLM agreement (Cohen's kappa).
 - The queries were written by an LLM, not collected from students.
 - The intervals cover only which queries happened to be drawn, not label errors.
 - Per-area results (20 queries each) are too imprecise to rank the areas.
@@ -196,9 +209,7 @@ make eval-report
 ```
 
 The development set (34 questions, on which the settings were chosen), the threshold
-experiments and the citation checks are in [eval/README.md](eval/README.md). The citation
-check on 10 development questions found 31/34 citations supported (Wilson [0.77, 0.97]) with
-an 8B judge that a hand check found too lenient.
+experiments and the earlier per-citation checks are in [eval/README.md](eval/README.md).
 
 ### LangSmith experiments and tracing
 

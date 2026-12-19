@@ -21,7 +21,6 @@ model that wrote the answers, so this is a rough signal; check its reasoning on 
     uv run python scripts/17_langsmith_eval.py answers          # experiment tutor-groundedness
 """
 
-import re
 import sys
 import uuid
 from pathlib import Path
@@ -35,7 +34,13 @@ from langsmith import Client
 
 from paper_tutor.corpus import load_config
 from paper_tutor.embed import active_model, load_model
-from paper_tutor.evaluation import first_relevant_rank, pooled_relevant
+from paper_tutor.evaluation import (
+    GROUNDEDNESS_HUMAN,
+    GROUNDEDNESS_SYSTEM,
+    first_relevant_rank,
+    parse_verdict,
+    pooled_relevant,
+)
 from paper_tutor.llm import build_llm
 from paper_tutor.rag import NO_PAPERS_MESSAGE, build_retriever, format_context
 from paper_tutor.tracing import trace_metadata
@@ -45,47 +50,9 @@ RETRIEVAL_DATASET = "paper-tutor-retrieval"
 ANSWER_DATASET = "paper-tutor-answers"
 K = 5
 
-GROUNDEDNESS_SYSTEM = """You check whether a study tutor's answer is grounded in its sources.
-You get the question, the numbered sources (title and abstract of research papers) and the answer,
-which cites sources as [1], [2] and so on.
-
-Is every claim in the answer supported by the sources it cites?
-- A claim is supported only if a cited source's title or abstract states it or it follows directly from it.
-- A claim that is true but comes from outside knowledge, not from the cited sources, is NOT supported.
-- A claim without a citation is NOT supported, unless it only restates the question or says that
-  the sources do not cover something.
-- Citing a source number that does not exist is NOT supported.
-
-Reply in exactly this format, nothing else:
-reasoning: <one to three sentences; if something is unsupported, name the first unsupported claim>
-is_grounded: <true only if every claim is supported, otherwise false>"""
-
-GROUNDEDNESS_HUMAN = """Question: {question}
-
-Sources:
-{context}
-
-Answer:
-{answer}"""
-
 # Groq's free tier allows only so many tokens per minute: wait and retry instead of failing the example
 RATE_LIMIT_RETRY = {"retry_if_exception_type": (RateLimitError,), "stop_after_attempt": 6,
                     "exponential_jitter_params": {"initial": 10, "max": 60}}
-
-
-def parse_verdict(text):
-    """{"is_grounded": bool, "reasoning": str} from the judge's reply.
-
-    Parsed from plain text: with structured output (tool calling or JSON schema) the Groq model
-    often misnames or drops the boolean field. Raises ValueError if the reply has no verdict.
-    """
-    verdict = re.search(r"is_grounded\W*(true|false)", text, re.IGNORECASE)
-    if not verdict:
-        raise ValueError(f"no is_grounded verdict in the judge's reply: {text[:200]!r}")
-    before = text[:verdict.start()]
-    reasoning = re.search(r"reasoning\W*(.*)", before, re.IGNORECASE | re.DOTALL)
-    reasoning = reasoning.group(1) if reasoning else before
-    return {"is_grounded": verdict.group(1).lower() == "true", "reasoning": reasoning.strip().rstrip("*").strip()}
 
 
 def retrieval_examples(dataset_id):

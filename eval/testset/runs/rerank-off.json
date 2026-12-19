@@ -1,0 +1,4125 @@
+{
+ "rerank": false,
+ "k": 5,
+ "retrieval": {
+  "hybrid": false,
+  "rrf_k": 60,
+  "rerank": false,
+  "reranker_model": "BAAI/bge-reranker-base",
+  "candidates": 30,
+  "threshold": true,
+  "min_similarity": 0.62,
+  "short_query_words": 5,
+  "min_rerank_score_short": 0.5
+ },
+ "embedding": "bge-small",
+ "corpus_papers": 7205,
+ "queries": [
+  {
+   "id": "t-stat-01",
+   "retrieved": [
+    {
+     "id": "W1863440143",
+     "similarity": 0.7774
+    },
+    {
+     "id": "W2024761771",
+     "similarity": 0.7508
+    },
+    {
+     "id": "W2157355630",
+     "similarity": 0.7287
+    },
+    {
+     "id": "W2074703669",
+     "similarity": 0.7285
+    },
+    {
+     "id": "W2039493274",
+     "similarity": 0.7245
+    }
+   ]
+  },
+  {
+   "id": "t-stat-02",
+   "retrieved": [
+    {
+     "id": "W4316469706",
+     "similarity": 0.7367
+    },
+    {
+     "id": "W1974268958",
+     "similarity": 0.7289
+    },
+    {
+     "id": "W2336254838",
+     "similarity": 0.7278
+    },
+    {
+     "id": "W2090330784",
+     "similarity": 0.7181
+    },
+    {
+     "id": "W3015351929",
+     "similarity": 0.7108
+    }
+   ]
+  },
+  {
+   "id": "t-stat-03",
+   "retrieved": [
+    {
+     "id": "W2136326182",
+     "similarity": 0.6924
+    },
+    {
+     "id": "W2131254103",
+     "similarity": 0.6809
+    },
+    {
+     "id": "W2593643174",
+     "similarity": 0.6767
+    },
+    {
+     "id": "W2109785413",
+     "similarity": 0.667
+    },
+    {
+     "id": "W1990420052",
+     "similarity": 0.6561
+    }
+   ]
+  },
+  {
+   "id": "t-stat-04",
+   "retrieved": [
+    {
+     "id": "W2135046866",
+     "similarity": 0.8543
+    },
+    {
+     "id": "W2140514146",
+     "similarity": 0.8532
+    },
+    {
+     "id": "W4393399740",
+     "similarity": 0.8464
+    },
+    {
+     "id": "W2119862467",
+     "similarity": 0.8334
+    },
+    {
+     "id": "W1969415786",
+     "similarity": 0.8275
+    }
+   ]
+  },
+  {
+   "id": "t-stat-05",
+   "retrieved": [
+    {
+     "id": "W2093223772",
+     "similarity": 0.8019
+    },
+    {
+     "id": "W2102862543",
+     "similarity": 0.798
+    },
+    {
+     "id": "W2976194262",
+     "similarity": 0.7748
+    },
+    {
+     "id": "W2136796925",
+     "similarity": 0.7691
+    },
+    {
+     "id": "W2920804790",
+     "similarity": 0.7633
+    }
+   ]
+  },
+  {
+   "id": "t-stat-06",
+   "retrieved": [
+    {
+     "id": "W2127008730",
+     "similarity": 0.7663
+    },
+    {
+     "id": "W4327923959",
+     "similarity": 0.7619
+    },
+    {
+     "id": "W4244207817",
+     "similarity": 0.7506
+    },
+    {
+     "id": "W2616141209",
+     "similarity": 0.7484
+    },
+    {
+     "id": "W2164498941",
+     "similarity": 0.7448
+    }
+   ]
+  },
+  {
+   "id": "t-stat-07",
+   "retrieved": [
+    {
+     "id": "W4404352839",
+     "similarity": 0.8018,
+     "rerank_score": 0.8671
+    },
+    {
+     "id": "W7127559471",
+     "similarity": 0.7869,
+     "rerank_score": 0.9693
+    }
+   ]
+  },
+  {
+   "id": "t-stat-08",
+   "retrieved": [
+    {
+     "id": "W2089458547",
+     "similarity": 0.7711
+    },
+    {
+     "id": "W2095293504",
+     "similarity": 0.7645
+    },
+    {
+     "id": "W2470861207",
+     "similarity": 0.7532
+    },
+    {
+     "id": "W2047940964",
+     "similarity": 0.7519
+    },
+    {
+     "id": "W2242741989",
+     "similarity": 0.7499
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-01",
+   "retrieved": [
+    {
+     "id": "W2138432709",
+     "similarity": 0.8021
+    },
+    {
+     "id": "W2132917208",
+     "similarity": 0.7345
+    },
+    {
+     "id": "W3124567902",
+     "similarity": 0.7333
+    },
+    {
+     "id": "W1563353245",
+     "similarity": 0.7319
+    },
+    {
+     "id": "W2118086305",
+     "similarity": 0.7297
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-02",
+   "retrieved": [
+    {
+     "id": "W2083485815",
+     "similarity": 0.7819
+    },
+    {
+     "id": "W2165144879",
+     "similarity": 0.7757
+    },
+    {
+     "id": "W4232505725",
+     "similarity": 0.7445
+    },
+    {
+     "id": "W1988201884",
+     "similarity": 0.7276
+    },
+    {
+     "id": "W2144210158",
+     "similarity": 0.727
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-03",
+   "retrieved": [
+    {
+     "id": "W4283387379",
+     "similarity": 0.7615
+    },
+    {
+     "id": "W3125512578",
+     "similarity": 0.7528
+    },
+    {
+     "id": "W2096684396",
+     "similarity": 0.748
+    },
+    {
+     "id": "W2467288387",
+     "similarity": 0.7381
+    },
+    {
+     "id": "W3125057276",
+     "similarity": 0.7297
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-04",
+   "retrieved": [
+    {
+     "id": "W3121705696",
+     "similarity": 0.7157,
+     "rerank_score": 0.8159
+    },
+    {
+     "id": "W3125057276",
+     "similarity": 0.709,
+     "rerank_score": 0.9646
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-05",
+   "retrieved": [
+    {
+     "id": "W4224034983",
+     "similarity": 0.6742
+    },
+    {
+     "id": "W2131670150",
+     "similarity": 0.6718
+    },
+    {
+     "id": "W3122948292",
+     "similarity": 0.669
+    },
+    {
+     "id": "W4393143518",
+     "similarity": 0.6668
+    },
+    {
+     "id": "W2907932858",
+     "similarity": 0.6657
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-06",
+   "retrieved": [
+    {
+     "id": "W3122205792",
+     "similarity": 0.8326,
+     "rerank_score": 0.984
+    },
+    {
+     "id": "W1994110039",
+     "similarity": 0.8292,
+     "rerank_score": 0.8477
+    },
+    {
+     "id": "W3123833473",
+     "similarity": 0.829,
+     "rerank_score": 0.9694
+    },
+    {
+     "id": "W2046738567",
+     "similarity": 0.8143,
+     "rerank_score": 0.528
+    },
+    {
+     "id": "W2156339602",
+     "similarity": 0.8126,
+     "rerank_score": 0.9402
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-07",
+   "retrieved": [
+    {
+     "id": "W1587744912",
+     "similarity": 0.7877
+    },
+    {
+     "id": "W3125175487",
+     "similarity": 0.7641
+    },
+    {
+     "id": "W1994110039",
+     "similarity": 0.7632
+    },
+    {
+     "id": "W2023718188",
+     "similarity": 0.7614
+    },
+    {
+     "id": "W3124444187",
+     "similarity": 0.7598
+    }
+   ]
+  },
+  {
+   "id": "t-ecmt-08",
+   "retrieved": [
+    {
+     "id": "W3123201237",
+     "similarity": 0.7017
+    },
+    {
+     "id": "W2099222146",
+     "similarity": 0.6921
+    },
+    {
+     "id": "W2318977435",
+     "similarity": 0.6916
+    },
+    {
+     "id": "W4321770003",
+     "similarity": 0.6888
+    },
+    {
+     "id": "W2148402268",
+     "similarity": 0.6851
+    }
+   ]
+  },
+  {
+   "id": "t-ml-01",
+   "retrieved": [
+    {
+     "id": "W139374846",
+     "similarity": 0.7873
+    },
+    {
+     "id": "W1930624869",
+     "similarity": 0.7655
+    },
+    {
+     "id": "W2117085409",
+     "similarity": 0.7614
+    },
+    {
+     "id": "W2113242816",
+     "similarity": 0.7603
+    },
+    {
+     "id": "W4306309329",
+     "similarity": 0.739
+    }
+   ]
+  },
+  {
+   "id": "t-ml-02",
+   "retrieved": []
+  },
+  {
+   "id": "t-ml-03",
+   "retrieved": [
+    {
+     "id": "W4226017353",
+     "similarity": 0.742
+    },
+    {
+     "id": "W3021503072",
+     "similarity": 0.7235
+    },
+    {
+     "id": "W4323076561",
+     "similarity": 0.7192
+    },
+    {
+     "id": "W2040615655",
+     "similarity": 0.7179
+    },
+    {
+     "id": "W2896236534",
+     "similarity": 0.7178
+    }
+   ]
+  },
+  {
+   "id": "t-ml-04",
+   "retrieved": [
+    {
+     "id": "W2606462007",
+     "similarity": 0.7687
+    },
+    {
+     "id": "W2597603852",
+     "similarity": 0.7575
+    },
+    {
+     "id": "W2150165932",
+     "similarity": 0.7536
+    },
+    {
+     "id": "W2994120362",
+     "similarity": 0.7459
+    },
+    {
+     "id": "W2981836045",
+     "similarity": 0.7323
+    }
+   ]
+  },
+  {
+   "id": "t-ml-05",
+   "retrieved": [
+    {
+     "id": "W3126673261",
+     "similarity": 0.8383,
+     "rerank_score": 0.9644
+    },
+    {
+     "id": "W2084714454",
+     "similarity": 0.7965,
+     "rerank_score": 0.7946
+    },
+    {
+     "id": "W1930624869",
+     "similarity": 0.7881,
+     "rerank_score": 0.7087
+    },
+    {
+     "id": "W2059989526",
+     "similarity": 0.7874,
+     "rerank_score": 0.5506
+    },
+    {
+     "id": "W3013330736",
+     "similarity": 0.7795,
+     "rerank_score": 0.6506
+    }
+   ]
+  },
+  {
+   "id": "t-ml-06",
+   "retrieved": [
+    {
+     "id": "W2098021754",
+     "similarity": 0.7589
+    },
+    {
+     "id": "W2012942264",
+     "similarity": 0.7565
+    },
+    {
+     "id": "W2099454382",
+     "similarity": 0.7355
+    },
+    {
+     "id": "W2217007515",
+     "similarity": 0.7334
+    },
+    {
+     "id": "W2101807845",
+     "similarity": 0.7287
+    }
+   ]
+  },
+  {
+   "id": "t-ml-07",
+   "retrieved": [
+    {
+     "id": "W3043657149",
+     "similarity": 0.753
+    },
+    {
+     "id": "W2053691501",
+     "similarity": 0.7414
+    },
+    {
+     "id": "W2094924503",
+     "similarity": 0.7406
+    },
+    {
+     "id": "W2782932266",
+     "similarity": 0.7297
+    },
+    {
+     "id": "W4311358050",
+     "similarity": 0.7286
+    }
+   ]
+  },
+  {
+   "id": "t-ml-08",
+   "retrieved": [
+    {
+     "id": "W3187359107",
+     "similarity": 0.7856
+    },
+    {
+     "id": "W2069119359",
+     "similarity": 0.7427
+    },
+    {
+     "id": "W7161912148",
+     "similarity": 0.737
+    },
+    {
+     "id": "W2136464549",
+     "similarity": 0.7163
+    },
+    {
+     "id": "W2420245003",
+     "similarity": 0.703
+    }
+   ]
+  },
+  {
+   "id": "t-dl-01",
+   "retrieved": [
+    {
+     "id": "W2951650375",
+     "similarity": 0.7616
+    },
+    {
+     "id": "W2994081359",
+     "similarity": 0.7513
+    },
+    {
+     "id": "W2618043096",
+     "similarity": 0.7508
+    },
+    {
+     "id": "W2768346313",
+     "similarity": 0.7455
+    },
+    {
+     "id": "W2952204734",
+     "similarity": 0.744
+    }
+   ]
+  },
+  {
+   "id": "t-dl-02",
+   "retrieved": [
+    {
+     "id": "W1904365287",
+     "similarity": 0.7628
+    },
+    {
+     "id": "W2763894180",
+     "similarity": 0.7577
+    },
+    {
+     "id": "W2113839990",
+     "similarity": 0.7471
+    },
+    {
+     "id": "W3000074789",
+     "similarity": 0.7409
+    },
+    {
+     "id": "W3136879969",
+     "similarity": 0.7406
+    }
+   ]
+  },
+  {
+   "id": "t-dl-03",
+   "retrieved": [
+    {
+     "id": "W2944851425",
+     "similarity": 0.8155
+    },
+    {
+     "id": "W2064675550",
+     "similarity": 0.802
+    },
+    {
+     "id": "W2136848157",
+     "similarity": 0.7802
+    },
+    {
+     "id": "W1598796236",
+     "similarity": 0.7672
+    },
+    {
+     "id": "W2754051771",
+     "similarity": 0.7505
+    }
+   ]
+  },
+  {
+   "id": "t-dl-04",
+   "retrieved": [
+    {
+     "id": "W3022265721",
+     "similarity": 0.8959,
+     "rerank_score": 0.9996
+    },
+    {
+     "id": "W2949202705",
+     "similarity": 0.8548,
+     "rerank_score": 0.9933
+    },
+    {
+     "id": "W3187418919",
+     "similarity": 0.8459,
+     "rerank_score": 0.9975
+    },
+    {
+     "id": "W3034885317",
+     "similarity": 0.8295,
+     "rerank_score": 0.9596
+    },
+    {
+     "id": "W3112516115",
+     "similarity": 0.8227,
+     "rerank_score": 0.9976
+    }
+   ]
+  },
+  {
+   "id": "t-dl-05",
+   "retrieved": [
+    {
+     "id": "W2866343820",
+     "similarity": 0.8006
+    },
+    {
+     "id": "W1598796236",
+     "similarity": 0.7712
+    },
+    {
+     "id": "W4402671872",
+     "similarity": 0.7694
+    },
+    {
+     "id": "W4403525040",
+     "similarity": 0.7662
+    },
+    {
+     "id": "W2136036867",
+     "similarity": 0.7595
+    }
+   ]
+  },
+  {
+   "id": "t-dl-06",
+   "retrieved": [
+    {
+     "id": "W2127314673",
+     "similarity": 0.6861
+    },
+    {
+     "id": "W4378501023",
+     "similarity": 0.6755
+    },
+    {
+     "id": "W2962845008",
+     "similarity": 0.6696
+    },
+    {
+     "id": "W1969616664",
+     "similarity": 0.6617
+    },
+    {
+     "id": "W1566289585",
+     "similarity": 0.6607
+    }
+   ]
+  },
+  {
+   "id": "t-dl-07",
+   "retrieved": [
+    {
+     "id": "W1573040851",
+     "similarity": 0.8106,
+     "rerank_score": 0.9044
+    },
+    {
+     "id": "W7208720237",
+     "similarity": 0.7979,
+     "rerank_score": 0.5251
+    },
+    {
+     "id": "W1566289585",
+     "similarity": 0.7858,
+     "rerank_score": 0.8454
+    }
+   ]
+  },
+  {
+   "id": "t-dl-08",
+   "retrieved": [
+    {
+     "id": "W2534068475",
+     "similarity": 0.8298
+    },
+    {
+     "id": "W2242818861",
+     "similarity": 0.772
+    },
+    {
+     "id": "W2072566913",
+     "similarity": 0.7715
+    },
+    {
+     "id": "W3197643364",
+     "similarity": 0.7673
+    },
+    {
+     "id": "W2436219157",
+     "similarity": 0.7673
+    }
+   ]
+  },
+  {
+   "id": "t-econ-01",
+   "retrieved": [
+    {
+     "id": "W2074991346",
+     "similarity": 0.7491
+    },
+    {
+     "id": "W1483979169",
+     "similarity": 0.739
+    },
+    {
+     "id": "W1530036297",
+     "similarity": 0.7343
+    },
+    {
+     "id": "W2072447383",
+     "similarity": 0.7321
+    },
+    {
+     "id": "W2065572315",
+     "similarity": 0.7282
+    }
+   ]
+  },
+  {
+   "id": "t-econ-02",
+   "retrieved": [
+    {
+     "id": "W2003451358",
+     "similarity": 0.7693,
+     "rerank_score": 0.9828
+    },
+    {
+     "id": "W1492318834",
+     "similarity": 0.7474,
+     "rerank_score": 0.7206
+    },
+    {
+     "id": "W1483979169",
+     "similarity": 0.744,
+     "rerank_score": 0.7787
+    },
+    {
+     "id": "W2074206127",
+     "similarity": 0.7427,
+     "rerank_score": 0.5179
+    },
+    {
+     "id": "W3125135614",
+     "similarity": 0.7184,
+     "rerank_score": 0.9371
+    }
+   ]
+  },
+  {
+   "id": "t-econ-03",
+   "retrieved": [
+    {
+     "id": "W2028988097",
+     "similarity": 0.7701
+    },
+    {
+     "id": "W1975063543",
+     "similarity": 0.743
+    },
+    {
+     "id": "W1483979169",
+     "similarity": 0.7283
+    },
+    {
+     "id": "W3125135614",
+     "similarity": 0.7265
+    },
+    {
+     "id": "W2124974534",
+     "similarity": 0.7187
+    }
+   ]
+  },
+  {
+   "id": "t-econ-04",
+   "retrieved": [
+    {
+     "id": "W3121595883",
+     "similarity": 0.7439
+    },
+    {
+     "id": "W2093503007",
+     "similarity": 0.73
+    },
+    {
+     "id": "W2127659392",
+     "similarity": 0.7298
+    },
+    {
+     "id": "W4256569773",
+     "similarity": 0.7187
+    },
+    {
+     "id": "W3123598380",
+     "similarity": 0.7134
+    }
+   ]
+  },
+  {
+   "id": "t-econ-05",
+   "retrieved": [
+    {
+     "id": "W1928774084",
+     "similarity": 0.8555,
+     "rerank_score": 0.9973
+    },
+    {
+     "id": "W2946229544",
+     "similarity": 0.787,
+     "rerank_score": 0.5716
+    },
+    {
+     "id": "W2955799926",
+     "similarity": 0.739,
+     "rerank_score": 0.9858
+    },
+    {
+     "id": "W4306153925",
+     "similarity": 0.7341,
+     "rerank_score": 0.7999
+    },
+    {
+     "id": "W2369986752",
+     "similarity": 0.7029,
+     "rerank_score": 0.5044
+    }
+   ]
+  },
+  {
+   "id": "t-econ-06",
+   "retrieved": [
+    {
+     "id": "W2128180562",
+     "similarity": 0.7698
+    },
+    {
+     "id": "W2020046435",
+     "similarity": 0.7494
+    },
+    {
+     "id": "W4256569773",
+     "similarity": 0.7429
+    },
+    {
+     "id": "W2155441609",
+     "similarity": 0.7398
+    },
+    {
+     "id": "W2081308040",
+     "similarity": 0.7352
+    }
+   ]
+  },
+  {
+   "id": "t-econ-07",
+   "retrieved": [
+    {
+     "id": "W2076301377",
+     "similarity": 0.8204
+    },
+    {
+     "id": "W2320686922",
+     "similarity": 0.7587
+    },
+    {
+     "id": "W2051074140",
+     "similarity": 0.7405
+    },
+    {
+     "id": "W2125534266",
+     "similarity": 0.7349
+    },
+    {
+     "id": "W3121975725",
+     "similarity": 0.7235
+    }
+   ]
+  },
+  {
+   "id": "t-econ-08",
+   "retrieved": [
+    {
+     "id": "W2765638419",
+     "similarity": 0.7361
+    },
+    {
+     "id": "W2022314986",
+     "similarity": 0.736
+    },
+    {
+     "id": "W2074812030",
+     "similarity": 0.7326
+    },
+    {
+     "id": "W1978975086",
+     "similarity": 0.7186
+    },
+    {
+     "id": "W3121786260",
+     "similarity": 0.7114
+    }
+   ]
+  },
+  {
+   "id": "t-fin-01",
+   "retrieved": [
+    {
+     "id": "W2163969674",
+     "similarity": 0.7755
+    },
+    {
+     "id": "W3122780569",
+     "similarity": 0.7523
+    },
+    {
+     "id": "W7214456038",
+     "similarity": 0.7516
+    },
+    {
+     "id": "W2061369663",
+     "similarity": 0.7436
+    },
+    {
+     "id": "W2555763236",
+     "similarity": 0.7402
+    }
+   ]
+  },
+  {
+   "id": "t-fin-02",
+   "retrieved": [
+    {
+     "id": "W2148080284",
+     "similarity": 0.7554
+    },
+    {
+     "id": "W1829764747",
+     "similarity": 0.7452
+    },
+    {
+     "id": "W2157858527",
+     "similarity": 0.7377
+    },
+    {
+     "id": "W2064978316",
+     "similarity": 0.7345
+    },
+    {
+     "id": "W2091205586",
+     "similarity": 0.7344
+    }
+   ]
+  },
+  {
+   "id": "t-fin-03",
+   "retrieved": [
+    {
+     "id": "W2157858527",
+     "similarity": 0.8117,
+     "rerank_score": 0.9706
+    },
+    {
+     "id": "W2179356764",
+     "similarity": 0.7737,
+     "rerank_score": 0.7983
+    },
+    {
+     "id": "W2098612888",
+     "similarity": 0.7673,
+     "rerank_score": 0.6326
+    },
+    {
+     "id": "W2883128068",
+     "similarity": 0.7556,
+     "rerank_score": 0.9557
+    }
+   ]
+  },
+  {
+   "id": "t-fin-04",
+   "retrieved": [
+    {
+     "id": "W2166536772",
+     "similarity": 0.7427
+    },
+    {
+     "id": "W3123598380",
+     "similarity": 0.7423
+    },
+    {
+     "id": "W4225884093",
+     "similarity": 0.7377
+    },
+    {
+     "id": "W1973572831",
+     "similarity": 0.7319
+    },
+    {
+     "id": "W2134807435",
+     "similarity": 0.7308
+    }
+   ]
+  },
+  {
+   "id": "t-fin-05",
+   "retrieved": [
+    {
+     "id": "W3121364726",
+     "similarity": 0.8554,
+     "rerank_score": 0.9957
+    },
+    {
+     "id": "W3121532596",
+     "similarity": 0.8395,
+     "rerank_score": 0.9814
+    },
+    {
+     "id": "W7215032844",
+     "similarity": 0.8334,
+     "rerank_score": 0.9924
+    },
+    {
+     "id": "W2155804346",
+     "similarity": 0.8275,
+     "rerank_score": 0.712
+    },
+    {
+     "id": "W2140585983",
+     "similarity": 0.826,
+     "rerank_score": 0.786
+    }
+   ]
+  },
+  {
+   "id": "t-fin-06",
+   "retrieved": [
+    {
+     "id": "W2113305199",
+     "similarity": 0.7656
+    },
+    {
+     "id": "W2015800048",
+     "similarity": 0.7569
+    },
+    {
+     "id": "W2149170345",
+     "similarity": 0.7519
+    },
+    {
+     "id": "W2104204963",
+     "similarity": 0.7488
+    },
+    {
+     "id": "W3124154869",
+     "similarity": 0.7355
+    }
+   ]
+  },
+  {
+   "id": "t-fin-07",
+   "retrieved": [
+    {
+     "id": "W4312571121",
+     "similarity": 0.7632
+    },
+    {
+     "id": "W2008301397",
+     "similarity": 0.7515
+    },
+    {
+     "id": "W2165053060",
+     "similarity": 0.7497
+    },
+    {
+     "id": "W2139245512",
+     "similarity": 0.7393
+    },
+    {
+     "id": "W2004818833",
+     "similarity": 0.7348
+    }
+   ]
+  },
+  {
+   "id": "t-fin-08",
+   "retrieved": [
+    {
+     "id": "W3126053622",
+     "similarity": 0.8349
+    },
+    {
+     "id": "W3122944446",
+     "similarity": 0.815
+    },
+    {
+     "id": "W3125591525",
+     "similarity": 0.8119
+    },
+    {
+     "id": "W3123118666",
+     "similarity": 0.7864
+    },
+    {
+     "id": "W7214797244",
+     "similarity": 0.7854
+    }
+   ]
+  },
+  {
+   "id": "t-agents-01",
+   "retrieved": [
+    {
+     "id": "W3008686018",
+     "similarity": 0.7735
+    },
+    {
+     "id": "W3199958362",
+     "similarity": 0.743
+    },
+    {
+     "id": "W3007672467",
+     "similarity": 0.7417
+    },
+    {
+     "id": "W4391876619",
+     "similarity": 0.7228
+    },
+    {
+     "id": "W4385572149",
+     "similarity": 0.7121
+    }
+   ]
+  },
+  {
+   "id": "t-agents-02",
+   "retrieved": [
+    {
+     "id": "W4391376033",
+     "similarity": 0.7681,
+     "rerank_score": 0.8315
+    }
+   ]
+  },
+  {
+   "id": "t-agents-03",
+   "retrieved": [
+    {
+     "id": "W4320165837",
+     "similarity": 0.7728
+    },
+    {
+     "id": "W4389518608",
+     "similarity": 0.696
+    },
+    {
+     "id": "W3008686018",
+     "similarity": 0.6888
+    },
+    {
+     "id": "W3199958362",
+     "similarity": 0.6747
+    },
+    {
+     "id": "W4404835216",
+     "similarity": 0.6696
+    }
+   ]
+  },
+  {
+   "id": "t-agents-04",
+   "retrieved": [
+    {
+     "id": "W3199958362",
+     "similarity": 0.7807
+    },
+    {
+     "id": "W4389523706",
+     "similarity": 0.78
+    },
+    {
+     "id": "W4389520103",
+     "similarity": 0.766
+    },
+    {
+     "id": "W4385571271",
+     "similarity": 0.7645
+    },
+    {
+     "id": "W4392359953",
+     "similarity": 0.7582
+    }
+   ]
+  },
+  {
+   "id": "t-agents-05",
+   "retrieved": [
+    {
+     "id": "W3199958362",
+     "similarity": 0.787
+    },
+    {
+     "id": "W4391407054",
+     "similarity": 0.7422
+    },
+    {
+     "id": "W4393160654",
+     "similarity": 0.7416
+    },
+    {
+     "id": "W4200594764",
+     "similarity": 0.7388
+    },
+    {
+     "id": "W4385570481",
+     "similarity": 0.7378
+    }
+   ]
+  },
+  {
+   "id": "t-agents-06",
+   "retrieved": [
+    {
+     "id": "W4401628481",
+     "similarity": 0.7905,
+     "rerank_score": 0.9941
+    },
+    {
+     "id": "W4405185373",
+     "similarity": 0.7854,
+     "rerank_score": 0.9544
+    },
+    {
+     "id": "W4408411093",
+     "similarity": 0.7611,
+     "rerank_score": 0.9618
+    },
+    {
+     "id": "W4413427262",
+     "similarity": 0.758,
+     "rerank_score": 0.9067
+    },
+    {
+     "id": "W4224983028",
+     "similarity": 0.7278,
+     "rerank_score": 0.5783
+    }
+   ]
+  },
+  {
+   "id": "t-agents-07",
+   "retrieved": [
+    {
+     "id": "W3121904249",
+     "similarity": 0.7918
+    },
+    {
+     "id": "W4391136507",
+     "similarity": 0.778
+    },
+    {
+     "id": "W3199958362",
+     "similarity": 0.7683
+    },
+    {
+     "id": "W4404403005",
+     "similarity": 0.7655
+    },
+    {
+     "id": "W3201174429",
+     "similarity": 0.7552
+    }
+   ]
+  },
+  {
+   "id": "t-agents-08",
+   "retrieved": [
+    {
+     "id": "W3205270560",
+     "similarity": 0.8052
+    },
+    {
+     "id": "W4385570984",
+     "similarity": 0.7782
+    },
+    {
+     "id": "W4366330503",
+     "similarity": 0.7556
+    },
+    {
+     "id": "W4400520863",
+     "similarity": 0.7496
+    },
+    {
+     "id": "W3119438769",
+     "similarity": 0.7391
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-01",
+   "retrieved": [
+    {
+     "id": "W2075174112",
+     "similarity": 0.762
+    },
+    {
+     "id": "W2140953464",
+     "similarity": 0.715
+    },
+    {
+     "id": "W2117648703",
+     "similarity": 0.7138
+    },
+    {
+     "id": "W2936268283",
+     "similarity": 0.7085
+    },
+    {
+     "id": "W4285049756",
+     "similarity": 0.6924
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-02",
+   "retrieved": [
+    {
+     "id": "W4310614844",
+     "similarity": 0.8249,
+     "rerank_score": 0.9508
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-03",
+   "retrieved": [
+    {
+     "id": "W2030810346",
+     "similarity": 0.6859
+    },
+    {
+     "id": "W2550346074",
+     "similarity": 0.6706
+    },
+    {
+     "id": "W1973861090",
+     "similarity": 0.6656
+    },
+    {
+     "id": "W1697123834",
+     "similarity": 0.6605
+    },
+    {
+     "id": "W2013936649",
+     "similarity": 0.6544
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-04",
+   "retrieved": [
+    {
+     "id": "W4385576721",
+     "similarity": 0.706
+    },
+    {
+     "id": "W4283704460",
+     "similarity": 0.705
+    },
+    {
+     "id": "W3163687107",
+     "similarity": 0.7041
+    },
+    {
+     "id": "W3000074789",
+     "similarity": 0.7008
+    },
+    {
+     "id": "W2133859873",
+     "similarity": 0.6985
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-05",
+   "retrieved": [
+    {
+     "id": "W2754403750",
+     "similarity": 0.7614
+    },
+    {
+     "id": "W4213108923",
+     "similarity": 0.7208
+    },
+    {
+     "id": "W2903799441",
+     "similarity": 0.7089
+    },
+    {
+     "id": "W2113606713",
+     "similarity": 0.7073
+    },
+    {
+     "id": "W2999561215",
+     "similarity": 0.6952
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-06",
+   "retrieved": []
+  },
+  {
+   "id": "t-cloud-07",
+   "retrieved": [
+    {
+     "id": "W2133943294",
+     "similarity": 0.7765
+    },
+    {
+     "id": "W1964729314",
+     "similarity": 0.7706
+    },
+    {
+     "id": "W2077240273",
+     "similarity": 0.7684
+    },
+    {
+     "id": "W2073126252",
+     "similarity": 0.7626
+    },
+    {
+     "id": "W2035362408",
+     "similarity": 0.7619
+    }
+   ]
+  },
+  {
+   "id": "t-cloud-08",
+   "retrieved": [
+    {
+     "id": "W2109546606",
+     "similarity": 0.7573
+    },
+    {
+     "id": "W2159081109",
+     "similarity": 0.7562
+    },
+    {
+     "id": "W2110374615",
+     "similarity": 0.7528
+    },
+    {
+     "id": "W2764100055",
+     "similarity": 0.7479
+    },
+    {
+     "id": "W4251091605",
+     "similarity": 0.7447
+    }
+   ]
+  },
+  {
+   "id": "o-far-01",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-02",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-03",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-04",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-05",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-06",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-07",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-08",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-09",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-10",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-11",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-12",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-13",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-14",
+   "retrieved": []
+  },
+  {
+   "id": "o-far-15",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-01",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-02",
+   "retrieved": [
+    {
+     "id": "W1523084741",
+     "similarity": 0.6236
+    }
+   ]
+  },
+  {
+   "id": "o-near-03",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-04",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-05",
+   "retrieved": [
+    {
+     "id": "W3125935778",
+     "similarity": 0.6345
+    },
+    {
+     "id": "W3124536211",
+     "similarity": 0.6249
+    }
+   ]
+  },
+  {
+   "id": "o-near-06",
+   "retrieved": [
+    {
+     "id": "W4402474671",
+     "similarity": 0.6543
+    },
+    {
+     "id": "W2796885425",
+     "similarity": 0.6426
+    },
+    {
+     "id": "W2986013765",
+     "similarity": 0.6419
+    },
+    {
+     "id": "W4398234270",
+     "similarity": 0.6354
+    },
+    {
+     "id": "W4399498502",
+     "similarity": 0.6348
+    }
+   ]
+  },
+  {
+   "id": "o-near-07",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-08",
+   "retrieved": [
+    {
+     "id": "W4415724860",
+     "similarity": 0.6701
+    },
+    {
+     "id": "W2127008730",
+     "similarity": 0.6361
+    },
+    {
+     "id": "W2144168223",
+     "similarity": 0.6224
+    }
+   ]
+  },
+  {
+   "id": "o-near-09",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-10",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-11",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-12",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-13",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-14",
+   "retrieved": []
+  },
+  {
+   "id": "o-near-15",
+   "retrieved": []
+  },
+  {
+   "id": "k-stat-01",
+   "retrieved": [
+    {
+     "id": "W2047940964",
+     "similarity": 0.7648
+    },
+    {
+     "id": "W2089458547",
+     "similarity": 0.7647
+    },
+    {
+     "id": "W2146591355",
+     "similarity": 0.7637
+    },
+    {
+     "id": "W2015953751",
+     "similarity": 0.7607
+    },
+    {
+     "id": "W2242741989",
+     "similarity": 0.7604
+    }
+   ]
+  },
+  {
+   "id": "k-stat-02",
+   "retrieved": [
+    {
+     "id": "W2066459332",
+     "similarity": 0.7468
+    },
+    {
+     "id": "W4388276157",
+     "similarity": 0.7449
+    },
+    {
+     "id": "W2149055390",
+     "similarity": 0.7331
+    },
+    {
+     "id": "W3007913393",
+     "similarity": 0.729
+    },
+    {
+     "id": "W1593793857",
+     "similarity": 0.7233
+    }
+   ]
+  },
+  {
+   "id": "k-stat-03",
+   "retrieved": [
+    {
+     "id": "W2017696952",
+     "similarity": 0.7513
+    },
+    {
+     "id": "W2116416291",
+     "similarity": 0.7439
+    },
+    {
+     "id": "W2152977846",
+     "similarity": 0.7338
+    },
+    {
+     "id": "W2067392831",
+     "similarity": 0.7313
+    },
+    {
+     "id": "W2775216473",
+     "similarity": 0.7309
+    }
+   ]
+  },
+  {
+   "id": "k-stat-04",
+   "retrieved": [
+    {
+     "id": "W2121448470",
+     "similarity": 0.7716
+    },
+    {
+     "id": "W2022314986",
+     "similarity": 0.7349
+    },
+    {
+     "id": "W1994823593",
+     "similarity": 0.7261
+    },
+    {
+     "id": "W2033900415",
+     "similarity": 0.7197
+    },
+    {
+     "id": "W2136796925",
+     "similarity": 0.7083
+    }
+   ]
+  },
+  {
+   "id": "k-stat-05",
+   "retrieved": [
+    {
+     "id": "W4247899490",
+     "similarity": 0.7474
+    },
+    {
+     "id": "W101836494",
+     "similarity": 0.7249
+    },
+    {
+     "id": "W2274765283",
+     "similarity": 0.722
+    },
+    {
+     "id": "W4235161296",
+     "similarity": 0.7174
+    },
+    {
+     "id": "W2131670150",
+     "similarity": 0.7171
+    }
+   ]
+  },
+  {
+   "id": "k-stat-06",
+   "retrieved": [
+    {
+     "id": "W1930624869",
+     "similarity": 0.7816
+    },
+    {
+     "id": "W2001614224",
+     "similarity": 0.7744
+    },
+    {
+     "id": "W2113242816",
+     "similarity": 0.7658
+    },
+    {
+     "id": "W3137125108",
+     "similarity": 0.7549
+    },
+    {
+     "id": "W2367397349",
+     "similarity": 0.7544
+    }
+   ]
+  },
+  {
+   "id": "k-stat-07",
+   "retrieved": [
+    {
+     "id": "W2264767503",
+     "similarity": 0.7394
+    },
+    {
+     "id": "W1965359675",
+     "similarity": 0.7311
+    },
+    {
+     "id": "W2123664981",
+     "similarity": 0.7253
+    },
+    {
+     "id": "W2109242212",
+     "similarity": 0.7238
+    },
+    {
+     "id": "W2075642745",
+     "similarity": 0.7195
+    }
+   ]
+  },
+  {
+   "id": "k-stat-08",
+   "retrieved": [
+    {
+     "id": "W2017137572",
+     "similarity": 0.756
+    },
+    {
+     "id": "W4241475070",
+     "similarity": 0.7556
+    },
+    {
+     "id": "W2065787672",
+     "similarity": 0.7361
+    },
+    {
+     "id": "W2144452471",
+     "similarity": 0.7216
+    },
+    {
+     "id": "W2078129874",
+     "similarity": 0.7078
+    }
+   ]
+  },
+  {
+   "id": "k-stat-09",
+   "retrieved": [
+    {
+     "id": "W3026430256",
+     "similarity": 0.8499
+    },
+    {
+     "id": "W3109365969",
+     "similarity": 0.7771
+    },
+    {
+     "id": "W2766678531",
+     "similarity": 0.771
+    },
+    {
+     "id": "W2808535700",
+     "similarity": 0.7705
+    },
+    {
+     "id": "W4401567681",
+     "similarity": 0.76
+    }
+   ]
+  },
+  {
+   "id": "k-stat-10",
+   "retrieved": [
+    {
+     "id": "W2101267973",
+     "similarity": 0.7846
+    },
+    {
+     "id": "W2146591355",
+     "similarity": 0.7804
+    },
+    {
+     "id": "W2169015768",
+     "similarity": 0.7677
+    },
+    {
+     "id": "W2073415627",
+     "similarity": 0.7624
+    },
+    {
+     "id": "W2153204928",
+     "similarity": 0.7616
+    }
+   ]
+  },
+  {
+   "id": "k-stat-11",
+   "retrieved": [
+    {
+     "id": "W2038374320",
+     "similarity": 0.7978
+    },
+    {
+     "id": "W1994403842",
+     "similarity": 0.7832
+    },
+    {
+     "id": "W2962893407",
+     "similarity": 0.783
+    },
+    {
+     "id": "W4295333272",
+     "similarity": 0.7794
+    },
+    {
+     "id": "W2134312057",
+     "similarity": 0.7725
+    }
+   ]
+  },
+  {
+   "id": "k-stat-12",
+   "retrieved": [
+    {
+     "id": "W2168504156",
+     "similarity": 0.7982
+    },
+    {
+     "id": "W2898769006",
+     "similarity": 0.7948
+    },
+    {
+     "id": "W2322260654",
+     "similarity": 0.793
+    },
+    {
+     "id": "W2514487384",
+     "similarity": 0.763
+    },
+    {
+     "id": "W1496753898",
+     "similarity": 0.7492
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-01",
+   "retrieved": [
+    {
+     "id": "W2099737847",
+     "similarity": 0.7655
+    },
+    {
+     "id": "W2062337042",
+     "similarity": 0.7642
+    },
+    {
+     "id": "W2045066934",
+     "similarity": 0.7508
+    },
+    {
+     "id": "W1531653575",
+     "similarity": 0.74
+    },
+    {
+     "id": "W1829241487",
+     "similarity": 0.7395
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-02",
+   "retrieved": [
+    {
+     "id": "W3089136439",
+     "similarity": 0.7141
+    },
+    {
+     "id": "W2234923635",
+     "similarity": 0.7096
+    },
+    {
+     "id": "W2126812464",
+     "similarity": 0.7083
+    },
+    {
+     "id": "W2018450176",
+     "similarity": 0.7069
+    },
+    {
+     "id": "W2177553720",
+     "similarity": 0.7046
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-03",
+   "retrieved": [
+    {
+     "id": "W2017871126",
+     "similarity": 0.7035
+    },
+    {
+     "id": "W2118948465",
+     "similarity": 0.6741
+    },
+    {
+     "id": "W2101603115",
+     "similarity": 0.673
+    },
+    {
+     "id": "W2017401869",
+     "similarity": 0.6675
+    },
+    {
+     "id": "W2416547532",
+     "similarity": 0.6666
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-04",
+   "retrieved": [
+    {
+     "id": "W1533907815",
+     "similarity": 0.8028
+    },
+    {
+     "id": "W2118836230",
+     "similarity": 0.7259
+    },
+    {
+     "id": "W2026618473",
+     "similarity": 0.7251
+    },
+    {
+     "id": "W3124956424",
+     "similarity": 0.7182
+    },
+    {
+     "id": "W1976553079",
+     "similarity": 0.7173
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-05",
+   "retrieved": [
+    {
+     "id": "W1563353245",
+     "similarity": 0.7549
+    },
+    {
+     "id": "W1814346842",
+     "similarity": 0.7525
+    },
+    {
+     "id": "W3121722945",
+     "similarity": 0.7471
+    },
+    {
+     "id": "W2077440153",
+     "similarity": 0.7372
+    },
+    {
+     "id": "W2144210158",
+     "similarity": 0.7321
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-06",
+   "retrieved": [
+    {
+     "id": "W2098212684",
+     "similarity": 0.7447
+    },
+    {
+     "id": "W2103213067",
+     "similarity": 0.7383
+    },
+    {
+     "id": "W3124649769",
+     "similarity": 0.7373
+    },
+    {
+     "id": "W3121722945",
+     "similarity": 0.727
+    },
+    {
+     "id": "W2144210158",
+     "similarity": 0.7254
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-07",
+   "retrieved": [
+    {
+     "id": "W2131667669",
+     "similarity": 0.8018
+    },
+    {
+     "id": "W2121433202",
+     "similarity": 0.7586
+    },
+    {
+     "id": "W4285815151",
+     "similarity": 0.7464
+    },
+    {
+     "id": "W2027457548",
+     "similarity": 0.7374
+    },
+    {
+     "id": "W2147330627",
+     "similarity": 0.729
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-08",
+   "retrieved": [
+    {
+     "id": "W3121722945",
+     "similarity": 0.7948
+    },
+    {
+     "id": "W1570396618",
+     "similarity": 0.7935
+    },
+    {
+     "id": "W4394970975",
+     "similarity": 0.7826
+    },
+    {
+     "id": "W1563353245",
+     "similarity": 0.7817
+    },
+    {
+     "id": "W2005013362",
+     "similarity": 0.7798
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-09",
+   "retrieved": [
+    {
+     "id": "W2042812801",
+     "similarity": 0.7618
+    },
+    {
+     "id": "W2747207142",
+     "similarity": 0.752
+    },
+    {
+     "id": "W2047120335",
+     "similarity": 0.7464
+    },
+    {
+     "id": "W2045066934",
+     "similarity": 0.7388
+    },
+    {
+     "id": "W2148169128",
+     "similarity": 0.7379
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-10",
+   "retrieved": [
+    {
+     "id": "W2138432709",
+     "similarity": 0.7539
+    },
+    {
+     "id": "W2141232370",
+     "similarity": 0.7381
+    },
+    {
+     "id": "W2087986189",
+     "similarity": 0.7369
+    },
+    {
+     "id": "W2523166216",
+     "similarity": 0.7354
+    },
+    {
+     "id": "W2085925457",
+     "similarity": 0.7354
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-11",
+   "retrieved": [
+    {
+     "id": "W2018474251",
+     "similarity": 0.791
+    },
+    {
+     "id": "W3022367431",
+     "similarity": 0.7303
+    },
+    {
+     "id": "W2066413733",
+     "similarity": 0.7282
+    },
+    {
+     "id": "W7127908699",
+     "similarity": 0.726
+    },
+    {
+     "id": "W1970202913",
+     "similarity": 0.72
+    }
+   ]
+  },
+  {
+   "id": "k-ecmt-12",
+   "retrieved": [
+    {
+     "id": "W1689815820",
+     "similarity": 0.7903
+    },
+    {
+     "id": "W2271152496",
+     "similarity": 0.7242
+    },
+    {
+     "id": "W3207393084",
+     "similarity": 0.6967
+    },
+    {
+     "id": "W1815167514",
+     "similarity": 0.6817
+    },
+    {
+     "id": "W2040040446",
+     "similarity": 0.6795
+    }
+   ]
+  },
+  {
+   "id": "k-ml-01",
+   "retrieved": [
+    {
+     "id": "W2132085292",
+     "similarity": 0.753
+    },
+    {
+     "id": "W2048508162",
+     "similarity": 0.7465
+    },
+    {
+     "id": "W1980721798",
+     "similarity": 0.7373
+    },
+    {
+     "id": "W2372554847",
+     "similarity": 0.7305
+    },
+    {
+     "id": "W2754962589",
+     "similarity": 0.7304
+    }
+   ]
+  },
+  {
+   "id": "k-ml-02",
+   "retrieved": [
+    {
+     "id": "W2138402108",
+     "similarity": 0.7465
+    },
+    {
+     "id": "W2136625467",
+     "similarity": 0.7353
+    },
+    {
+     "id": "W2129276500",
+     "similarity": 0.7245
+    },
+    {
+     "id": "W2098395403",
+     "similarity": 0.7192
+    },
+    {
+     "id": "W2160097539",
+     "similarity": 0.7179
+    }
+   ]
+  },
+  {
+   "id": "k-ml-03",
+   "retrieved": [
+    {
+     "id": "W2101807845",
+     "similarity": 0.8486
+    },
+    {
+     "id": "W2092126505",
+     "similarity": 0.8288
+    },
+    {
+     "id": "W2896236534",
+     "similarity": 0.8186
+    },
+    {
+     "id": "W2918408501",
+     "similarity": 0.8091
+    },
+    {
+     "id": "W1993220166",
+     "similarity": 0.7837
+    }
+   ]
+  },
+  {
+   "id": "k-ml-04",
+   "retrieved": [
+    {
+     "id": "W4401568467",
+     "similarity": 0.8302
+    },
+    {
+     "id": "W3171328115",
+     "similarity": 0.8229
+    },
+    {
+     "id": "W2785637175",
+     "similarity": 0.8215
+    },
+    {
+     "id": "W2074346829",
+     "similarity": 0.8191
+    },
+    {
+     "id": "W4226492624",
+     "similarity": 0.8163
+    }
+   ]
+  },
+  {
+   "id": "k-ml-05",
+   "retrieved": [
+    {
+     "id": "W2068133992",
+     "similarity": 0.7705
+    },
+    {
+     "id": "W2136549459",
+     "similarity": 0.6856
+    },
+    {
+     "id": "W4404031085",
+     "similarity": 0.6819
+    },
+    {
+     "id": "W2113327167",
+     "similarity": 0.6777
+    },
+    {
+     "id": "W4417332512",
+     "similarity": 0.673
+    }
+   ]
+  },
+  {
+   "id": "k-ml-06",
+   "retrieved": [
+    {
+     "id": "W4417332512",
+     "similarity": 0.7446
+    },
+    {
+     "id": "W2905938231",
+     "similarity": 0.7357
+    },
+    {
+     "id": "W1973048907",
+     "similarity": 0.7319
+    },
+    {
+     "id": "W2000982976",
+     "similarity": 0.7164
+    },
+    {
+     "id": "W2136625467",
+     "similarity": 0.7122
+    }
+   ]
+  },
+  {
+   "id": "k-ml-07",
+   "retrieved": [
+    {
+     "id": "W2040010062",
+     "similarity": 0.7779
+    },
+    {
+     "id": "W2140102659",
+     "similarity": 0.773
+    },
+    {
+     "id": "W2136256517",
+     "similarity": 0.7708
+    },
+    {
+     "id": "W129457532",
+     "similarity": 0.7677
+    },
+    {
+     "id": "W2149308034",
+     "similarity": 0.7674
+    }
+   ]
+  },
+  {
+   "id": "k-ml-08",
+   "retrieved": [
+    {
+     "id": "W4405231087",
+     "similarity": 0.8197
+    },
+    {
+     "id": "W1678356000",
+     "similarity": 0.7049
+    },
+    {
+     "id": "W2081746825",
+     "similarity": 0.7006
+    },
+    {
+     "id": "W2126292488",
+     "similarity": 0.6975
+    },
+    {
+     "id": "W2899972464",
+     "similarity": 0.689
+    }
+   ]
+  },
+  {
+   "id": "k-ml-09",
+   "retrieved": [
+    {
+     "id": "W2317595875",
+     "similarity": 0.8087
+    },
+    {
+     "id": "W2584994008",
+     "similarity": 0.8009
+    },
+    {
+     "id": "W2780844125",
+     "similarity": 0.7881
+    },
+    {
+     "id": "W2901901222",
+     "similarity": 0.7846
+    },
+    {
+     "id": "W4404031085",
+     "similarity": 0.7821
+    }
+   ]
+  },
+  {
+   "id": "k-ml-10",
+   "retrieved": [
+    {
+     "id": "W4375854202",
+     "similarity": 0.7882
+    },
+    {
+     "id": "W2901901222",
+     "similarity": 0.7841
+    },
+    {
+     "id": "W2912412749",
+     "similarity": 0.7822
+    },
+    {
+     "id": "W2530133016",
+     "similarity": 0.7762
+    },
+    {
+     "id": "W2581853886",
+     "similarity": 0.7751
+    }
+   ]
+  },
+  {
+   "id": "k-ml-11",
+   "retrieved": [
+    {
+     "id": "W4383560185",
+     "similarity": 0.7774
+    },
+    {
+     "id": "W4401568467",
+     "similarity": 0.7682
+    },
+    {
+     "id": "W2074346829",
+     "similarity": 0.7649
+    },
+    {
+     "id": "W4214489515",
+     "similarity": 0.7525
+    },
+    {
+     "id": "W4401608970",
+     "similarity": 0.7492
+    }
+   ]
+  },
+  {
+   "id": "k-ml-12",
+   "retrieved": [
+    {
+     "id": "W1996796871",
+     "similarity": 0.7417
+    },
+    {
+     "id": "W4391170193",
+     "similarity": 0.6866
+    },
+    {
+     "id": "W3046238651",
+     "similarity": 0.68
+    },
+    {
+     "id": "W4391971084",
+     "similarity": 0.6769
+    },
+    {
+     "id": "W4400079353",
+     "similarity": 0.6748
+    }
+   ]
+  },
+  {
+   "id": "k-dl-01",
+   "retrieved": [
+    {
+     "id": "W3034190530",
+     "similarity": 0.7948
+    },
+    {
+     "id": "W3042770487",
+     "similarity": 0.7688
+    },
+    {
+     "id": "W2914953695",
+     "similarity": 0.7638
+    },
+    {
+     "id": "W4320560108",
+     "similarity": 0.7598
+    },
+    {
+     "id": "W2998496395",
+     "similarity": 0.7561
+    }
+   ]
+  },
+  {
+   "id": "k-dl-02",
+   "retrieved": [
+    {
+     "id": "W2065413073",
+     "similarity": 0.7972
+    },
+    {
+     "id": "W2046657367",
+     "similarity": 0.6743
+    },
+    {
+     "id": "W2117410081",
+     "similarity": 0.6612
+    },
+    {
+     "id": "W2011488372",
+     "similarity": 0.6588
+    },
+    {
+     "id": "W4403675417",
+     "similarity": 0.6544
+    }
+   ]
+  },
+  {
+   "id": "k-dl-03",
+   "retrieved": [
+    {
+     "id": "W2119059363",
+     "similarity": 0.8667
+    },
+    {
+     "id": "W2141695047",
+     "similarity": 0.8144
+    },
+    {
+     "id": "W2166116275",
+     "similarity": 0.7941
+    },
+    {
+     "id": "W2113442785",
+     "similarity": 0.7817
+    },
+    {
+     "id": "W2743909828",
+     "similarity": 0.7748
+    }
+   ]
+  },
+  {
+   "id": "k-dl-04",
+   "retrieved": [
+    {
+     "id": "W2473930607",
+     "similarity": 0.874
+    },
+    {
+     "id": "W2560647685",
+     "similarity": 0.8353
+    },
+    {
+     "id": "W2116522068",
+     "similarity": 0.8342
+    },
+    {
+     "id": "W2113839990",
+     "similarity": 0.8308
+    },
+    {
+     "id": "W3030364939",
+     "similarity": 0.8202
+    }
+   ]
+  },
+  {
+   "id": "k-dl-05",
+   "retrieved": [
+    {
+     "id": "W2938470389",
+     "similarity": 0.7127
+    },
+    {
+     "id": "W4385322442",
+     "similarity": 0.6827
+    },
+    {
+     "id": "W1932198206",
+     "similarity": 0.6789
+    },
+    {
+     "id": "W2618043096",
+     "similarity": 0.6776
+    },
+    {
+     "id": "W2986013765",
+     "similarity": 0.6772
+    }
+   ]
+  },
+  {
+   "id": "k-dl-06",
+   "retrieved": [
+    {
+     "id": "W1945616565",
+     "similarity": 0.7986
+    },
+    {
+     "id": "W2963178695",
+     "similarity": 0.7735
+    },
+    {
+     "id": "W2516574342",
+     "similarity": 0.7699
+    },
+    {
+     "id": "W2963564844",
+     "similarity": 0.7575
+    },
+    {
+     "id": "W2408141691",
+     "similarity": 0.7574
+    }
+   ]
+  },
+  {
+   "id": "k-dl-07",
+   "retrieved": [
+    {
+     "id": "W4375868894",
+     "similarity": 0.7535
+    },
+    {
+     "id": "W2806365455",
+     "similarity": 0.7401
+    },
+    {
+     "id": "W2399421683",
+     "similarity": 0.7397
+    },
+    {
+     "id": "W2963384510",
+     "similarity": 0.7356
+    },
+    {
+     "id": "W1975062332",
+     "similarity": 0.7249
+    }
+   ]
+  },
+  {
+   "id": "k-dl-08",
+   "retrieved": [
+    {
+     "id": "W2963698657",
+     "similarity": 0.8029
+    },
+    {
+     "id": "W2619516334",
+     "similarity": 0.7915
+    },
+    {
+     "id": "W2912290085",
+     "similarity": 0.7914
+    },
+    {
+     "id": "W2907225497",
+     "similarity": 0.7473
+    },
+    {
+     "id": "W2951650375",
+     "similarity": 0.7442
+    }
+   ]
+  },
+  {
+   "id": "k-dl-09",
+   "retrieved": [
+    {
+     "id": "W2727431395",
+     "similarity": 0.6757
+    },
+    {
+     "id": "W2963016445",
+     "similarity": 0.6568
+    },
+    {
+     "id": "W2959364614",
+     "similarity": 0.6565
+    },
+    {
+     "id": "W3134299861",
+     "similarity": 0.6553
+    },
+    {
+     "id": "W2342840547",
+     "similarity": 0.6552
+    }
+   ]
+  },
+  {
+   "id": "k-dl-10",
+   "retrieved": [
+    {
+     "id": "W3113725425",
+     "similarity": 0.7083
+    },
+    {
+     "id": "W2319920447",
+     "similarity": 0.7057
+    },
+    {
+     "id": "W4312337491",
+     "similarity": 0.7035
+    },
+    {
+     "id": "W2172136128",
+     "similarity": 0.7031
+    },
+    {
+     "id": "W2782177096",
+     "similarity": 0.6988
+    }
+   ]
+  },
+  {
+   "id": "k-dl-11",
+   "retrieved": [
+    {
+     "id": "W3030364939",
+     "similarity": 0.78
+    },
+    {
+     "id": "W3163939464",
+     "similarity": 0.7709
+    },
+    {
+     "id": "W2798836702",
+     "similarity": 0.7687
+    },
+    {
+     "id": "W2954929116",
+     "similarity": 0.7629
+    },
+    {
+     "id": "W2948734064",
+     "similarity": 0.7622
+    }
+   ]
+  },
+  {
+   "id": "k-dl-12",
+   "retrieved": [
+    {
+     "id": "W2033590892",
+     "similarity": 0.762
+    },
+    {
+     "id": "W2159156271",
+     "similarity": 0.7569
+    },
+    {
+     "id": "W2170616854",
+     "similarity": 0.7532
+    },
+    {
+     "id": "W2089458547",
+     "similarity": 0.7528
+    },
+    {
+     "id": "W2161984370",
+     "similarity": 0.7514
+    }
+   ]
+  },
+  {
+   "id": "k-econ-01",
+   "retrieved": [
+    {
+     "id": "W1972956294",
+     "similarity": 0.723
+    },
+    {
+     "id": "W2161007982",
+     "similarity": 0.7185
+    },
+    {
+     "id": "W2128180562",
+     "similarity": 0.7174
+    },
+    {
+     "id": "W1966910378",
+     "similarity": 0.7087
+    },
+    {
+     "id": "W2124884000",
+     "similarity": 0.7063
+    }
+   ]
+  },
+  {
+   "id": "k-econ-02",
+   "retrieved": [
+    {
+     "id": "W1522102469",
+     "similarity": 0.785
+    },
+    {
+     "id": "W2777225720",
+     "similarity": 0.6996
+    },
+    {
+     "id": "W87647160",
+     "similarity": 0.688
+    },
+    {
+     "id": "W2018450176",
+     "similarity": 0.6868
+    },
+    {
+     "id": "W2621231400",
+     "similarity": 0.685
+    }
+   ]
+  },
+  {
+   "id": "k-econ-03",
+   "retrieved": [
+    {
+     "id": "W3121835984",
+     "similarity": 0.711
+    },
+    {
+     "id": "W2765638419",
+     "similarity": 0.7088
+    },
+    {
+     "id": "W3121421445",
+     "similarity": 0.7053
+    },
+    {
+     "id": "W2923973045",
+     "similarity": 0.7022
+    },
+    {
+     "id": "W2768223287",
+     "similarity": 0.6976
+    }
+   ]
+  },
+  {
+   "id": "k-econ-04",
+   "retrieved": [
+    {
+     "id": "W2104456410",
+     "similarity": 0.8249
+    },
+    {
+     "id": "W2098684211",
+     "similarity": 0.7246
+    },
+    {
+     "id": "W2034309299",
+     "similarity": 0.722
+    },
+    {
+     "id": "W2169478177",
+     "similarity": 0.7191
+    },
+    {
+     "id": "W3122438891",
+     "similarity": 0.7153
+    }
+   ]
+  },
+  {
+   "id": "k-econ-05",
+   "retrieved": [
+    {
+     "id": "W2074991346",
+     "similarity": 0.7552
+    },
+    {
+     "id": "W1530036297",
+     "similarity": 0.7481
+    },
+    {
+     "id": "W2072447383",
+     "similarity": 0.7472
+    },
+    {
+     "id": "W2923973045",
+     "similarity": 0.7379
+    },
+    {
+     "id": "W2125534266",
+     "similarity": 0.7199
+    }
+   ]
+  },
+  {
+   "id": "k-econ-06",
+   "retrieved": [
+    {
+     "id": "W2161280218",
+     "similarity": 0.7174
+    },
+    {
+     "id": "W1684540946",
+     "similarity": 0.7137
+    },
+    {
+     "id": "W115034395",
+     "similarity": 0.7114
+    },
+    {
+     "id": "W2398208536",
+     "similarity": 0.7076
+    },
+    {
+     "id": "W2128180562",
+     "similarity": 0.701
+    }
+   ]
+  },
+  {
+   "id": "k-econ-07",
+   "retrieved": [
+    {
+     "id": "W4256569773",
+     "similarity": 0.7624
+    },
+    {
+     "id": "W1510048707",
+     "similarity": 0.7203
+    },
+    {
+     "id": "W2155441609",
+     "similarity": 0.7105
+    },
+    {
+     "id": "W2907798246",
+     "similarity": 0.6962
+    },
+    {
+     "id": "W2119942364",
+     "similarity": 0.6886
+    }
+   ]
+  },
+  {
+   "id": "k-econ-08",
+   "retrieved": [
+    {
+     "id": "W2892228580",
+     "similarity": 0.7226
+    },
+    {
+     "id": "W2149530077",
+     "similarity": 0.7149
+    },
+    {
+     "id": "W2891903900",
+     "similarity": 0.6914
+    },
+    {
+     "id": "W3121786260",
+     "similarity": 0.6867
+    },
+    {
+     "id": "W4379621916",
+     "similarity": 0.6749
+    }
+   ]
+  },
+  {
+   "id": "k-econ-09",
+   "retrieved": [
+    {
+     "id": "W2070066727",
+     "similarity": 0.6735
+    },
+    {
+     "id": "W2065572315",
+     "similarity": 0.6717
+    },
+    {
+     "id": "W2167468761",
+     "similarity": 0.6669
+    },
+    {
+     "id": "W2320686922",
+     "similarity": 0.6471
+    },
+    {
+     "id": "W2472093980",
+     "similarity": 0.6456
+    }
+   ]
+  },
+  {
+   "id": "k-econ-10",
+   "retrieved": [
+    {
+     "id": "W4254928272",
+     "similarity": 0.7886
+    },
+    {
+     "id": "W2155106011",
+     "similarity": 0.7677
+    },
+    {
+     "id": "W3122398539",
+     "similarity": 0.7539
+    },
+    {
+     "id": "W2135167672",
+     "similarity": 0.7539
+    },
+    {
+     "id": "W1714264005",
+     "similarity": 0.74
+    }
+   ]
+  },
+  {
+   "id": "k-econ-11",
+   "retrieved": [
+    {
+     "id": "W2584499795",
+     "similarity": 0.7883
+    },
+    {
+     "id": "W2099302229",
+     "similarity": 0.7818
+    },
+    {
+     "id": "W2105510466",
+     "similarity": 0.7791
+    },
+    {
+     "id": "W4394708891",
+     "similarity": 0.7711
+    },
+    {
+     "id": "W4413969852",
+     "similarity": 0.7682
+    }
+   ]
+  },
+  {
+   "id": "k-econ-12",
+   "retrieved": [
+    {
+     "id": "W4411326347",
+     "similarity": 0.7675
+    },
+    {
+     "id": "W2126180267",
+     "similarity": 0.7248
+    },
+    {
+     "id": "W2054825348",
+     "similarity": 0.722
+    },
+    {
+     "id": "W3122610053",
+     "similarity": 0.7184
+    },
+    {
+     "id": "W1989930905",
+     "similarity": 0.718
+    }
+   ]
+  },
+  {
+   "id": "k-fin-01",
+   "retrieved": [
+    {
+     "id": "W2128633294",
+     "similarity": 0.8367
+    },
+    {
+     "id": "W3125780646",
+     "similarity": 0.8124
+    },
+    {
+     "id": "W3123993840",
+     "similarity": 0.8048
+    },
+    {
+     "id": "W3121467893",
+     "similarity": 0.7821
+    },
+    {
+     "id": "W1972578155",
+     "similarity": 0.782
+    }
+   ]
+  },
+  {
+   "id": "k-fin-02",
+   "retrieved": [
+    {
+     "id": "W2105075483",
+     "similarity": 0.8356
+    },
+    {
+     "id": "W7214941567",
+     "similarity": 0.7846
+    },
+    {
+     "id": "W2016207894",
+     "similarity": 0.7829
+    },
+    {
+     "id": "W3119242104",
+     "similarity": 0.7818
+    },
+    {
+     "id": "W3017452399",
+     "similarity": 0.7724
+    }
+   ]
+  },
+  {
+   "id": "k-fin-03",
+   "retrieved": [
+    {
+     "id": "W3124451138",
+     "similarity": 0.79
+    },
+    {
+     "id": "W3122893280",
+     "similarity": 0.7745
+    },
+    {
+     "id": "W2167141920",
+     "similarity": 0.7606
+    },
+    {
+     "id": "W2110602778",
+     "similarity": 0.759
+    },
+    {
+     "id": "W2146142289",
+     "similarity": 0.7489
+    }
+   ]
+  },
+  {
+   "id": "k-fin-04",
+   "retrieved": [
+    {
+     "id": "W1579646989",
+     "similarity": 0.8071
+    },
+    {
+     "id": "W2005432509",
+     "similarity": 0.7612
+    },
+    {
+     "id": "W1980819910",
+     "similarity": 0.749
+    },
+    {
+     "id": "W2054825348",
+     "similarity": 0.7327
+    },
+    {
+     "id": "W3122935004",
+     "similarity": 0.7309
+    }
+   ]
+  },
+  {
+   "id": "k-fin-05",
+   "retrieved": [
+    {
+     "id": "W3121877964",
+     "similarity": 0.7687
+    },
+    {
+     "id": "W1663622626",
+     "similarity": 0.7579
+    },
+    {
+     "id": "W3123097597",
+     "similarity": 0.7482
+    },
+    {
+     "id": "W3126074134",
+     "similarity": 0.7438
+    },
+    {
+     "id": "W2183194451",
+     "similarity": 0.7421
+    }
+   ]
+  },
+  {
+   "id": "k-fin-06",
+   "retrieved": [
+    {
+     "id": "W2126812464",
+     "similarity": 0.8352
+    },
+    {
+     "id": "W1492887676",
+     "similarity": 0.8185
+    },
+    {
+     "id": "W3122460317",
+     "similarity": 0.8172
+    },
+    {
+     "id": "W2768223287",
+     "similarity": 0.8027
+    },
+    {
+     "id": "W2015244104",
+     "similarity": 0.7972
+    }
+   ]
+  },
+  {
+   "id": "k-fin-07",
+   "retrieved": [
+    {
+     "id": "W2033772453",
+     "similarity": 0.7425
+    },
+    {
+     "id": "W2143173505",
+     "similarity": 0.7399
+    },
+    {
+     "id": "W2165723500",
+     "similarity": 0.7395
+    },
+    {
+     "id": "W2055337889",
+     "similarity": 0.7345
+    },
+    {
+     "id": "W2328819985",
+     "similarity": 0.7294
+    }
+   ]
+  },
+  {
+   "id": "k-fin-08",
+   "retrieved": [
+    {
+     "id": "W2571151137",
+     "similarity": 0.7661
+    },
+    {
+     "id": "W3123460634",
+     "similarity": 0.7574
+    },
+    {
+     "id": "W2000062594",
+     "similarity": 0.7291
+    },
+    {
+     "id": "W3124818491",
+     "similarity": 0.7256
+    },
+    {
+     "id": "W3125160976",
+     "similarity": 0.7231
+    }
+   ]
+  },
+  {
+   "id": "k-fin-09",
+   "retrieved": [
+    {
+     "id": "W3122812694",
+     "similarity": 0.7592
+    },
+    {
+     "id": "W1559496943",
+     "similarity": 0.7551
+    },
+    {
+     "id": "W1873829009",
+     "similarity": 0.737
+    },
+    {
+     "id": "W2100070642",
+     "similarity": 0.7246
+    },
+    {
+     "id": "W2969431266",
+     "similarity": 0.7185
+    }
+   ]
+  },
+  {
+   "id": "k-fin-10",
+   "retrieved": [
+    {
+     "id": "W3121877964",
+     "similarity": 0.7269
+    },
+    {
+     "id": "W2100935590",
+     "similarity": 0.7253
+    },
+    {
+     "id": "W2002471006",
+     "similarity": 0.7175
+    },
+    {
+     "id": "W3123097597",
+     "similarity": 0.7072
+    },
+    {
+     "id": "W2153524550",
+     "similarity": 0.7004
+    }
+   ]
+  },
+  {
+   "id": "k-fin-11",
+   "retrieved": [
+    {
+     "id": "W4388690350",
+     "similarity": 0.8302
+    },
+    {
+     "id": "W7133622395",
+     "similarity": 0.7267
+    },
+    {
+     "id": "W4206248381",
+     "similarity": 0.7228
+    },
+    {
+     "id": "W4404334681",
+     "similarity": 0.7188
+    },
+    {
+     "id": "W2595236609",
+     "similarity": 0.7124
+    }
+   ]
+  },
+  {
+   "id": "k-fin-12",
+   "retrieved": [
+    {
+     "id": "W2933434903",
+     "similarity": 0.8235
+    },
+    {
+     "id": "W2161286290",
+     "similarity": 0.7871
+    },
+    {
+     "id": "W2233654803",
+     "similarity": 0.7617
+    },
+    {
+     "id": "W2123888799",
+     "similarity": 0.7533
+    },
+    {
+     "id": "W3121543166",
+     "similarity": 0.7435
+    }
+   ]
+  },
+  {
+   "id": "k-agents-01",
+   "retrieved": [
+    {
+     "id": "W4389519226",
+     "similarity": 0.7649
+    },
+    {
+     "id": "W3166846774",
+     "similarity": 0.754
+    },
+    {
+     "id": "W3153451655",
+     "similarity": 0.7379
+    },
+    {
+     "id": "W3205270560",
+     "similarity": 0.7376
+    },
+    {
+     "id": "W4301393026",
+     "similarity": 0.7357
+    }
+   ]
+  },
+  {
+   "id": "k-agents-02",
+   "retrieved": [
+    {
+     "id": "W4317898419",
+     "similarity": 0.6873
+    },
+    {
+     "id": "W2096781676",
+     "similarity": 0.6737
+    },
+    {
+     "id": "W4406152279",
+     "similarity": 0.6663
+    },
+    {
+     "id": "W4381587418",
+     "similarity": 0.6633
+    },
+    {
+     "id": "W4404509535",
+     "similarity": 0.6618
+    }
+   ]
+  },
+  {
+   "id": "k-agents-03",
+   "retrieved": [
+    {
+     "id": "W3199958362",
+     "similarity": 0.7174
+    },
+    {
+     "id": "W4389519585",
+     "similarity": 0.7117
+    },
+    {
+     "id": "W4385570984",
+     "similarity": 0.7049
+    },
+    {
+     "id": "W4414677042",
+     "similarity": 0.7012
+    },
+    {
+     "id": "W2137819283",
+     "similarity": 0.6982
+    }
+   ]
+  },
+  {
+   "id": "k-agents-04",
+   "retrieved": [
+    {
+     "id": "W4391876619",
+     "similarity": 0.745
+    },
+    {
+     "id": "W4401176373",
+     "similarity": 0.7415
+    },
+    {
+     "id": "W4389519226",
+     "similarity": 0.6971
+    },
+    {
+     "id": "W4411403346",
+     "similarity": 0.697
+    },
+    {
+     "id": "W4404403005",
+     "similarity": 0.6831
+    }
+   ]
+  },
+  {
+   "id": "k-agents-05",
+   "retrieved": [
+    {
+     "id": "W4392202731",
+     "similarity": 0.7396
+    },
+    {
+     "id": "W3206079177",
+     "similarity": 0.7392
+    },
+    {
+     "id": "W4385571689",
+     "similarity": 0.7266
+    },
+    {
+     "id": "W4389574762",
+     "similarity": 0.7254
+    },
+    {
+     "id": "W4389520103",
+     "similarity": 0.7211
+    }
+   ]
+  },
+  {
+   "id": "k-agents-06",
+   "retrieved": [
+    {
+     "id": "W4389520670",
+     "similarity": 0.7626
+    },
+    {
+     "id": "W3199958362",
+     "similarity": 0.7595
+    },
+    {
+     "id": "W3008686018",
+     "similarity": 0.7395
+    },
+    {
+     "id": "W4385570481",
+     "similarity": 0.7314
+    },
+    {
+     "id": "W4320165837",
+     "similarity": 0.7249
+    }
+   ]
+  },
+  {
+   "id": "k-agents-07",
+   "retrieved": [
+    {
+     "id": "W4319996831",
+     "similarity": 0.7917
+    },
+    {
+     "id": "W4405185373",
+     "similarity": 0.7568
+    },
+    {
+     "id": "W4387937021",
+     "similarity": 0.7503
+    },
+    {
+     "id": "W4396723768",
+     "similarity": 0.7442
+    },
+    {
+     "id": "W4389991792",
+     "similarity": 0.7262
+    }
+   ]
+  },
+  {
+   "id": "k-agents-08",
+   "retrieved": [
+    {
+     "id": "W4390054202",
+     "similarity": 0.7816
+    },
+    {
+     "id": "W4411627694",
+     "similarity": 0.7725
+    },
+    {
+     "id": "W4398194304",
+     "similarity": 0.7462
+    },
+    {
+     "id": "W4392773210",
+     "similarity": 0.7456
+    },
+    {
+     "id": "W4280651558",
+     "similarity": 0.7331
+    }
+   ]
+  },
+  {
+   "id": "k-agents-09",
+   "retrieved": [
+    {
+     "id": "W3164972323",
+     "similarity": 0.7841
+    },
+    {
+     "id": "W3130319171",
+     "similarity": 0.7706
+    },
+    {
+     "id": "W4388691863",
+     "similarity": 0.7685
+    },
+    {
+     "id": "W3166846774",
+     "similarity": 0.7685
+    },
+    {
+     "id": "W4389520455",
+     "similarity": 0.764
+    }
+   ]
+  },
+  {
+   "id": "k-agents-10",
+   "retrieved": [
+    {
+     "id": "W3177765786",
+     "similarity": 0.7562
+    },
+    {
+     "id": "W4388691863",
+     "similarity": 0.7432
+    },
+    {
+     "id": "W4320165837",
+     "similarity": 0.7417
+    },
+    {
+     "id": "W4385570984",
+     "similarity": 0.7409
+    },
+    {
+     "id": "W4392358084",
+     "similarity": 0.7389
+    }
+   ]
+  },
+  {
+   "id": "k-agents-11",
+   "retrieved": [
+    {
+     "id": "W4407236106",
+     "similarity": 0.7569
+    },
+    {
+     "id": "W4403935496",
+     "similarity": 0.7113
+    },
+    {
+     "id": "W3162609778",
+     "similarity": 0.7111
+    },
+    {
+     "id": "W4376632242",
+     "similarity": 0.6983
+    },
+    {
+     "id": "W3200756921",
+     "similarity": 0.6904
+    }
+   ]
+  },
+  {
+   "id": "k-agents-12",
+   "retrieved": [
+    {
+     "id": "W4410232646",
+     "similarity": 0.7449
+    },
+    {
+     "id": "W4394877296",
+     "similarity": 0.7442
+    },
+    {
+     "id": "W4391301614",
+     "similarity": 0.7408
+    },
+    {
+     "id": "W4386120650",
+     "similarity": 0.7371
+    },
+    {
+     "id": "W4404509535",
+     "similarity": 0.7361
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-01",
+   "retrieved": [
+    {
+     "id": "W3186860860",
+     "similarity": 0.7333
+    },
+    {
+     "id": "W2026205964",
+     "similarity": 0.7017
+    },
+    {
+     "id": "W2044283526",
+     "similarity": 0.6963
+    },
+    {
+     "id": "W4230034153",
+     "similarity": 0.6825
+    },
+    {
+     "id": "W2010042648",
+     "similarity": 0.6759
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-02",
+   "retrieved": [
+    {
+     "id": "W2170616854",
+     "similarity": 0.761
+    },
+    {
+     "id": "W3011693683",
+     "similarity": 0.7379
+    },
+    {
+     "id": "W4406245347",
+     "similarity": 0.7304
+    },
+    {
+     "id": "W2033590892",
+     "similarity": 0.7279
+    },
+    {
+     "id": "W2047940964",
+     "similarity": 0.7246
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-03",
+   "retrieved": [
+    {
+     "id": "W2039179345",
+     "similarity": 0.7375
+    },
+    {
+     "id": "W4243947286",
+     "similarity": 0.6834
+    },
+    {
+     "id": "W2094969361",
+     "similarity": 0.6804
+    },
+    {
+     "id": "W2151182669",
+     "similarity": 0.6803
+    },
+    {
+     "id": "W2109065830",
+     "similarity": 0.6795
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-04",
+   "retrieved": [
+    {
+     "id": "W2105772643",
+     "similarity": 0.8034
+    },
+    {
+     "id": "W2113751407",
+     "similarity": 0.7948
+    },
+    {
+     "id": "W4244583165",
+     "similarity": 0.7781
+    },
+    {
+     "id": "W2100357382",
+     "similarity": 0.7653
+    },
+    {
+     "id": "W2108179552",
+     "similarity": 0.7651
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-05",
+   "retrieved": [
+    {
+     "id": "W2074537838",
+     "similarity": 0.7816
+    },
+    {
+     "id": "W2523163098",
+     "similarity": 0.6628
+    },
+    {
+     "id": "W1967042038",
+     "similarity": 0.6478
+    },
+    {
+     "id": "W4401383783",
+     "similarity": 0.6447
+    },
+    {
+     "id": "W4323311364",
+     "similarity": 0.6341
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-06",
+   "retrieved": [
+    {
+     "id": "W2159081109",
+     "similarity": 0.8339
+    },
+    {
+     "id": "W2110374615",
+     "similarity": 0.826
+    },
+    {
+     "id": "W2109546606",
+     "similarity": 0.8063
+    },
+    {
+     "id": "W2541557612",
+     "similarity": 0.7995
+    },
+    {
+     "id": "W4251091605",
+     "similarity": 0.799
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-07",
+   "retrieved": [
+    {
+     "id": "W2553252622",
+     "similarity": 0.8094
+    },
+    {
+     "id": "W4312273106",
+     "similarity": 0.7517
+    },
+    {
+     "id": "W3165186175",
+     "similarity": 0.7416
+    },
+    {
+     "id": "W1971795744",
+     "similarity": 0.741
+    },
+    {
+     "id": "W4384345635",
+     "similarity": 0.7401
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-08",
+   "retrieved": [
+    {
+     "id": "W2899382568",
+     "similarity": 0.8021
+    },
+    {
+     "id": "W2126906505",
+     "similarity": 0.789
+    },
+    {
+     "id": "W2035362408",
+     "similarity": 0.7832
+    },
+    {
+     "id": "W2131848219",
+     "similarity": 0.769
+    },
+    {
+     "id": "W2073126252",
+     "similarity": 0.767
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-09",
+   "retrieved": [
+    {
+     "id": "W2094924503",
+     "similarity": 0.8613
+    },
+    {
+     "id": "W2107263349",
+     "similarity": 0.8273
+    },
+    {
+     "id": "W2053691501",
+     "similarity": 0.7763
+    },
+    {
+     "id": "W2039157918",
+     "similarity": 0.7529
+    },
+    {
+     "id": "W2137723287",
+     "similarity": 0.752
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-10",
+   "retrieved": [
+    {
+     "id": "W2052960791",
+     "similarity": 0.7995
+    },
+    {
+     "id": "W1964729314",
+     "similarity": 0.7761
+    },
+    {
+     "id": "W2035362408",
+     "similarity": 0.7727
+    },
+    {
+     "id": "W2118153508",
+     "similarity": 0.7549
+    },
+    {
+     "id": "W2100198355",
+     "similarity": 0.7469
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-11",
+   "retrieved": [
+    {
+     "id": "W2062665115",
+     "similarity": 0.7224
+    },
+    {
+     "id": "W2039179345",
+     "similarity": 0.6829
+    },
+    {
+     "id": "W2000876023",
+     "similarity": 0.6687
+    },
+    {
+     "id": "W2124074197",
+     "similarity": 0.6676
+    },
+    {
+     "id": "W2148317584",
+     "similarity": 0.6666
+    }
+   ]
+  },
+  {
+   "id": "k-cloud-12",
+   "retrieved": [
+    {
+     "id": "W2094969361",
+     "similarity": 0.7304
+    },
+    {
+     "id": "W1977661221",
+     "similarity": 0.6797
+    },
+    {
+     "id": "W2109065830",
+     "similarity": 0.6771
+    },
+    {
+     "id": "W1989932424",
+     "similarity": 0.6769
+    },
+    {
+     "id": "W2160401437",
+     "similarity": 0.6733
+    }
+   ]
+  }
+ ]
+}

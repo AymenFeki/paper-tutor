@@ -2,6 +2,22 @@
 
 How well paper-tutor finds relevant papers, refuses off-topic questions and cites its sources. The data lives in this folder: test questions (`questions.yaml`, `out_of_scope.yaml`, `keyword_queries.yaml`), relevance judgments (`judgments.yaml`), retrieval results (`results/`) and faithfulness runs (`faithfulness/`). Back to the [main README](../README.md).
 
+## Held-out test set
+
+The numbers to rely on are in [report/report.md](report/report.md): 190 held-out queries
+(`testset/queries.yaml`), blind relevance labels for the top 5 of both arms
+(`testset/relevance_labels.csv`, LLM-generated, not yet validated by a human), Wilson and
+bootstrap intervals, a paired test of the reranker with its power, scope results, a
+failure taxonomy, and 96 tutor answers judged for groundedness by two LLM judges
+(`testset/answers.json`, `testset/answer_labels.csv`) with their agreement. How the set was built: [docs/labelling-protocol.md](../docs/labelling-protocol.md).
+`make eval-report` regenerates the report from the files in this folder.
+
+Everything below is the **development set**: the 34 questions on which the reranker, the
+hybrid switch and the thresholds were chosen. Its results describe how those choices were
+made; they overstate how well the choices work on new queries. In particular, the reranker's
+gain below (25/34 → 30/34 pooled hit@5; exact McNemar p = 0.125) shrinks to +1.9 points on
+the test set (bootstrap interval [−3.1, +6.9] points; McNemar p = 0.63).
+
 ## Retrieval
 
 34 test questions (`eval/questions.yaml`): 32 written for one specific paper each (4 per
@@ -69,13 +85,16 @@ so these are lower bounds:
 
 What this shows:
 
-- **The reranker helps**: it finds a relevant paper in the top 5 for 30 of 34 questions
-  (vector search: 25) and ranks it higher (MRR 0.76 vs 0.64). This is why it is on.
+- **The reranker looked better here**: it finds a relevant paper in the top 5 for 30 of 34
+  questions (vector search: 25) and ranks it higher (MRR 0.76 vs 0.64). This is why it was
+  switched on. On the held-out test set the gain did not hold up (hit@5 +0.019, 95% CI
+  [−0.031, 0.069]; see [report/report.md](report/report.md)).
 - **Hybrid search hurts on its own** (MRR 0.64 → 0.50): full-text search pushes up papers
   that share words with the question but answer something else. On top of the
   reranker it adds nothing (0.72 vs 0.76), so it stays off.
-- The intervals still overlap: with 34 questions the reranker's gain is a clear signal,
-  but the close variants cannot be ranked against each other.
+- The intervals overlap: with 34 questions even the reranker's gain is not significant
+  (exact McNemar p = 0.125, power 0.32), and the close variants cannot be ranked against
+  each other.
 - The bge-small and Qwen3 rows still have 14 and 16 unjudged top-5 papers (the 6 newer
   questions were never pooled for them), so their numbers may be a little too low.
 

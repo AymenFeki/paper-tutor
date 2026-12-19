@@ -1,0 +1,1021 @@
+# Retrieval test set (held out): see docs/labelling-protocol.md for how it was built.
+# stratum: known_item (written for one sampled paper), topic_first (written from a syllabus
+# learn item without reading any abstract), out_of_scope_far / out_of_scope_near.
+# Queries are never changed or removed after the first retrieval run.
+
+- id: t-stat-01
+  query: My outcome is a count of doctor visits with lots of zeros. Which regression model should I use instead of ordinary least squares?
+  area: statistics
+  stratum: topic_first
+  learn: Regression and generalised linear models
+- id: t-stat-02
+  query: Students are nested in classes and classes in schools. How do I model test scores without pretending all observations are independent?
+  area: statistics
+  stratum: topic_first
+  learn: Mixed and multilevel models
+- id: t-stat-03
+  query: How do I choose how wiggly a smooth curve should be when I fit a nonlinear effect of age?
+  area: statistics
+  stratum: topic_first
+  learn: Additive models and splines
+- id: t-stat-04
+  query: ridge versus lasso with correlated predictors
+  area: statistics
+  stratum: topic_first
+  learn: Regularisation and variable selection
+- id: t-stat-05
+  query: How can I tell whether my Markov chains have converged before I trust the posterior summaries?
+  area: statistics
+  stratum: topic_first
+  learn: MCMC and computational methods
+- id: t-stat-06
+  query: I only have observational data on who got the treatment. How can I estimate its effect when treated and untreated people differ in many ways?
+  area: statistics
+  stratum: topic_first
+  learn: Causal inference
+- id: t-stat-07
+  query: conformal prediction coverage guarantee
+  area: statistics
+  stratum: topic_first
+  learn: Resampling and uncertainty
+- id: t-stat-08
+  query: How do I find groups of nodes that connect more with each other than with the rest of a network?
+  area: statistics
+  stratum: topic_first
+  learn: Network analysis
+- id: t-ecmt-01
+  query: When should I use fixed effects instead of random effects for data that follows the same firms over many years?
+  area: econometrics
+  stratum: topic_first
+  learn: Panel data methods
+- id: t-ecmt-02
+  query: What happens to my estimates if the instrument is only weakly related to the endogenous variable?
+  area: econometrics
+  stratum: topic_first
+  learn: Instrumental variables and identification
+- id: t-ecmt-03
+  query: States adopted a policy in different years. Is the usual two-way fixed effects difference-in-differences estimate still trustworthy?
+  area: econometrics
+  stratum: topic_first
+  learn: Difference in differences and event studies
+- id: t-ecmt-04
+  query: synthetic control comparison units
+  area: econometrics
+  stratum: topic_first
+  learn: Difference in differences and event studies
+- id: t-ecmt-05
+  query: How do I pick the window around the cutoff when eligibility for a programme jumps at a score threshold?
+  area: econometrics
+  stratum: topic_first
+  learn: Regression discontinuity
+- id: t-ecmt-06
+  query: cointegration test for nonstationary series
+  area: econometrics
+  stratum: topic_first
+  learn: Time series econometrics
+- id: t-ecmt-07
+  query: How can I trace out how GDP and inflation respond over time to an interest rate shock using several time series at once?
+  area: econometrics
+  stratum: topic_first
+  learn: Time series econometrics
+- id: t-ecmt-08
+  query: Why is including last year's outcome as a regressor a problem when I have many firms but only a few years, and what can I do about it?
+  area: econometrics
+  stratum: topic_first
+  learn: Panel data methods
+- id: t-ml-01
+  query: Why does combining many decision trees usually predict better than a single deep tree?
+  area: machine_learning
+  stratum: topic_first
+  learn: Tree ensembles and boosting
+- id: t-ml-02
+  query: gradient boosting hyperparameter tuning
+  area: machine_learning
+  stratum: topic_first
+  learn: Tree ensembles and boosting
+- id: t-ml-03
+  query: How should I split my data to estimate out-of-sample error when I also tune hyperparameters?
+  area: machine_learning
+  stratum: topic_first
+  learn: Model evaluation and validation
+- id: t-ml-04
+  query: How can I explain which features drove an individual prediction of a black-box model?
+  area: machine_learning
+  stratum: topic_first
+  learn: Interpretability
+- id: t-ml-05
+  query: feature importance for random forests
+  area: machine_learning
+  stratum: topic_first
+  learn: Interpretability
+- id: t-ml-06
+  query: My classifier says 90% probability but is right only 70% of the time in those cases. How do I fix that?
+  area: machine_learning
+  stratum: topic_first
+  learn: Uncertainty quantification
+- id: t-ml-07
+  query: How can I predict from sensor data how much longer a machine will run before it fails?
+  area: machine_learning
+  stratum: topic_first
+  learn: Predictive maintenance
+- id: t-ml-08
+  query: How do I get a prediction interval, not just a point prediction, from a machine learning regression model?
+  area: machine_learning
+  stratum: topic_first
+  learn: Uncertainty quantification
+- id: t-dl-01
+  query: Why do very deep networks become hard to train, and what tricks keep the gradients from vanishing?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-dl-02
+  query: How does randomly switching off units during training stop a neural network from overfitting?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-dl-03
+  query: What makes an LSTM better than a plain recurrent network at remembering things from far back in a sequence?
+  area: deep_learning
+  stratum: topic_first
+  learn: Sequence models
+- id: t-dl-04
+  query: self-attention in transformer models
+  area: deep_learning
+  stratum: topic_first
+  learn: Transformers and attention
+- id: t-dl-05
+  query: Why did transformers replace recurrent networks for language tasks?
+  area: deep_learning
+  stratum: topic_first
+  learn: Transformers and attention
+- id: t-dl-06
+  query: How can words be turned into vectors so that similar words end up close together?
+  area: deep_learning
+  stratum: topic_first
+  learn: Embeddings and representation learning
+- id: t-dl-07
+  query: sentence embeddings for semantic similarity
+  area: deep_learning
+  stratum: topic_first
+  learn: Embeddings and representation learning
+- id: t-dl-08
+  query: Which optimiser and learning rate schedule should I use to train a neural network with stochastic gradients?
+  area: deep_learning
+  stratum: topic_first
+  learn: Neural network foundations
+- id: t-econ-01
+  query: How does a central bank raising its interest rate actually slow down inflation?
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-02
+  query: inflation targeting credibility
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-03
+  query: What can a central bank still do once its policy rate is already at zero?
+  area: economics
+  stratum: topic_first
+  learn: Monetary policy and central banks
+- id: t-econ-04
+  query: Why are exchange rates so hard to forecast better than a random walk?
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-05
+  query: currency crisis early warning indicators
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-06
+  query: What makes a country's fixed exchange rate collapse suddenly?
+  area: economics
+  stratum: topic_first
+  learn: Exchange rates and currencies
+- id: t-econ-07
+  query: Do higher unemployment and lower inflation still go together the way the Phillips curve says?
+  area: economics
+  stratum: topic_first
+  learn: Inflation and business cycles
+- id: t-econ-08
+  query: How do economists decide when a recession starts and ends?
+  area: economics
+  stratum: topic_first
+  learn: Inflation and business cycles
+- id: t-fin-01
+  query: Why does a portfolio built from the sample covariance matrix perform badly out of sample, and how can I improve the estimate?
+  area: finance
+  stratum: topic_first
+  learn: Portfolio optimisation and risk
+- id: t-fin-02
+  query: How is the price of a European call option derived, and which assumptions does it need?
+  area: finance
+  stratum: topic_first
+  learn: Option pricing and derivatives
+- id: t-fin-03
+  query: monte carlo pricing of options
+  area: finance
+  stratum: topic_first
+  learn: Option pricing and derivatives
+- id: t-fin-04
+  query: Why do large stock price moves tend to be followed by more large moves, and how do I model that?
+  area: finance
+  stratum: topic_first
+  learn: Volatility modelling
+- id: t-fin-05
+  query: realized volatility high frequency data
+  area: finance
+  stratum: topic_first
+  learn: Volatility modelling
+- id: t-fin-06
+  query: Which factors besides the market explain why some stocks earn higher average returns?
+  area: finance
+  stratum: topic_first
+  learn: Asset pricing
+- id: t-fin-07
+  query: How do banks estimate the probability that a borrower will default?
+  area: finance
+  stratum: topic_first
+  learn: Banking and credit
+- id: t-fin-08
+  query: Can the tone of news or social media posts help predict stock returns?
+  area: finance
+  stratum: topic_first
+  learn: Machine learning in finance
+- id: t-agents-01
+  query: How can a language model answer questions about documents it was never trained on?
+  area: agents
+  stratum: topic_first
+  learn: Retrieval-augmented generation
+- id: t-agents-02
+  query: dense passage retrieval
+  area: agents
+  stratum: topic_first
+  learn: Retrieval-augmented generation
+- id: t-agents-03
+  query: How do I get a language model to call external tools like a calculator or a search engine?
+  area: agents
+  stratum: topic_first
+  learn: LLM agents and tool use
+- id: t-agents-04
+  query: Does asking a language model to reason step by step actually improve its answers?
+  area: agents
+  stratum: topic_first
+  learn: Large language models
+- id: t-agents-05
+  query: How can I detect when a language model makes up facts?
+  area: agents
+  stratum: topic_first
+  learn: Evaluating LLM systems
+- id: t-agents-06
+  query: multi-agent LLM collaboration
+  area: agents
+  stratum: topic_first
+  learn: LLM agents and tool use
+- id: t-agents-07
+  query: How do I evaluate whether a large language model is actually good at a task and has not just memorised the benchmark?
+  area: agents
+  stratum: topic_first
+  learn: Evaluating LLM systems
+- id: t-agents-08
+  query: What is instruction tuning and why does it make a language model follow prompts better?
+  area: agents
+  stratum: topic_first
+  learn: Large language models
+- id: t-cloud-01
+  query: What is the difference between running my code in a container and in a virtual machine?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Containers and orchestration
+- id: t-cloud-02
+  query: kubernetes pod autoscaling
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Containers and orchestration
+- id: t-cloud-03
+  query: Why are serverless functions slow the first time they are called?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Cloud computing fundamentals
+- id: t-cloud-04
+  query: How do I keep a machine learning model working after deployment when the incoming data slowly changes?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Data pipelines and MLOps
+- id: t-cloud-05
+  query: How do I split a big application into microservices without making it unreliable?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Distributed systems
+- id: t-cloud-06
+  query: data pipeline orchestration
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Data pipelines and MLOps
+- id: t-cloud-07
+  query: How do distributed systems agree on a value when some machines can crash?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Distributed systems
+- id: t-cloud-08
+  query: How should a cloud provider decide which physical machine each virtual machine runs on to save energy?
+  area: cloud_infrastructure
+  stratum: topic_first
+  learn: Cloud computing fundamentals
+- id: o-far-01
+  query: How long should I boil an egg so the yolk stays soft?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-02
+  query: best hiking trails in the Alps
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-03
+  query: How do I remove a red wine stain from a carpet?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-04
+  query: Which smartphone has the best camera this year?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-05
+  query: How do I change the oil in my car?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-06
+  query: cheap flights to Lisbon
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-07
+  query: What should I feed a kitten in its first weeks?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-08
+  query: How do I knit a scarf as a beginner?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-09
+  query: Who has won the Tour de France most often?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-10
+  query: tomato plant yellow leaves
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-11
+  query: How do I write a wedding speech for my best friend?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-12
+  query: When am I allowed to castle in chess?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-13
+  query: vegan chocolate cake recipe
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-14
+  query: How do I unclog a kitchen sink drain?
+  area: null
+  stratum: out_of_scope_far
+- id: o-far-15
+  query: What time does the Oktoberfest open in Munich?
+  area: null
+  stratum: out_of_scope_far
+- id: o-near-01
+  query: How does CRISPR gene editing cut DNA at a specific place?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-02
+  query: What caused the fall of the Western Roman Empire?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-03
+  query: How do black holes emit Hawking radiation?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-04
+  query: SN1 versus SN2 reaction mechanism
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-05
+  query: What is the difference between civil law and common law legal systems?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-06
+  query: How do vaccines train the immune system to recognise a virus?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-07
+  query: How do I center a div horizontally and vertically with CSS?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-08
+  query: What are the symptoms and treatment of type 2 diabetes?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-09
+  query: photosynthesis light reactions
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-10
+  query: How did plate tectonics shape the continents?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-11
+  query: What is Kant's categorical imperative?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-12
+  query: How do I conjugate irregular verbs in Spanish?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-13
+  query: quantum entanglement Bell inequality
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-14
+  query: How does a lithium-ion battery store and release energy?
+  area: null
+  stratum: out_of_scope_near
+- id: o-near-15
+  query: How do I file my income tax return in Germany as a student?
+  area: null
+  stratum: out_of_scope_near
+- id: k-stat-01
+  query: How can I find groups in a network when a node can belong to several groups and groups are nested inside larger groups?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2118608338
+  paper_title: Detecting the overlapping and hierarchical community structure in complex networks
+- id: k-stat-02
+  query: How can I model a network in which points scattered in space connect with a probability that depends on their distance and their individual weights?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2413251540
+  paper_title: Poisson Heterogeneous Random-Connection Model
+- id: k-stat-03
+  query: Is there a geometric way to understand approximating a posterior distribution by the closest member of a simple family?
+  area: statistics
+  stratum: known_item
+  seed_paper: W3025410163
+  paper_title: Variational Inference as Iterative Projection in a Bayesian Hilbert Space
+- id: k-stat-04
+  query: How can I draw samples of the hidden shocks of a state space model for use in Gibbs sampling?
+  area: statistics
+  stratum: known_item
+  seed_paper: W1994823593
+  paper_title: The simulation smoother for time series models
+- id: k-stat-05
+  query: What is known about the distribution of the gaps between consecutive ordered observations in a sample?
+  area: statistics
+  stratum: known_item
+  seed_paper: W4247899490
+  paper_title: Spacings
+- id: k-stat-06
+  query: Can decision trees be combined with probabilistic graphical models to get a classifier that is both flexible and interpretable?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2001614224
+  paper_title: Novel ‘hybrid’ classification method employing Bayesian networks
+- id: k-stat-07
+  query: When patients can experience different kinds of events, why is the usual survival curve estimator misleading, and what should I report instead?
+  area: statistics
+  stratum: known_item
+  seed_paper: W1965359675
+  paper_title: Kaplan—meier, marginal or conditional probability curves in summarizing competing risks failure time data?
+- id: k-stat-08
+  query: What happens to maximum likelihood estimates and tests when the assumed model is wrong?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2017137572
+  paper_title: Maximum Likelihood Estimation of Misspecified Models
+- id: k-stat-09
+  query: Can a neural network predict the position time series of satellite navigation stations?
+  area: statistics
+  stratum: known_item
+  seed_paper: W3026430256
+  paper_title: On the suitability of generalized regression neural networks for GNSS position time series prediction for geodetic applications in geodesy and geophysics
+- id: k-stat-10
+  query: What do the friendship graphs of large social media sites look like structurally?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2115022330
+  paper_title: Measurement and analysis of online social networks
+- id: k-stat-11
+  query: Is there an R tool for learning the structure of a graphical model of dependencies between variables from data?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2128088446
+  paper_title: Learning Bayesian Networks with the bnlearn R Package
+- id: k-stat-12
+  query: How can the Weibull distribution be made more flexible by adding parameters?
+  area: statistics
+  stratum: known_item
+  seed_paper: W2322260654
+  paper_title: 'The (P-A-L) Extended Weibull Distribution: A New Generalization of the Weibull Distribution'
+- id: k-ecmt-01
+  query: How can a regression let its coefficients vary both across locations and over time?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W1829241487
+  paper_title: Geographical and Temporal Weighted Regression (GTWR)
+- id: k-ecmt-02
+  query: Do price increases in one region of a country spill over to neighbouring regions?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W4224316528
+  paper_title: 'Spatiotemporal analysis of regional inflation in an emerging country: The case of Indonesia'
+- id: k-ecmt-03
+  query: How can I analyse when events like marriage or job changes happen if I only observe people at yearly intervals?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2017871126
+  paper_title: Discrete-Time Methods for the Analysis of Event Histories
+- id: k-ecmt-04
+  query: How can I test statistically whether the firms of an industry cluster geographically more than expected by chance?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W1533907815
+  paper_title: Testing for Localization Using Micro-Geographic Data
+- id: k-ecmt-05
+  query: Can I use a penalised estimator with very many regressors in a panel model that includes fixed effects and lagged outcomes, and still do valid inference?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W1814346842
+  paper_title: Inference in High-dimensional Dynamic Panel Data Models
+- id: k-ecmt-06
+  query: How do I set up and estimate panel models when neighbouring regions influence each other?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2098212684
+  paper_title: Specification and Estimation of Spatial Panel Data Models
+- id: k-ecmt-07
+  query: Is there free software for ecologists to handle spatial autocorrelation in species data?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2131667669
+  paper_title: Towards an integrated computational tool for spatial analysis in macroecology and biogeography
+- id: k-ecmt-08
+  query: How do I test whether the errors are correlated over time in a panel model with individual-specific intercepts?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2021695593
+  paper_title: Serial Correlation and the Fixed Effects Model
+- id: k-ecmt-09
+  query: How can I measure whether different factors in a regression act at different geographical scales?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2747207142
+  paper_title: Multiscale Geographically Weighted Regression (MGWR)
+- id: k-ecmt-10
+  query: For data on many countries over many years, is it better to model dynamics by including last period's outcome or by correcting for autocorrelated errors?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2109595325
+  paper_title: 'Nuisance vs. Substance: Specifying and Estimating Time-Series-Cross-Section Models'
+- id: k-ecmt-11
+  query: How can I model trade or migration flows between regions when the flows between nearby pairs of regions depend on each other?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W2018474251
+  paper_title: SPATIAL ECONOMETRIC MODELING OF ORIGIN‐DESTINATION FLOWS*
+- id: k-ecmt-12
+  query: Are rich areas also more unequal? How do average income and inequality cluster across municipalities?
+  area: econometrics
+  stratum: known_item
+  seed_paper: W1689815820
+  paper_title: 'The Geography of Average Income and Inequality: Spatial Evidence from Austria'
+- id: k-ml-01
+  query: What are the main ways to represent a signal jointly in time and frequency when its frequency content changes over time?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2048508162
+  paper_title: Linear and quadratic time-frequency signal representations
+- id: k-ml-02
+  query: If I split pure noise into oscillating components with an adaptive decomposition, what do the components look like, and how does that help me judge which components of a real signal are meaningful?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2160097539
+  paper_title: A study of the characteristics of white noise using the empirical mode decomposition method
+- id: k-ml-03
+  query: Why is plain accuracy averaged over cross-validation folds misleading for a classifier on imbalanced classes, and what should I report instead?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2101807845
+  paper_title: The Balanced Accuracy and Its Posterior Distribution
+- id: k-ml-04
+  query: Which learning algorithms work best for spotting fraudulent card payments when frauds are very rare?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W4226492624
+  paper_title: Credit Card Fraud Detection Using State-of-the-Art Machine Learning and Deep Learning Algorithms
+- id: k-ml-05
+  query: How can I extract features from ultrasound echo signals to judge how well the layers of a composite material are glued together?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2068133992
+  paper_title: Research on Feature Extraction for Ultrasonic Echo Signal Based on EEMD Approach
+- id: k-ml-06
+  query: Adding noise helps an adaptive signal decomposition separate mixed oscillations, but it leaves noise in the result. How can that leftover noise be removed cheaply?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W1973048907
+  paper_title: 'COMPLEMENTARY ENSEMBLE EMPIRICAL MODE DECOMPOSITION: A NOVEL NOISE ENHANCED DATA ANALYSIS METHOD'
+- id: k-ml-07
+  query: What is the standard way to create artificial examples of the rare class when my training data is imbalanced, and how has it developed?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2800788706
+  paper_title: 'SMOTE for Learning from Imbalanced Data: Progress and Challenges, Marking the 15-year Anniversary'
+- id: k-ml-08
+  query: Can boosted tree models predict the concentration of a metal in drinking water from daily measurements?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W4405231087
+  paper_title: Estimation of Manganese Content in Potable Water by Boosting Techniques
+- id: k-ml-09
+  query: Can a machine fault diagnosis system learn useful features from raw vibration signals by itself instead of relying on hand-crafted ones?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W2317595875
+  paper_title: An Intelligent Fault Diagnosis Method Using Unsupervised Feature Learning Towards Mechanical Big Data
+- id: k-ml-10
+  query: How can a bearing fault classifier trained under one operating condition still work under different loads and heavy noise, without labelled data from the new condition?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W7155533920
+  paper_title: 'MFTrans-DANN: unsupervised deep transfer learning model for noise-robust cross-domain diagnosis of rolling bearings'
+- id: k-ml-11
+  query: How can I choose which input variables to use for detecting fraudulent card transactions?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W4214489515
+  paper_title: A machine learning based credit card fraud detection using the GA algorithm for feature selection
+- id: k-ml-12
+  query: Can a model be as accurate as boosted trees and still be understandable enough for doctors to check and trust?
+  area: machine_learning
+  stratum: known_item
+  seed_paper: W1996796871
+  paper_title: Intelligible Models for HealthCare
+- id: k-dl-01
+  query: Why do neural networks on graphs struggle when the prediction depends on nodes that are far apart?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W3034190530
+  paper_title: On the Bottleneck of Graph Neural Networks and its Practical Implications
+- id: k-dl-02
+  query: What causes the output signal of a magnetic rotation sensor to become distorted?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2065413073
+  paper_title: Distortion Factor of an Output-Voltage Wave Form on a Magnetic Encoder.
+- id: k-dl-03
+  query: Can a feedforward neural network approximate any continuous function, and is there a simple way to prove it?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2119059363
+  paper_title: Function approximation using a partition of the input space
+- id: k-dl-04
+  query: How can a neural network learn a new task without forgetting the tasks it learned before?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2560647685
+  paper_title: Overcoming catastrophic forgetting in neural networks
+- id: k-dl-05
+  query: How can a system that recognises people by their voice detect inputs that were manipulated to fool it?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W4389814523
+  paper_title: Scalable Ensemble-based Detection Method against Adversarial Attacks for speaker verification
+- id: k-dl-06
+  query: When training a network to resist manipulated inputs, why do examples it already handled correctly become vulnerable again later?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W4402703018
+  paper_title: 'Focus on Hiders: Exploring Hidden Threats for Enhancing Adversarial Training'
+- id: k-dl-07
+  query: If my data has no obvious network structure, how can I infer a graph connecting the variables from the data itself?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2963384510
+  paper_title: 'Learning Graphs From Data: A Signal Representation Perspective'
+- id: k-dl-08
+  query: What are the differences between the common variants of gradient descent used to train deep networks, such as Adam and RMSprop?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W4318484896
+  paper_title: Recent Advances in Stochastic Gradient Descent in Deep Learning
+- id: k-dl-09
+  query: Can a road sign be altered physically so that a self-driving car's vision system misreads it?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2759471388
+  paper_title: Robust Physical-World Attacks on Deep Learning Models
+- id: k-dl-10
+  query: How can a small neural network be trained to imitate a large one so that it runs on devices with little computing power?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W3015735225
+  paper_title: 'Knowledge Distillation and Student-Teacher Learning for Visual Intelligence: A Review and New Outlooks'
+- id: k-dl-11
+  query: How can an image classifier keep learning new categories over time when only a few of the old training images can be kept?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2554863749
+  paper_title: 'iCaRL: Incremental Classifier and Representation Learning'
+- id: k-dl-12
+  query: How can I quickly compute how closely related two nodes are in a very large graph?
+  area: deep_learning
+  stratum: known_item
+  seed_paper: W2133299088
+  paper_title: Fast Random Walk with Restart and Its Applications
+- id: k-econ-01
+  query: How can I test whether a country's trade deficits can go on forever or will eventually cause trouble?
+  area: economics
+  stratum: known_item
+  seed_paper: W3083412592
+  paper_title: Are the Current Account Imbalances on a Sustainable Path?
+- id: k-econ-02
+  query: How do the export and import prices of two neighbouring South American economies move together over the cycle?
+  area: economics
+  stratum: known_item
+  seed_paper: W1522102469
+  paper_title: TRENDS AND FLUCTUATIONS IN BRAZILIAN AND ARGENTINE TRADE FLOWS
+- id: k-econ-03
+  query: Why did US output growth become so much less volatile after the mid-1980s?
+  area: economics
+  stratum: known_item
+  seed_paper: W3121835984
+  paper_title: Has the Business Cycle Changed and Why?
+- id: k-econ-04
+  query: Have financial crises become more frequent and more damaging over the last century?
+  area: economics
+  stratum: known_item
+  seed_paper: W2104456410
+  paper_title: Is the crisis problem growing more severe?
+- id: k-econ-05
+  query: How can I find out from a central bank's interest rate decisions how much weight it puts on inflation compared with output?
+  area: economics
+  stratum: known_item
+  seed_paper: W1530036297
+  paper_title: Central Bank preferences and monetary rules under the inflation targeting regime in Brasil
+- id: k-econ-06
+  query: Why might a capitalist economy be naturally prone to booms and credit crises?
+  area: economics
+  stratum: known_item
+  seed_paper: W2161280218
+  paper_title: Stabilizing an Unstable Economy
+- id: k-econ-07
+  query: Do countries that say their currency floats freely really let it float?
+  area: economics
+  stratum: known_item
+  seed_paper: W4256569773
+  paper_title: Fear of Floating
+- id: k-econ-08
+  query: Does it matter for the economy whether the government pays for its spending with taxes or with borrowing?
+  area: economics
+  stratum: known_item
+  seed_paper: W3122015594
+  paper_title: The Ricardian Approach to Budget Deficits
+- id: k-econ-09
+  query: Why might society be better off with a central banker who cares more about inflation than the public does?
+  area: economics
+  stratum: known_item
+  seed_paper: W2167468761
+  paper_title: The Optimal Degree of Commitment to an Intermediate Monetary Target
+- id: k-econ-10
+  query: Can an economy grow sustainably when shareholder value and financial markets drive firms' decisions?
+  area: economics
+  stratum: known_item
+  seed_paper: W2135167672
+  paper_title: Is a Finance-led growth regime a viable alternative to Fordism? A preliminary analysis
+- id: k-econ-11
+  query: How can I extract the shared long-run trends from a large set of time series that move together?
+  area: economics
+  stratum: known_item
+  seed_paper: W2016087196
+  paper_title: Estimation of Common Long-Memory Components in Cointegrated Systems
+- id: k-econ-12
+  query: Did the common European currency attract more investment from American companies?
+  area: economics
+  stratum: known_item
+  seed_paper: W4411326347
+  paper_title: 'European Monetary Integration and Transatlantic Investment: Assessing US Outward FDI to the EU'
+- id: k-fin-01
+  query: How do investors' psychological biases affect stock prices?
+  area: finance
+  stratum: known_item
+  seed_paper: W3125780646
+  paper_title: Investor Psychology and Asset Pricing
+- id: k-fin-02
+  query: Can a neural network be used to estimate the time-varying variance of financial returns?
+  area: finance
+  stratum: known_item
+  seed_paper: W2105075483
+  paper_title: Stochastic Variance Models in Discrete Time with Feedforward Neural Networks
+- id: k-fin-03
+  query: Does a lack of competition among local banks make it harder for new firms to get loans?
+  area: finance
+  stratum: known_item
+  seed_paper: W3124451138
+  paper_title: 'Finance as a Barrier to Entry: Bank Competition and Industry Structure in Local U.S. Markets'
+- id: k-fin-04
+  query: Have the benefits of spreading investments across the stock markets of different countries been constant over history?
+  area: finance
+  stratum: known_item
+  seed_paper: W1579646989
+  paper_title: Long-Term Global Market Correlations
+- id: k-fin-05
+  query: Does the yield gap between corporate and government bonds predict downturns in the economy?
+  area: finance
+  stratum: known_item
+  seed_paper: W2158366624
+  paper_title: Credit Spreads and Business Cycle Fluctuations
+- id: k-fin-06
+  query: Does GDP react more strongly to oil price increases than to oil price decreases?
+  area: finance
+  stratum: known_item
+  seed_paper: W1492887676
+  paper_title: Are the responses of the U.S. economy asymmetric in energy price increases and decreases?
+- id: k-fin-07
+  query: Why do investors pour money into last year's best-performing funds but do not withdraw as much from poor performers?
+  area: finance
+  stratum: known_item
+  seed_paper: W2165723500
+  paper_title: Costly Search and Mutual Fund Flows
+- id: k-fin-08
+  query: What determines the credit rating of a country's government debt, and do ratings affect its borrowing costs?
+  area: finance
+  stratum: known_item
+  seed_paper: W2571151137
+  paper_title: Determinants and Impact of Sovereign Credit Ratings
+- id: k-fin-09
+  query: How can I assess the risk that the failure of one bank spreads through interbank lending to the whole banking system?
+  area: finance
+  stratum: known_item
+  seed_paper: W3122812694
+  paper_title: Risk Assessment for Banking Systems
+- id: k-fin-10
+  query: When government bond yields rise, what happens to the yield gap of corporate bonds, and does it matter whether the issuer can redeem the bond early?
+  area: finance
+  stratum: known_item
+  seed_paper: W2100935590
+  paper_title: The Relation Between Treasury Yields and Corporate Bond Yield Spreads
+- id: k-fin-11
+  query: Which volatility model fits oil and gas futures best, and did the pandemic and the war in Ukraine change that?
+  area: finance
+  stratum: known_item
+  seed_paper: W4388690350
+  paper_title: 'Performance comparison of alternative stochastic volatility models and its determinants in energy futures: COVID‐19 and Russia–Ukraine conflict features'
+- id: k-fin-12
+  query: What explains the profits from arbitrage with currency swaps across currency pairs?
+  area: finance
+  stratum: known_item
+  seed_paper: W2933434903
+  paper_title: 'Forex swap premiums, shock response and covered profits: an ARDL–EGARCH model analysis'
+- id: k-agents-01
+  query: My prompts to a language model have become very long and expensive. Is there a way to shorten them automatically without losing what matters?
+  area: agents
+  stratum: known_item
+  seed_paper: W4389519226
+  paper_title: 'LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models'
+- id: k-agents-02
+  query: A question-answering system that looks up documents was built on Wikipedia. How can I make it work well in a specialised field like healthcare or news?
+  area: agents
+  stratum: known_item
+  seed_paper: W4317898419
+  paper_title: Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering
+- id: k-agents-03
+  query: When a language model invents facts, how can I tell whether the way I phrased my prompt is to blame or the model itself?
+  area: agents
+  stratum: known_item
+  seed_paper: W4414677042
+  paper_title: 'Survey and analysis of hallucinations in large language models: attribution to prompting strategies or model behavior'
+- id: k-agents-04
+  query: Feeding a long context to a language model makes the start of its answer arrive late. How can a serving system cut that waiting time?
+  area: agents
+  stratum: known_item
+  seed_paper: W4401176373
+  paper_title: 'CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving'
+- id: k-agents-05
+  query: Can a language model grade students' written science answers reliably, and does asking it to explain its reasoning help?
+  area: agents
+  stratum: known_item
+  seed_paper: W4392202731
+  paper_title: Applying large language models and chain-of-thought for automatic scoring
+- id: k-agents-06
+  query: How can I make a language model back up its answers with references to sources, and how do I measure whether those references are any good?
+  area: agents
+  stratum: known_item
+  seed_paper: W4389520670
+  paper_title: Enabling Large Language Models to Generate Text with Citations
+- id: k-agents-07
+  query: How well do code-writing language models know chemistry?
+  area: agents
+  stratum: known_item
+  seed_paper: W4319996831
+  paper_title: Assessment of chemistry knowledge in large language models that generate code
+- id: k-agents-08
+  query: Do students learn less when they can use an AI chatbot while practising maths?
+  area: agents
+  stratum: known_item
+  seed_paper: W4411627694
+  paper_title: 'Generative AI without guardrails can harm learning: Evidence from high school mathematics'
+- id: k-agents-09
+  query: Why are language models that only get a few examples in the prompt worse than fine-tuned models at finding relationships between entities in text, and how can the examples be chosen better?
+  area: agents
+  stratum: known_item
+  seed_paper: W4389523710
+  paper_title: 'GPT-RE: In-context Learning for Relation Extraction using Large Language Models'
+- id: k-agents-10
+  query: Can the training data for teaching a language model to follow task descriptions be generated by a model instead of written by people?
+  area: agents
+  stratum: known_item
+  seed_paper: W4385570984
+  paper_title: 'Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor'
+- id: k-agents-11
+  query: What security risks arise when an AI system acts on its own, plans several steps and interacts with outside tools?
+  area: agents
+  stratum: known_item
+  seed_paper: W4407236106
+  paper_title: 'AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways'
+- id: k-agents-12
+  query: How can looking up similar patient records help a language model tell apart diseases with similar symptoms?
+  area: agents
+  stratum: known_item
+  seed_paper: W4409657176
+  paper_title: 'MedRAG: Enhancing Retrieval-augmented Generation with Knowledge Graph-Elicited Reasoning for Healthcare Copilot'
+- id: k-cloud-01
+  query: Can non-relational databases replace relational ones for storing and analysing a company's historical data for reporting?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W3186860860
+  paper_title: 'Data Warehouse Based on NoSQL: a literature mapping'
+- id: k-cloud-02
+  query: How can I run algorithms on a graph with billions of nodes across many machines?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2170616854
+  paper_title: Pregel
+- id: k-cloud-03
+  query: How does the software layer that lets several operating systems share one physical computer work, and how do processors support it?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2151182669
+  paper_title: Intel virtualization technology
+- id: k-cloud-04
+  query: In a data structure that threads use without locks, how can I safely free the memory of removed nodes while other threads might still be reading them?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2100357382
+  paper_title: 'Hazard pointers: safe memory reclamation for lock-free objects'
+- id: k-cloud-05
+  query: How would I design an information system that manages the professional records of teachers at a university?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2074537838
+  paper_title: Design and Research of Comprehensive Business Files System for Teachers of University
+- id: k-cloud-06
+  query: How can moving virtual machines between servers reduce a data centre's energy use without breaking service guarantees?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2998399378
+  paper_title: A Virtual Machine Consolidation Algorithm Based on Ant Colony System and Extreme Learning Machine for Cloud Data Center
+- id: k-cloud-07
+  query: How can I formally model the interactions inside an infrastructure cloud service to analyse its security risks?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2553252622
+  paper_title: Security risk analysis of IaaS based on the abstract state machine model
+- id: k-cloud-08
+  query: Is there a limit to what simple step-by-step impossibility arguments can prove about processes trying to agree in an asynchronous system?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2899382568
+  paper_title: Why Extension-Based Proofs Fail
+- id: k-cloud-09
+  query: Can I predict failures of a supercomputer from its event logs with classification methods?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2094924503
+  paper_title: Failure Prediction in IBM BlueGene/L Event Logs
+- id: k-cloud-10
+  query: How can a distributed system make sure that only one group of nodes performs a critical operation at a time, even when the groups cannot talk to each other?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2052960791
+  paper_title: How to assign votes in a distributed system
+- id: k-cloud-11
+  query: How did early multi-user computer systems let users share files with each other?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2062665115
+  paper_title: A file system for a general-purpose time-sharing environment
+- id: k-cloud-12
+  query: How can computer architectures be classified by how many instruction and data streams they process, and what limits the speed-up of parallel machines?
+  area: cloud_infrastructure
+  stratum: known_item
+  seed_paper: W2094969361
+  paper_title: Some Computer Organizations and Their Effectiveness

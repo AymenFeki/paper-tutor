@@ -1,0 +1,1211 @@
+query_id,paper_id,relevant,labeller,reason
+k-agents-01,W3119438769,0,claude-subagent,"Prefix-tuning is parameter-efficient fine-tuning, not prompt shortening."
+k-agents-01,W3153451655,0,claude-subagent,"Text augmentation with GPT-3, not prompt compression."
+k-agents-01,W3166846774,0,claude-subagent,Does not help answer the question from title and abstract.
+k-agents-01,W3205270560,0,claude-subagent,"P-Tuning v2 is parameter-efficient fine-tuning, not shortening or compressing long prompts."
+k-agents-01,W4301393026,0,claude-subagent,"A prompt-experimentation tool, not about automatically shortening prompts."
+k-agents-01,W4385570984,0,claude-subagent,"About generating instruction-tuning data, not prompt compression."
+k-agents-01,W4386076140,0,claude-subagent,"It is about visual question answering prompts, not compressing long prompts."
+k-agents-01,W4389519226,1,claude-subagent,LLMLingua is exactly an automatic prompt compression method that cuts cost with little performance loss.
+k-agents-02,W2096781676,0,claude-subagent,"Topic-specific web page ranking, not domain adaptation of retrieval QA."
+k-agents-02,W3007672467,0,claude-subagent,Introduces retrieval-augmented pre-training on Wikipedia without addressing domain adaptation.
+k-agents-02,W4317898419,1,claude-subagent,It adapts RAG question answering from Wikipedia to specialised domains such as healthcare and news.
+k-agents-02,W4381587418,0,claude-subagent,A survey of LLMs in biomedicine that does not explain adapting retrieval-based QA to specialised domains.
+k-agents-02,W4389519928,0,claude-subagent,"Concerns hallucination reduction in medical QA, not adapting a retrieval-based QA system to a new domain."
+k-agents-02,W4404351611,1,claude-subagent,Shows how to adapt retrieval-augmented question answering to a specialised domain with specific terminology.
+k-agents-02,W4404509535,0,claude-subagent,"Medical vision-language review, not adapting retrieval QA to new domains."
+k-agents-02,W4406152279,0,claude-subagent,Medical QA model; does not explain adapting a retrieval-based QA system to a specialised domain.
+k-agents-03,W2137819283,0,claude-subagent,A philosophical definition of actual causes does not help diagnose prompt versus model hallucination.
+k-agents-03,W3166846774,0,claude-subagent,Learns soft prompts to extract knowledge; does not help separate prompt blame from model blame.
+k-agents-03,W3199958362,0,claude-subagent,Calibration paper; does not distinguish prompt phrasing from model errors in hallucination.
+k-agents-03,W4385570984,0,claude-subagent,It is about generating instruction-tuning data and says nothing on diagnosing hallucinations.
+k-agents-03,W4389519585,0,claude-subagent,"Studies memorization biases in NLI, not distinguishing prompt phrasing from model fault."
+k-agents-03,W4389520103,0,claude-subagent,"About compositional reasoning gap and prompting, not diagnosing hallucination causes between prompt and model."
+k-agents-03,W4414677042,1,claude-subagent,It provides a framework to attribute hallucinations to prompting versus model behaviour.
+k-agents-04,W3008686018,0,claude-subagent,"About storing knowledge in model parameters, not reducing time-to-first-token for long contexts."
+k-agents-04,W4389519226,1,claude-subagent,Prompt compression reduces long-context prefill cost and so the wait for the first output.
+k-agents-04,W4391876619,0,claude-subagent,It analyses how models use long contexts and does not address serving latency.
+k-agents-04,W4401176373,1,claude-subagent,Addresses the delay before the first token with long contexts by compressing and streaming the KV cache.
+k-agents-04,W4404403005,0,claude-subagent,"Long-context ICL evaluation, not serving-system latency reduction."
+k-agents-04,W4411403346,0,claude-subagent,General LLM survey with no specific coverage of reducing time to first token in serving.
+k-agents-05,W3206079177,0,claude-subagent,Does not help answer the question from title and abstract.
+k-agents-05,W4385570984,0,claude-subagent,"Instruction-tuning data generation paper, not about grading student answers."
+k-agents-05,W4385571219,0,claude-subagent,"About distilling chain-of-thought into small models, not grading student answers."
+k-agents-05,W4385571689,0,claude-subagent,"General survey of LLM reasoning, not about grading student science answers."
+k-agents-05,W4389520103,0,claude-subagent,"About multi-hop reasoning and self-ask, not grading student science answers."
+k-agents-05,W4389574762,0,claude-subagent,"About prompt engineering for physics problem-solving, not reliability of LLM grading of student answers."
+k-agents-05,W4392202731,1,claude-subagent,Directly studies LLM scoring of student science answers with chain-of-thought.
+k-agents-05,W4392359953,0,claude-subagent,"Medical question answering with chain of thought, not grading students' science answers."
+k-agents-06,W3008686018,0,claude-subagent,"It studies closed-book question answering without sources, the opposite of citing references."
+k-agents-06,W3177765786,0,claude-subagent,"It is about deduplicating training data, not citing sources or evaluating citation quality."
+k-agents-06,W3199958362,0,claude-subagent,"About calibration of LM confidence, not source citations or evaluating them."
+k-agents-06,W3201174429,0,claude-subagent,A truthfulness benchmark that does not address citing sources or evaluating citations.
+k-agents-06,W4320165837,0,claude-subagent,"Tool use paper, not about citing sources or evaluating citations."
+k-agents-06,W4385570481,1,claude-subagent,Method for researching and attributing language model outputs to sources.
+k-agents-06,W4385571271,0,claude-subagent,It interleaves retrieval with reasoning for QA but does not cover citing sources or evaluating citations.
+k-agents-06,W4389520670,1,claude-subagent,Presents LLM citation generation and a benchmark with metrics for citation quality.
+k-agents-07,W3199958362,0,claude-subagent,"LM calibration for QA, nothing on chemistry knowledge."
+k-agents-07,W3206079177,0,claude-subagent,It is about science writing support and does not assess code models' chemistry knowledge.
+k-agents-07,W4319996831,1,claude-subagent,Directly assesses chemistry knowledge of code-generating LLMs.
+k-agents-07,W4383097638,0,claude-subagent,"Code-writing LLMs for robot control, not chemistry knowledge."
+k-agents-07,W4385567149,0,claude-subagent,"It is about in-context learning demonstrations, nothing about code models and chemistry."
+k-agents-07,W4387937021,0,claude-subagent,"LLMs for robot chemistry planning, not chemistry knowledge of code models."
+k-agents-07,W4389991792,0,claude-subagent,"It presents an autonomous lab system, not an assessment of LLM chemistry knowledge."
+k-agents-07,W4396723768,0,claude-subagent,It presents a tool-augmented chemistry agent rather than assessing how much chemistry code-writing models know.
+k-agents-07,W4405185373,1,claude-subagent,"Reviews LLM capabilities in chemistry, which helps judge how well they know chemistry."
+k-agents-08,W3155807546,0,claude-subagent,"Dialogue retrieval augmentation, unrelated to learning effects of chatbots in maths."
+k-agents-08,W4280651558,0,claude-subagent,"About explainable AI in education, not effects of chatbot use on maths learning."
+k-agents-08,W4378469229,0,claude-subagent,Does not help answer the question from title and abstract.
+k-agents-08,W4390054202,0,claude-subagent,"Studies ChatGPT and creative writing, not maths practice."
+k-agents-08,W4392773210,0,claude-subagent,"Discusses AI literacy in education, not whether chatbot use reduces maths learning."
+k-agents-08,W4398194304,0,claude-subagent,"Studies prompting by chemistry teachers, not whether AI chatbots reduce maths learning."
+k-agents-08,W4400079353,0,claude-subagent,"A medical history-taking chatbot study, not AI use in maths practice and learning."
+k-agents-08,W4411627694,1,claude-subagent,A field experiment directly showing that unrestricted AI chatbot use harms later maths performance.
+k-agents-09,W3030163527,0,claude-subagent,GPT-3 few-shot paper does not address relation extraction or example selection.
+k-agents-09,W3130319171,0,claude-subagent,"About prompt programming in general, not relation extraction or example selection for few-shot prompts."
+k-agents-09,W3164972323,0,claude-subagent,"It is about model selection in few-shot prompting, not relation extraction or example choice."
+k-agents-09,W3166846774,0,claude-subagent,It learns soft prompts for factual probing and does not explain the few-shot versus fine-tuning gap in relation extraction or example selection.
+k-agents-09,W4388691863,0,claude-subagent,A general survey of LM behaviour that does not address few-shot relation extraction or example selection.
+k-agents-09,W4389520455,0,claude-subagent,"Concerns text classification, not relation extraction, so it only partly matches despite kNN demonstration selection."
+k-agents-09,W4389523710,1,claude-subagent,Directly addresses why in-context learning lags in relation extraction and how to select better demonstrations.
+k-agents-10,W3030163527,0,claude-subagent,"GPT-3 few-shot paper, not about model-generated instruction training data."
+k-agents-10,W3085177480,0,claude-subagent,It uses cloze-style prompts for small models and does not address model-generated instruction training data.
+k-agents-10,W3112689365,0,claude-subagent,"About extracting training data from LMs, not model-generated instruction data."
+k-agents-10,W3177765786,0,claude-subagent,"About deduplicating training data, not model-generated instruction data."
+k-agents-10,W4320165837,0,claude-subagent,"It covers teaching tool use, not model-generated instruction-following data."
+k-agents-10,W4385570984,1,claude-subagent,Shows instruction-tuning data can be generated by a language model with little human labor.
+k-agents-10,W4388691863,0,claude-subagent,"Survey of pre-fine-tuning language model behaviour, not model-generated instruction data."
+k-agents-10,W4392358084,0,claude-subagent,It is a general LLM survey that does not address model-generated instruction data.
+k-agents-11,W2748789698,0,claude-subagent,"Backdoors in outsourced training, not risks of autonomous tool-using AI agents."
+k-agents-11,W3162609778,0,claude-subagent,"It is about an autonomous robot security monitor, not agentic LLM tool risks."
+k-agents-11,W3200756921,0,claude-subagent,"It covers model extraction attacks on autonomous cars, not risks of agentic AI with planning and tool use."
+k-agents-11,W4376632242,0,claude-subagent,"Discusses social harms of agentic systems, not security risks of tool-using agents."
+k-agents-11,W4403935496,0,claude-subagent,"Functional safety requirements model, not agentic AI security risks."
+k-agents-11,W4404470920,0,claude-subagent,"Review of trust in AI, not security risks of autonomous tool-using agents."
+k-agents-11,W4407236106,1,claude-subagent,Survey of security threats to autonomous multi-step tool-using AI agents.
+k-agents-12,W4385381606,0,claude-subagent,"A review of EHR foundation models, with no patient-record retrieval for diagnosis."
+k-agents-12,W4386120650,0,claude-subagent,"Evaluates LLM summarisation of medical evidence, not retrieval of similar patient records."
+k-agents-12,W4391301614,0,claude-subagent,"General review of LLMs in medicine, does not cover retrieval of similar patient records."
+k-agents-12,W4392359953,0,claude-subagent,"It evaluates LLM medical reasoning generally, not retrieving similar patient records."
+k-agents-12,W4394877296,0,claude-subagent,A general survey of LLMs in healthcare that does not address retrieving similar patient records to separate similar diseases.
+k-agents-12,W4404509535,0,claude-subagent,"Review of medical vision-language models, not retrieval of similar patient records."
+k-agents-12,W4409657176,1,claude-subagent,Retrieves similar EHRs to help an LLM distinguish diseases with similar manifestations.
+k-agents-12,W4410232646,0,claude-subagent,It benchmarks LLM workflows for triage and does not explain how retrieving similar patients helps differentiate diseases.
+k-cloud-01,W1993892970,1,claude-subagent,"It describes a Hadoop-based SQL-like warehouse used for reporting, bearing on non-relational stores for historical business data."
+k-cloud-01,W2010042648,0,claude-subagent,"About transaction recovery terminology, not relational versus non-relational stores for reporting."
+k-cloud-01,W2026205964,0,claude-subagent,Surveys NoSQL generally but does not address replacing relational systems for historical reporting data.
+k-cloud-01,W2044283526,0,claude-subagent,"Relational database case study, says nothing on non-relational replacements."
+k-cloud-01,W2119714163,0,claude-subagent,"A distributed log analysis language, not a comparison of NoSQL and relational stores for reporting."
+k-cloud-01,W2565167788,0,claude-subagent,It generates synthetic data from relational databases and does not compare NoSQL with relational stores.
+k-cloud-01,W3186860860,1,claude-subagent,Literature mapping of NoSQL-based data warehouses directly addresses the question.
+k-cloud-01,W4230034153,0,claude-subagent,"SME credit risk modelling, unrelated to NoSQL versus relational databases."
+k-cloud-02,W2023655578,0,claude-subagent,"It provides community detection benchmarks, not distributed processing of huge graphs."
+k-cloud-02,W2033590892,0,claude-subagent,"Single-machine community detection, not distributed processing of billion-node graphs."
+k-cloud-02,W2047940964,0,claude-subagent,"Single-machine community detection algorithm, not distributed processing of billion-node graphs."
+k-cloud-02,W2100198355,0,claude-subagent,"It is a mutual exclusion algorithm, unrelated to processing huge graphs."
+k-cloud-02,W2143822352,0,claude-subagent,"Distributed matrix completion, not graph algorithms at billion-node scale."
+k-cloud-02,W2170616854,1,claude-subagent,Pregel is a framework for processing huge graphs on clusters.
+k-cloud-02,W2268702383,0,claude-subagent,"It deals with coded matrix multiplication and data shuffling, not distributed graph algorithms."
+k-cloud-02,W2305001871,0,claude-subagent,"Distributed Bayesian sampling, not graph algorithms on billion-node graphs."
+k-cloud-02,W3011693683,0,claude-subagent,"About generating large synthetic graphs, not distributed graph algorithms."
+k-cloud-02,W4406245347,0,claude-subagent,"Single-GPU random walk framework, not distributed processing of billion-node graphs."
+k-cloud-03,W1982084274,0,claude-subagent,Does not help answer the question from title and abstract.
+k-cloud-03,W2039179345,0,claude-subagent,"Introduces distributed operating systems, not virtualisation or hypervisors."
+k-cloud-03,W2069278684,0,claude-subagent,"About spin locks, not virtualization or hypervisors."
+k-cloud-03,W2094969361,0,claude-subagent,"Computer organisation taxonomy, not virtualisation or hardware support for it."
+k-cloud-03,W2109065830,0,claude-subagent,"A parallel programming language, not virtualization or hardware support for it."
+k-cloud-03,W2125895608,1,claude-subagent,A survey of virtual machine research covering the software layer that multiplexes a physical machine.
+k-cloud-03,W2151182669,1,claude-subagent,Explains the virtual machine monitor and hardware support for processor virtualization.
+k-cloud-03,W4243947286,1,claude-subagent,Explains how a virtual machine monitor lets multiple operating systems share hardware.
+k-cloud-04,W2100357382,1,claude-subagent,Hazard pointers are exactly a method for safe memory reclamation in lock-free structures.
+k-cloud-04,W2105772643,0,claude-subagent,"It is about hardware transactional lock removal, not safe memory reclamation in lock-free structures."
+k-cloud-04,W2108179552,0,claude-subagent,"About locking in B-trees, not safe memory reclamation in lock-free structures."
+k-cloud-04,W2113751407,0,claude-subagent,Introduces transactional memory and does not address safe memory reclamation in lock-free structures.
+k-cloud-04,W2550346074,0,claude-subagent,"Analyses lock-free performance, not safe memory reclamation of removed nodes."
+k-cloud-04,W4244583165,0,claude-subagent,Introduces transactional memory; does not address safe memory reclamation in lock-free structures.
+k-cloud-05,W1967042038,0,claude-subagent,It is a field study of system administrators and does not help design a records information system.
+k-cloud-05,W2074537838,1,claude-subagent,Describes the design of an information system for managing university teachers' professional files.
+k-cloud-05,W2523163098,0,claude-subagent,"Resource library system for philosophy of science, not teacher records management."
+k-cloud-05,W3217114779,0,claude-subagent,"It concerns requirements analysis for an education analytics system, not a teacher records information system."
+k-cloud-05,W4323311364,0,claude-subagent,Predictive quality assurance models are not about designing a teacher records information system.
+k-cloud-05,W4401383783,0,claude-subagent,"Oracle classroom configuration, not designing a teacher records information system."
+k-cloud-06,W2109546606,0,claude-subagent,"It covers VM power metering and capping, not migrating VMs to save energy."
+k-cloud-06,W2110374615,1,claude-subagent,VM live-migration consolidation to cut data centre energy while respecting SLAs.
+k-cloud-06,W2159081109,1,claude-subagent,It proposes VM consolidation by live migration to save energy while keeping QoS.
+k-cloud-06,W2284351912,0,claude-subagent,A survey of data center power models does not cover VM migration for energy savings under service guarantees.
+k-cloud-06,W2541557612,1,claude-subagent,Addresses VM placement and migration to cut power use while meeting performance targets.
+k-cloud-06,W2553757437,1,claude-subagent,Explains forecast-driven VM migration aimed at energy saving while keeping service availability.
+k-cloud-06,W2998399378,1,claude-subagent,Proposes VM migration/consolidation to cut data centre energy while limiting SLA violations.
+k-cloud-06,W4251091605,0,claude-subagent,Does not help answer the question from title and abstract.
+k-cloud-07,W1971795744,0,claude-subagent,"Cloud resilience interaction model, not formal security risk modelling."
+k-cloud-07,W2055932702,0,claude-subagent,"An effectiveness assessment model for cloud computing, not formal interaction or security-risk modelling."
+k-cloud-07,W2125953963,0,claude-subagent,"Kahn process network service composition, nothing about modelling cloud interactions for security risk."
+k-cloud-07,W2146520495,0,claude-subagent,"A cloud service quality model, not formal modelling for security risk analysis."
+k-cloud-07,W2553252622,1,claude-subagent,Formally models IaaS component interactions with abstract state machines and analyses security threats by model checking.
+k-cloud-07,W3165186175,0,claude-subagent,"Survey of anomaly detection in microservices, not formal security modelling."
+k-cloud-07,W4312273106,0,claude-subagent,"Anomaly detection and root cause analysis from traces, not formal modelling for security risk analysis."
+k-cloud-07,W4384345635,0,claude-subagent,"It is about LLMs for cloud incident root-causing, not formal security modelling."
+k-cloud-08,W1964729314,0,claude-subagent,"It studies how synchrony assumptions affect fault tolerance in consensus, not the limits of the impossibility-proof technique itself."
+k-cloud-08,W2035362408,0,claude-subagent,"The FLP impossibility result itself, but it does not discuss the limits of such proof techniques."
+k-cloud-08,W2073126252,0,claude-subagent,"Gives probabilistic consensus protocols with resilience bounds, not an analysis of limits of impossibility arguments."
+k-cloud-08,W2126906505,0,claude-subagent,"Approximate agreement algorithms, not about limits of impossibility proof techniques."
+k-cloud-08,W2131848219,1,claude-subagent,"Shows randomization circumvents the asynchronous consensus impossibility result, bearing on its limits."
+k-cloud-08,W2899382568,1,claude-subagent,It directly shows the limits of extension-based impossibility proofs for asynchronous agreement.
+k-cloud-09,W2025024269,0,claude-subagent,"Descriptive failure analysis, no classification-based failure prediction."
+k-cloud-09,W2039157918,1,claude-subagent,"Mines system logs with machine learning to classify and detect system problems, a method applicable to the question."
+k-cloud-09,W2053691501,1,claude-subagent,It predicts critical events in cluster event logs using classification methods.
+k-cloud-09,W2094924503,1,claude-subagent,Applies classifiers to supercomputer event logs to predict failures.
+k-cloud-09,W2107263349,1,claude-subagent,"Studies real supercomputer logs for automatic failure detection and diagnosis, useful groundwork for predicting failures from logs."
+k-cloud-09,W2137723287,0,claude-subagent,"It diagnoses software failures from logs and source code, not predicting failures with classifiers."
+k-cloud-09,W3043657149,0,claude-subagent,"Predicts counts of future failures from censored time-to-event data, not classification of supercomputer log events."
+k-cloud-10,W1964729314,0,claude-subagent,"It is about consensus synchrony conditions, not mutual exclusion under partitions."
+k-cloud-10,W2035362408,0,claude-subagent,"It is about consensus impossibility, not mutual exclusion across partitioned groups."
+k-cloud-10,W2052960791,1,claude-subagent,"Studies vote assignment so that only one group of nodes can run a critical operation, exactly the question."
+k-cloud-10,W2071187449,0,claude-subagent,Abstract covers coordinator election after failures but does not address partitioned groups or mutual exclusion.
+k-cloud-10,W2100198355,1,claude-subagent,Gives a quorum-style mutual exclusion algorithm for decentralised systems.
+k-cloud-10,W2118153508,0,claude-subagent,Does not help answer the question from title and abstract.
+k-cloud-10,W2144884804,0,claude-subagent,"A mutual exclusion message algorithm, not handling partitioned groups."
+k-cloud-10,W3137220996,0,claude-subagent,"About logical clocks and event ordering, not mutual exclusion across partitioned groups."
+k-cloud-11,W2000876023,0,claude-subagent,"Replicated object access in distributed networks, not early multi-user file sharing."
+k-cloud-11,W2002161726,0,claude-subagent,"A modern PaaS resource aggregation design, not early multi-user file sharing."
+k-cloud-11,W2039179345,0,claude-subagent,A survey of distributed operating systems that does not address early multi-user file sharing.
+k-cloud-11,W2062665115,1,claude-subagent,Describes how file sharing worked in an early time-sharing system.
+k-cloud-11,W2116142433,0,claude-subagent,"Describes a high-availability distributed file system, not early multi-user file sharing."
+k-cloud-11,W2124074197,0,claude-subagent,"Coda concerns disconnected operation in distributed file systems, not file sharing in early multi-user systems."
+k-cloud-11,W2145220267,0,claude-subagent,"It is about concurrency control in real-time groupware, not file sharing in early multi-user systems."
+k-cloud-11,W2148317584,0,claude-subagent,"Describes the Condor distributed computing project, not file sharing in early multi-user systems."
+k-cloud-11,W2158525816,0,claude-subagent,"About concurrent garbage collection, not file sharing in early multi-user systems."
+k-cloud-12,W1977661221,0,claude-subagent,"Memory power capping paper, unrelated to Flynn taxonomy or speed-up limits."
+k-cloud-12,W1989932424,0,claude-subagent,"A scheduling heuristic, not architecture classification or speed-up limits."
+k-cloud-12,W2040466547,0,claude-subagent,It surveys task-graph scheduling and does not cover instruction/data-stream classification or speed-up limits.
+k-cloud-12,W2094969361,1,claude-subagent,Flynn's classification of computer organizations by instruction and data streams with speed-up limits.
+k-cloud-12,W2098614541,0,claude-subagent,Scheduling vector execution of flow graphs; does not cover architecture classification or speed-up limits.
+k-cloud-12,W2109065830,0,claude-subagent,"It presents the X10 programming language, not an architecture taxonomy or parallel speed-up limits."
+k-cloud-12,W2160401437,0,claude-subagent,A benchmark suite article does not cover architecture classification or parallel speed-up limits.
+k-cloud-12,W3177243942,0,claude-subagent,"Optimises SIMD convolution on ARM, does not cover architecture taxonomy or speed-up limits."
+k-dl-01,W2914953695,0,claude-subagent,"About adversarial attacks on GNNs, not long-range dependency problems."
+k-dl-01,W2972317931,0,claude-subagent,About explaining GNN predictions and does not discuss long-range dependency limitations.
+k-dl-01,W2998496395,0,claude-subagent,"Over-smoothing study, not long-range dependencies."
+k-dl-01,W3034190530,1,claude-subagent,Explains over-squashing as why GNNs fail on long-range dependencies.
+k-dl-01,W3042770487,1,claude-subagent,It analyses why deeper GNNs and larger receptive fields degrade and proposes a fix.
+k-dl-01,W3081203761,0,claude-subagent,"Adversarial robustness of GNNs, not long-range dependency limitations."
+k-dl-01,W3090212691,0,claude-subagent,Proposes a more expressive GNN; does not explain why GNNs struggle with long-range dependencies.
+k-dl-01,W4289389616,1,claude-subagent,It explains the limited neighbourhood reach of GNNs and proposes a propagation scheme to extend it.
+k-dl-01,W4320560108,0,claude-subagent,Forward-Forward training for GNNs does not address long-range dependencies.
+k-dl-02,W2011488372,0,claude-subagent,"Order tracking for vibration analysis, unrelated to magnetic rotation sensor distortion."
+k-dl-02,W2046657367,0,claude-subagent,"It is about current sensor fault diagnosis in motor drives, not magnetic rotation sensor distortion."
+k-dl-02,W2065413073,1,claude-subagent,Identifies saturation of the MR element as the cause of output waveform distortion in a magnetic encoder.
+k-dl-02,W2117410081,0,claude-subagent,"It is about induction motor rotor fault diagnosis, not rotation sensor signal distortion."
+k-dl-02,W2146237943,0,claude-subagent,A gear signal separation paper does not explain distortion of magnetic rotation sensor output.
+k-dl-02,W4306148071,0,claude-subagent,"Hydrogenerator vibration anomaly detection, not distortion of a magnetic rotation sensor."
+k-dl-02,W4381894083,0,claude-subagent,"Vibration analysis of rotating machinery, not magnetic sensor signal distortion."
+k-dl-02,W4403675417,0,claude-subagent,"About wind turbine imbalance diagnosis, not distortion of a magnetic rotation sensor output."
+k-dl-03,W2113442785,1,claude-subagent,"Proves one-hidden-layer RBF networks are universal approximators, giving a proof for this question."
+k-dl-03,W2119059363,1,claude-subagent,Gives a simple geometric proof that feedforward networks uniformly approximate continuous functions.
+k-dl-03,W2141695047,1,claude-subagent,Proves feedforward networks are universal approximators through a simple constructive argument.
+k-dl-03,W2155482699,0,claude-subagent,"Marquardt training algorithm, not universal approximation."
+k-dl-03,W2166116275,1,claude-subagent,It establishes approximation properties of one-hidden-layer sigmoidal networks.
+k-dl-03,W2743909828,1,claude-subagent,"Addresses universal approximation of continuous functions by ReLU networks with proofs, directly relevant to the question."
+k-dl-04,W2113839990,1,claude-subagent,Empirically studies catastrophic forgetting and which training choices (dropout) reduce it.
+k-dl-04,W2116522068,1,claude-subagent,Reviews catastrophic forgetting and rehearsal-based solutions for learning new tasks without losing old ones.
+k-dl-04,W2473930607,1,claude-subagent,Learning without Forgetting is a method for adding tasks to a network without losing old ones.
+k-dl-04,W2560647685,1,claude-subagent,It introduces elastic weight consolidation to learn tasks sequentially without catastrophic forgetting.
+k-dl-04,W2770882886,1,claude-subagent,Gives a method for learning new tasks in one network without catastrophic forgetting.
+k-dl-04,W3009987980,1,claude-subagent,Proposes a continual learning method addressing catastrophic forgetting in neural networks.
+k-dl-04,W3030364939,1,claude-subagent,Survey of continual learning methods against catastrophic forgetting.
+k-dl-04,W3111780038,1,claude-subagent,Presents a replay method that prevents catastrophic forgetting when learning new tasks sequentially.
+k-dl-05,W1932198206,0,claude-subagent,It shows fooling images for vision networks and does not address detecting spoofed voice inputs.
+k-dl-05,W2618043096,0,claude-subagent,"Generic adversarial defence for images, not speaker recognition."
+k-dl-05,W2938470389,0,claude-subagent,"Adversarial patches against image person detectors, not voice spoofing detection."
+k-dl-05,W2986013765,0,claude-subagent,"It detects backdoored neural networks, not manipulated inputs to voice recognition."
+k-dl-05,W2998600476,0,claude-subagent,"Adversarial detection for generic networks, nothing on speaker recognition."
+k-dl-05,W3005086430,0,claude-subagent,"About fooling LIME and SHAP explanations, not speaker verification spoof detection."
+k-dl-05,W3021153741,0,claude-subagent,"It is about detecting machine-generated text, not spoofed voice inputs to speaker recognition."
+k-dl-05,W4385322442,0,claude-subagent,"Visual person detection, not voice-based speaker verification or spoofing detection."
+k-dl-05,W4389814523,1,claude-subagent,It proposes detecting adversarial inputs against speaker verification systems.
+k-dl-06,W1945616565,0,claude-subagent,It explains adversarial examples but not why previously handled examples become vulnerable again during adversarial training.
+k-dl-06,W2174868984,0,claude-subagent,Defensive distillation does not explain why correctly handled examples become vulnerable again.
+k-dl-06,W2408141691,0,claude-subagent,"Paper is about black-box transfer attacks, not why adversarially trained networks relapse on previously handled examples."
+k-dl-06,W2516574342,0,claude-subagent,"Attacks on defensive distillation, not why previously robust examples become vulnerable during adversarial training."
+k-dl-06,W2640329709,0,claude-subagent,Does not help answer the question from title and abstract.
+k-dl-06,W2963178695,0,claude-subagent,General adversarial survey that does not address examples becoming vulnerable again during training.
+k-dl-06,W2963564844,0,claude-subagent,"About detecting adversarial examples, not why adversarial training forgets handled examples."
+k-dl-06,W4402703018,1,claude-subagent,Explains how previously defended samples become vulnerable again in adversarial training.
+k-dl-07,W1975062332,1,claude-subagent,It presents an algorithm that recovers a graph over variables from sample data.
+k-dl-07,W2399421683,0,claude-subagent,"About recoverability from missing data using given causal graphs, not inferring a graph from data."
+k-dl-07,W2806365455,0,claude-subagent,"Critique of the FCI algorithm, not a practical way to infer graphs from data."
+k-dl-07,W2963384510,1,claude-subagent,A survey of methods for learning graph structure from data when no natural graph exists.
+k-dl-07,W2985331920,0,claude-subagent,A GCN survey that does not cover inferring a graph from data without given structure.
+k-dl-07,W4223606883,1,claude-subagent,It presents a method that infers a causal graph over variables directly from data.
+k-dl-07,W4375868894,1,claude-subagent,Proposes inferring a graph from nodal observations when no graph is given.
+k-dl-08,W2619516334,1,claude-subagent,Compares adaptive methods such as Adam and RMSProp with SGD and explains how they differ.
+k-dl-08,W2907225497,0,claude-subagent,"Proposes AdaBound, does not systematically compare Adam and RMSprop variants."
+k-dl-08,W2912290085,0,claude-subagent,Proposes a new Adam variant rather than explaining differences among common optimisers.
+k-dl-08,W2951650375,0,claude-subagent,"It gives general hyper-parameter advice without comparing Adam, RMSprop and other gradient descent variants."
+k-dl-08,W2963698657,0,claude-subagent,"Convergence conditions for Adam/RMSProp, not a comparison of optimizer variants."
+k-dl-08,W3197643364,0,claude-subagent,"Proposes a new optimizer; does not explain the differences among Adam, RMSprop and others."
+k-dl-08,W4318484896,1,claude-subagent,It describes and compares SGD variants including RMSprop and Adam.
+k-dl-09,W2342840547,0,claude-subagent,End-to-end driving paper does not address physical attacks on road signs.
+k-dl-09,W2727431395,0,claude-subagent,"Detects object detector errors, not physical alteration of road signs."
+k-dl-09,W2759471388,1,claude-subagent,It shows physical stickers on a stop sign cause misclassification by road sign classifiers.
+k-dl-09,W2959364614,0,claude-subagent,"LiDAR spoofing attack, not physical alteration of road signs against camera vision."
+k-dl-09,W2963016445,0,claude-subagent,"It is about explaining driving networks, not physical attacks on road signs."
+k-dl-09,W3125033492,0,claude-subagent,A two-stage segmentation refinement paper says nothing about physically altering road signs to fool a vision system.
+k-dl-09,W3134299861,0,claude-subagent,"Survey of explainability in autonomous driving, not physical adversarial attacks on road signs."
+k-dl-10,W1821462560,1,claude-subagent,Knowledge distillation compresses large networks into small deployable ones.
+k-dl-10,W1902934009,0,claude-subagent,"About binary-weight networks, not training a small network to imitate a large one."
+k-dl-10,W2172136128,0,claude-subagent,Does not help answer the question from title and abstract.
+k-dl-10,W2285660444,0,claude-subagent,"EIE is a hardware engine for pruned networks, not about training a small network to imitate a large one."
+k-dl-10,W2319920447,0,claude-subagent,"About binarized networks, not teacher-student imitation."
+k-dl-10,W2782177096,0,claude-subagent,"Covers 8-bit quantisation, not knowledge distillation."
+k-dl-10,W3015735225,1,claude-subagent,A survey explaining knowledge distillation for compressing models to run on edge devices.
+k-dl-10,W3113725425,0,claude-subagent,"Hardware zero-skipping for CNN power savings, not knowledge distillation."
+k-dl-10,W4312337491,0,claude-subagent,"About input sparsity and energy efficiency, not knowledge distillation."
+k-dl-10,W4386047745,0,claude-subagent,"Proposes an efficient architecture, not knowledge distillation from a large network."
+k-dl-11,W2115733720,0,claude-subagent,One-shot learning from few examples is not incremental learning of new classes with limited replay.
+k-dl-11,W2128532956,0,claude-subagent,"It concerns zero-shot recognition with attributes, not incremental class learning with limited replay."
+k-dl-11,W2554863749,1,claude-subagent,iCaRL addresses class-incremental learning with a small stored exemplar set.
+k-dl-11,W2798836702,0,claude-subagent,"About few-shot novel class learning, not incremental learning with a small stored exemplar memory."
+k-dl-11,W2948734064,1,claude-subagent,"Incremental classifier learning that handles forgetting and old/new class imbalance, matching the few-kept-exemplars setting."
+k-dl-11,W2954929116,1,claude-subagent,Addresses incremental class learning with a small exemplar memory of old classes.
+k-dl-11,W3030364939,1,claude-subagent,A continual learning survey for classification that compares methods including memory-limited ones.
+k-dl-11,W3163939464,1,claude-subagent,"Survey of class-incremental learning for image classification, including limited memory of old data."
+k-dl-11,W4396754377,0,claude-subagent,"Few-shot classification, not incremental/continual learning."
+k-dl-12,W1610249238,0,claude-subagent,It defines statistics for bipartite networks and does not address fast node proximity computation.
+k-dl-12,W2033590892,0,claude-subagent,"Random-walk similarity serves community detection, not fast node-to-node relatedness queries."
+k-dl-12,W2089458547,0,claude-subagent,"Community detection algorithm, not fast node-to-node relatedness computation."
+k-dl-12,W2133299088,1,claude-subagent,It presents fast methods to compute random walk with restart relevance between nodes on huge graphs.
+k-dl-12,W2146591355,0,claude-subagent,"Community structure in large networks, not fast node-to-node proximity computation."
+k-dl-12,W2159156271,0,claude-subagent,"It compares whole graphs with kernels, not the relatedness of two nodes."
+k-dl-12,W2161984370,0,claude-subagent,It defines Laplacian-based node similarities but does not address fast computation on very large graphs.
+k-dl-12,W2170616854,0,claude-subagent,"A graph processing framework, not a method for computing node proximity."
+k-ecmt-01,W1531653575,0,claude-subagent,"It tests coefficient constancy over time only, not variation across both locations and time."
+k-ecmt-01,W1829241487,1,claude-subagent,"Introduces GTWR, a regression with coefficients varying over space and time."
+k-ecmt-01,W2045066934,0,claude-subagent,"Geographically weighted regression varies coefficients over space only, not over time as well."
+k-ecmt-01,W2062337042,0,claude-subagent,It compares coefficients between nested models and does not cover coefficients varying across space and time.
+k-ecmt-01,W2099737847,0,claude-subagent,Rescaling regression inputs is unrelated to space-time varying coefficients.
+k-ecmt-01,W2117953222,0,claude-subagent,"About confounding impact on a regression coefficient, not space-time varying coefficients."
+k-ecmt-01,W2148169128,0,claude-subagent,"It covers coefficients varying over space only, not over both location and time."
+k-ecmt-01,W2317709830,0,claude-subagent,"Comparing logit/probit coefficients across models, not spatially and temporally varying coefficients."
+k-ecmt-02,W2018450176,0,claude-subagent,"It is about reserves and import demand, not regional price spillovers."
+k-ecmt-02,W2091358667,0,claude-subagent,"It studies volatility spillovers across international stock markets, not regional price spillovers within a country."
+k-ecmt-02,W2126812464,0,claude-subagent,"Oil prices and GDP across countries, not regional price spillovers."
+k-ecmt-02,W2177553720,0,claude-subagent,"Exchange rate pass-through, not regional price spillovers."
+k-ecmt-02,W2234923635,0,claude-subagent,"Studies regional inflation persistence patterns, not spillovers between neighbouring regions."
+k-ecmt-02,W3089136439,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ecmt-02,W4224316528,1,claude-subagent,Analyses spatial transmission of price changes between neighbouring regions.
+k-ecmt-02,W4406144029,0,claude-subagent,"About policy uncertainty spillovers, not regional price spillovers."
+k-ecmt-03,W1968510115,0,claude-subagent,"Bayesian reasoning in employment discrimination statistics, not event timing analysis with interval observation."
+k-ecmt-03,W2017401869,0,claude-subagent,"A stock market calendar anomaly, unrelated to event timing under interval observation."
+k-ecmt-03,W2017871126,1,claude-subagent,"Explains discrete-time methods for event history analysis, matching events observed at yearly intervals."
+k-ecmt-03,W2101603115,0,claude-subagent,"About variance of trends without subject identifiers, not event timing in annual data."
+k-ecmt-03,W2106842153,0,claude-subagent,"Robust methods for recurrent events with exact times, not for events observed only at yearly intervals."
+k-ecmt-03,W2115108310,0,claude-subagent,It is an introduction to continuous-time survival analysis for cancer data and says nothing about events observed only at yearly intervals.
+k-ecmt-03,W2118948465,0,claude-subagent,"It evaluates labour market programmes on unemployment duration, not how to analyse event timing from yearly observations."
+k-ecmt-03,W2160579250,0,claude-subagent,A covariate regression model for lifetimes with no treatment of interval-observed events.
+k-ecmt-03,W2416547532,0,claude-subagent,Interrupted time series for interventions does not address timing of events in annually observed panel data.
+k-ecmt-04,W101836494,0,claude-subagent,"Gap statistic for number of clusters, not a test of spatial clustering."
+k-ecmt-04,W1533907815,1,claude-subagent,Develops distance-based statistical tests of industry geographic localization against randomness.
+k-ecmt-04,W1976553079,0,claude-subagent,"It tests correlation between two spatial processes, not clustering of firms of one industry."
+k-ecmt-04,W2026618473,0,claude-subagent,"Spatial dependence tests in regression residuals, not testing geographic clustering of firms."
+k-ecmt-04,W2047120335,0,claude-subagent,Geographically weighted regression is not a test for spatial clustering of firms.
+k-ecmt-04,W2118836230,0,claude-subagent,"It covers cluster-robust standard errors, not testing for geographic concentration of firms."
+k-ecmt-04,W2150910069,0,claude-subagent,Robust variance for clustered data does not test geographic clustering of firms.
+k-ecmt-04,W3124956424,0,claude-subagent,"About spatial lag versus error models, not testing geographic clustering of firms."
+k-ecmt-05,W1563353245,0,claude-subagent,"It concerns eliminating individual effects in dynamic panels, not penalised high-dimensional estimation or inference."
+k-ecmt-05,W1814346842,1,claude-subagent,Lasso with valid simultaneous inference in high-dimensional fixed-effects dynamic panels answers the question directly.
+k-ecmt-05,W2077440153,0,claude-subagent,"It is a trimmed estimator for censored panel models, not penalised high-dimensional inference."
+k-ecmt-05,W2120846249,0,claude-subagent,"It treats post-selection inference in cross-sectional settings, not panels with fixed effects and lagged outcomes."
+k-ecmt-05,W2128249713,0,claude-subagent,"Interactive fixed effects panel models, not penalised high-dimensional panel inference."
+k-ecmt-05,W2144210158,0,claude-subagent,"Panel GMM with weak instruments, not penalised estimation or post-selection inference."
+k-ecmt-05,W3121722945,0,claude-subagent,"CCE panel estimator for factor errors, not penalised estimation with fixed effects and lags."
+k-ecmt-05,W7165595356,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ecmt-06,W1536389597,0,claude-subagent,"Spatial small area estimation with M-quantile models, not setting up and estimating spatial panel models."
+k-ecmt-06,W1582881161,0,claude-subagent,"Heterogeneous-slope panel estimators with cross-section dependence, not spatial panel models."
+k-ecmt-06,W1977414200,1,claude-subagent,Introduction to spatial econometric models including estimation for regional panel data.
+k-ecmt-06,W2098212684,1,claude-subagent,A survey of specification and estimation of spatial panel data models.
+k-ecmt-06,W2103213067,1,claude-subagent,Provides software and methods to estimate and select spatial panel models where neighbouring regions interact.
+k-ecmt-06,W2114535300,0,claude-subagent,"Quantile regression for panel data, not spatial dependence between regions."
+k-ecmt-06,W2144210158,0,claude-subagent,"Concerns weak instruments and covariance restrictions in panel simultaneous equations, not spatial dependence between regions."
+k-ecmt-06,W3121722945,0,claude-subagent,"CCE handles unobserved common factors, not the spatial dependence between neighbouring regions the question asks about."
+k-ecmt-06,W3124649769,0,claude-subagent,A forecasting-focused panel survey that touches on spatial models but does not explain setup and estimation of spatial panel models.
+k-ecmt-07,W2027457548,0,claude-subagent,"Proposes geographically weighted regression for ecological inference in political science, with no free software for species data."
+k-ecmt-07,W2121433202,0,claude-subagent,"A disease mapping regression method, not free software for ecological species data."
+k-ecmt-07,W2131667669,1,claude-subagent,Presents free software for spatial autocorrelation analysis in ecological species data.
+k-ecmt-07,W2147330627,1,claude-subagent,Describes free software for exploring and modelling spatial autocorrelation.
+k-ecmt-07,W4285815151,0,claude-subagent,"It is about GPU speed-ups for autocorrelation kernels, not free ecology software."
+k-ecmt-08,W1563353245,0,claude-subagent,"Estimator for dynamic panels, not a test for serial correlation of errors."
+k-ecmt-08,W1570396618,1,claude-subagent,Presents the Wooldridge test for serial correlation in fixed- or random-effects panel models.
+k-ecmt-08,W1988730537,0,claude-subagent,"It is about panel unit root tests, not testing serial correlation of errors in a fixed-effects model."
+k-ecmt-08,W2005013362,0,claude-subagent,"Panel stationarity test, not a test for serial correlation in panel errors."
+k-ecmt-08,W2021695593,1,claude-subagent,Develops Durbin-Watson-type tests for serial correlation in fixed effects panel models.
+k-ecmt-08,W2025610165,1,claude-subagent,It proposes a test for serial correlation in the errors of a panel model with individual effects.
+k-ecmt-08,W3121722945,0,claude-subagent,"Estimation under multifactor errors, not testing serial correlation in fixed-effects panels."
+k-ecmt-08,W3122456196,0,claude-subagent,"It tests cross-sectional dependence, not serial correlation in panel errors."
+k-ecmt-08,W4394970975,0,claude-subagent,It proposes a threshold panel model and does not cover testing serial correlation in fixed effects panels.
+k-ecmt-09,W2042812801,0,claude-subagent,"Spatial dependence in regression, not measuring effects at different geographical scales."
+k-ecmt-09,W2045066934,1,claude-subagent,Introduces geographically weighted regression for spatially varying coefficients.
+k-ecmt-09,W2047120335,1,claude-subagent,Introduces geographically weighted regression and tests for spatial nonstationarity of coefficients.
+k-ecmt-09,W2148169128,1,claude-subagent,GWR gives local coefficients that show spatial variation of regression relationships.
+k-ecmt-09,W2747207142,1,claude-subagent,MGWR measures the spatial scale at which each regression factor operates.
+k-ecmt-09,W2948613401,1,claude-subagent,"Explains multiscale GWR, which measures the distinct spatial scale of each regression relationship."
+k-ecmt-10,W1979575715,0,claude-subagent,"ARCH model paper, not about lagged dependent variable versus autocorrelated errors in panels."
+k-ecmt-10,W2085925457,0,claude-subagent,"A time-series test for serial correlation with lagged dependent variables, not the panel dynamics modelling choice asked about."
+k-ecmt-10,W2087986189,0,claude-subagent,"About ARMA parameter estimation, not lagged dependent variable versus autocorrelated errors in panel data."
+k-ecmt-10,W2096684396,0,claude-subagent,"About standard errors in difference-in-differences, not lagged dependent variable versus autocorrelated errors."
+k-ecmt-10,W2109595325,1,claude-subagent,Directly argues for lagged dependent variable over serially correlated errors in time-series-cross-section models.
+k-ecmt-10,W2138432709,0,claude-subagent,It compares fixed and random effects but does not address lagged outcome versus autocorrelated errors.
+k-ecmt-10,W2141232370,0,claude-subagent,A Bayesian nonlinear medical random-effects model with continuous-time AR errors does not address choosing between a lagged outcome and autocorrelated errors in country panels.
+k-ecmt-10,W2157300376,0,claude-subagent,"Covariance modelling for irregular longitudinal medical data, not lagged outcome versus autocorrelated errors in panels."
+k-ecmt-10,W2523166216,0,claude-subagent,"About multistate Markov models for clinical panel data, not lagged dependent variables versus autocorrelated errors."
+k-ecmt-10,W3022367431,0,claude-subagent,"Global macro error-correction model, does not compare lagged dependent variable vs autocorrelated errors."
+k-ecmt-11,W1970202913,0,claude-subagent,"Bayesian inference of network traffic counts, not a model of dependent regional trade or migration flows."
+k-ecmt-11,W2018474251,1,claude-subagent,It proposes spatial autoregressive models that capture dependence among origin-destination flows.
+k-ecmt-11,W2048577762,0,claude-subagent,"Models firm births and deaths, not interdependent trade or migration flows between regions."
+k-ecmt-11,W2066413733,0,claude-subagent,"Spatial diffusion classification, not modelling interdependent flows between regions."
+k-ecmt-11,W2777225720,0,claude-subagent,"It studies business cycle synchronization, not modelling dependent spatial flows."
+k-ecmt-11,W3022367431,0,claude-subagent,Global macro VAR model does not address modelling dependent bilateral flows between regions.
+k-ecmt-11,W7127908699,1,claude-subagent,Spatiotemporal regression with spatial random effects for migration flows between countries.
+k-ecmt-12,W1689815820,1,claude-subagent,It examines the spatial clustering of average income and inequality across Austrian municipalities.
+k-ecmt-12,W1815167514,0,claude-subagent,"Inequality and growth theory across countries, not income and inequality clustering across municipalities."
+k-ecmt-12,W2015522239,0,claude-subagent,"It is a theoretical growth model, not about clustering of income and inequality across municipalities."
+k-ecmt-12,W2040040446,0,claude-subagent,It relates education to income distribution and does not study clustering of average income and inequality across municipalities.
+k-ecmt-12,W2134612089,0,claude-subagent,"About intergenerational wealth transfers, not regional income and inequality clustering."
+k-ecmt-12,W2271152496,1,claude-subagent,Analyses spatial clustering of income and inequality across regions with spatial autocorrelation methods.
+k-ecmt-12,W3207393084,0,claude-subagent,"Historical country-level inequality dataset, not municipality-level income and inequality clustering."
+k-econ-01,W1559116171,0,claude-subagent,"Finance-growth cointegration, not testing trade deficit sustainability."
+k-econ-01,W1966910378,0,claude-subagent,"General bounds test for level relationships, not about testing sustainability of trade deficits."
+k-econ-01,W1972956294,0,claude-subagent,Does not help answer the question from title and abstract.
+k-econ-01,W2068778876,0,claude-subagent,"A 1970s account of current account imbalances, with no test of sustainability of deficits."
+k-econ-01,W2124884000,0,claude-subagent,"Panel cointegration tests applied to PPP, not trade deficit sustainability."
+k-econ-01,W2128180562,0,claude-subagent,"Theory of sudden stops, not a test of trade deficit sustainability."
+k-econ-01,W2161007982,0,claude-subagent,Panel PPP cointegration tests do not address testing trade deficit sustainability.
+k-econ-01,W2892228580,0,claude-subagent,"A theoretical finite-horizon model of deficits, not an empirical test of external deficit sustainability."
+k-econ-01,W3083412592,1,claude-subagent,Tests current account sustainability via cointegration of exports and imports.
+k-econ-02,W1522102469,1,claude-subagent,Directly analyses co-movement of Brazilian and Argentine export and import prices over the cycle.
+k-econ-02,W2018450176,0,claude-subagent,"It studies import demand and reserves, not co-movement of export and import prices."
+k-econ-02,W2107848170,0,claude-subagent,A theoretical business cycle model that does not address trade prices of two South American economies.
+k-econ-02,W2168008582,0,claude-subagent,"About the Penn effect and services prices, not export and import price co-movement of two countries."
+k-econ-02,W2177553720,0,claude-subagent,"About exchange rate pass-through across OECD countries, not co-movement of two South American economies' trade prices."
+k-econ-02,W2621231400,0,claude-subagent,"About exchange rate volatility and exports, not co-movement of prices."
+k-econ-02,W2777225720,0,claude-subagent,"About business cycle synchronization, not co-movement of export and import prices."
+k-econ-02,W3083412592,0,claude-subagent,"It tests current account sustainability via export-import cointegration, not co-movement of export and import prices of two neighbours."
+k-econ-02,W87647160,0,claude-subagent,"South African trade balance and monetary shocks, not co-movement of two South American economies' trade prices."
+k-econ-03,W2144836007,0,claude-subagent,"About uncertainty shocks, not the Great Moderation."
+k-econ-03,W2146649587,0,claude-subagent,It compares the sub-prime crisis to earlier banking crises and does not explain the decline in volatility.
+k-econ-03,W2147829080,0,claude-subagent,"About energy price shocks, not the post-1980s decline in output volatility."
+k-econ-03,W2765638419,0,claude-subagent,"About revisions of potential output estimates after recessions, not the post-1980s fall in output volatility."
+k-econ-03,W2768223287,0,claude-subagent,"It is about oil price shocks in developing economies, not the US Great Moderation."
+k-econ-03,W2923973045,0,claude-subagent,"South African potential output estimation, not the US Great Moderation."
+k-econ-03,W3021685756,0,claude-subagent,It analyses G7 volatility with a VAR but does not focus on explaining the US moderation.
+k-econ-03,W3121421445,0,claude-subagent,"It is about oil shocks and the macroeconomy, not the post-1980s decline in output volatility."
+k-econ-03,W3121835984,1,claude-subagent,Directly investigates the Great Moderation and the causes of reduced US output volatility.
+k-econ-04,W1978975086,1,claude-subagent,Long-run data from 1870-2008 documenting that financial crisis recessions are costlier.
+k-econ-04,W2034309299,0,claude-subagent,"Discusses finance and risk theoretically, not the historical frequency and damage of financial crises."
+k-econ-04,W2098684211,0,claude-subagent,Does not help answer the question from title and abstract.
+k-econ-04,W2104456410,1,claude-subagent,"Historical 120-year study of crisis frequency and severity, directly answering the question."
+k-econ-04,W2146649587,0,claude-subagent,"Compares the 2007 crisis with post-war crises, not the century-long frequency and severity trend."
+k-econ-04,W2169478177,0,claude-subagent,"Analyses debt and banking crisis cycles, not the long-run frequency and severity of crises."
+k-econ-04,W3122438891,1,claude-subagent,Long-run historical evidence on financial crises and their output costs since 1870.
+k-econ-05,W1483979169,0,claude-subagent,"A theory book on central bank credibility and independence, not on estimating the weights in a policy reaction function."
+k-econ-05,W1530036297,1,claude-subagent,Calibrates a central bank loss function from interest rate paths to find weights on inflation versus output.
+k-econ-05,W1994121926,0,claude-subagent,A general monetary theory textbook outline with no clear coverage of estimating a central bank's preference weights from rate decisions.
+k-econ-05,W2072447383,0,claude-subagent,It measures central bank independence and does not estimate the weights on inflation versus output in rate decisions.
+k-econ-05,W2074991346,1,claude-subagent,It estimates a central bank's loss function to infer its preferences over inflation and output.
+k-econ-05,W2125534266,0,claude-subagent,"A cross-country output-inflation tradeoff study, not a way to infer a central bank's weights from its rate decisions."
+k-econ-05,W2167468761,0,claude-subagent,"A theory paper on optimal central banker weights, not on estimating a bank's weights from its rate decisions."
+k-econ-05,W2923973045,0,claude-subagent,"Potential output estimation, not inferring policy weights from rate decisions."
+k-econ-06,W115034395,0,claude-subagent,"A specific credit-chain default model, not an explanation of why capitalist economies are prone to boom and bust."
+k-econ-06,W1684540946,0,claude-subagent,It does not explain why capitalism is prone to booms and credit crises in a way that directly answers the question.
+k-econ-06,W1978975086,1,claude-subagent,"Documents how credit expansions lead to deeper recessions and financial crises, bearing on credit-driven cycles."
+k-econ-06,W2112559425,0,claude-subagent,"Empirical study of banking and currency crises, not why capitalism is prone to booms and credit crises."
+k-econ-06,W2128180562,0,claude-subagent,"It covers sudden stops in international capital flows, not why capitalist economies are prone to credit cycles."
+k-econ-06,W2161280218,1,claude-subagent,Minsky's financial instability theory of booms and credit crises in capitalist economies.
+k-econ-06,W2398208536,1,claude-subagent,"A Marxian model framing why capitalist economies experience crises, addressing the question's theme."
+k-econ-06,W3122438891,1,claude-subagent,"It shows credit growth predicts financial crises across 14 countries, directly informing why economies are prone to credit booms and busts."
+k-econ-07,W1510048707,0,claude-subagent,"Theory of floating rates, not whether declared floaters actually float."
+k-econ-07,W2005961387,0,claude-subagent,"It examines the trilemma historically, not whether declared floaters actually float."
+k-econ-07,W2119942364,0,claude-subagent,It debates the bipolar view of exchange rate regimes and does not examine whether declared floaters really float.
+k-econ-07,W2155441609,1,claude-subagent,Classifies exchange rate regimes by actual behaviour rather than declared status and tests monetary freedom.
+k-econ-07,W2907798246,1,claude-subagent,Shows many de jure floaters actually place weight on the exchange rate.
+k-econ-07,W3121758494,0,claude-subagent,"About US monetary policy spillovers, not whether declared floaters actually float."
+k-econ-07,W4256569773,1,claude-subagent,Directly examines whether countries claiming to float actually do.
+k-econ-08,W1982809111,0,claude-subagent,"About the bank lending channel of monetary policy, not tax versus debt financing of government spending."
+k-econ-08,W2149530077,1,claude-subagent,Explains how deficit financing and rule-of-thumb consumers shape the effects of government spending.
+k-econ-08,W2891903900,0,claude-subagent,"About openness and government size, not taxes versus borrowing."
+k-econ-08,W2892228580,1,claude-subagent,It analyses the macroeconomic effects of deficit finance versus taxes.
+k-econ-08,W3121786260,0,claude-subagent,Estimates fiscal multipliers over the cycle and says nothing about tax versus debt financing.
+k-econ-08,W3122015594,1,claude-subagent,Directly discusses whether tax versus debt financing matters (Ricardian equivalence).
+k-econ-08,W3122398539,0,claude-subagent,"About stock markets, banks and growth, not tax versus debt financing of government spending."
+k-econ-08,W3124955107,0,claude-subagent,"It is about the federal funds rate and monetary transmission, not tax versus debt financing."
+k-econ-08,W4379621916,0,claude-subagent,"It is about crises and fiscal institutional reform, not tax versus debt financing effects."
+k-econ-09,W2003451358,0,claude-subagent,"A theory of central bank ambiguity and credibility, not why an inflation-averse banker benefits society."
+k-econ-09,W2065572315,1,claude-subagent,Reviews arguments for appointing an inflation-focused independent central bank.
+k-econ-09,W2070066727,0,claude-subagent,"Friedman book on monetary stability, not the conservative central banker argument."
+k-econ-09,W2074991346,0,claude-subagent,"Empirical study of Jordan's central bank, not the case for a conservative central banker."
+k-econ-09,W2167468761,1,claude-subagent,It shows why appointing a central banker who weights inflation more heavily can raise social welfare.
+k-econ-09,W2320686922,0,claude-subagent,"Optimal inflation over time, not about a conservative central banker."
+k-econ-09,W2472093980,0,claude-subagent,"Vague paper on central bank policy, not the conservative central banker argument."
+k-econ-09,W3122997816,0,claude-subagent,It argues for the ECB as lender of last resort and does not address the conservative central banker argument.
+k-econ-10,W1714264005,0,claude-subagent,Stock market development and growth does not address shareholder-value-driven sustainable growth.
+k-econ-10,W1976020937,0,claude-subagent,"Asset pricing equilibrium model, not growth under shareholder-value-driven firms."
+k-econ-10,W2135167672,1,claude-subagent,"It analyses the viability and stability of a shareholder-value, finance-led growth regime."
+k-econ-10,W2155106011,1,claude-subagent,Directly examines how shareholder value and financialisation affect firm investment and accumulation.
+k-econ-10,W3122398539,0,claude-subagent,"It is about finance and growth, not shareholder-value-driven firm decisions and sustainability."
+k-econ-10,W4254928272,1,claude-subagent,It analyses shareholder value ideology and questions whether it is compatible with sustainable economic prosperity.
+k-econ-11,W1547318981,0,claude-subagent,"HMM relationships between two series, not extracting common trends from many series."
+k-econ-11,W2016087196,1,claude-subagent,Estimates common I(1) long-memory factors of cointegrated systems to reduce dimensionality.
+k-econ-11,W2073963731,0,claude-subagent,"Template pattern detection in time series, not extracting common trends."
+k-econ-11,W2099302229,0,claude-subagent,Does not help answer the question from title and abstract.
+k-econ-11,W2105510466,0,claude-subagent,"HOT SAX finds anomalous subsequences, not shared long-run trends across many series."
+k-econ-11,W2584499795,0,claude-subagent,"About time series similarity joins, not common long-run trends."
+k-econ-11,W4382203079,0,claude-subagent,"Compares linear and Transformer forecasters, not extracting common trends from many series."
+k-econ-11,W4394708891,0,claude-subagent,"Pairwise feature-mediated dependence detection, not extracting common long-run trends."
+k-econ-11,W4408018337,0,claude-subagent,"Finds repeated warped subsequence patterns, not shared long-run trends or common factors across many series."
+k-econ-11,W4413969852,0,claude-subagent,"Time series clustering with Mamba, not extracting common long-run trends."
+k-econ-12,W1989930905,0,claude-subagent,"Estimates currency union effects on trade, not on investment by American firms."
+k-econ-12,W2046764142,0,claude-subagent,A 1991 political economy article that predates the euro and does not examine US investment.
+k-econ-12,W2054825348,0,claude-subagent,A 1996 paper on international equity diversification that predates the euro and says nothing about US investment into the eurozone.
+k-econ-12,W2126180267,0,claude-subagent,"A 1990 paper on lessons from the US currency union, not evidence on US investment after the euro."
+k-econ-12,W2610493734,0,claude-subagent,"A book review on the euro's architects, not on US corporate investment effects."
+k-econ-12,W3122610053,0,claude-subagent,"About trade and income effects of currency unions, not US investment."
+k-econ-12,W4411326347,1,claude-subagent,Estimates the effect of the euro and monetary integration on US outward FDI.
+k-fin-01,W1972578155,0,claude-subagent,"It is about equity home bias in portfolio choice, not the general effect of psychological biases on stock prices."
+k-fin-01,W2128633294,1,claude-subagent,Theory of how investor psychological biases cause market under- and overreactions.
+k-fin-01,W2144487825,1,claude-subagent,Classic study of investor overreaction (a psychological bias) and its effect on stock prices.
+k-fin-01,W3088815842,0,claude-subagent,"It studies biases in judging technical-analysis signals, not how investor biases affect stock prices."
+k-fin-01,W3121467893,1,claude-subagent,Shows how investor sentiment affects stock returns.
+k-fin-01,W3123993840,1,claude-subagent,Examines how investor behavioral biases such as underreaction affect stock returns.
+k-fin-01,W3125780646,1,claude-subagent,It surveys how investor psychological biases affect security prices.
+k-fin-02,W2016207894,0,claude-subagent,"Neural nets for bank failure classification, not volatility estimation."
+k-fin-02,W2036547589,0,claude-subagent,"It is neural rule extraction for credit scoring, not volatility estimation."
+k-fin-02,W2081663933,0,claude-subagent,It classifies firm financial distress and does not estimate time-varying variance of returns.
+k-fin-02,W2105075483,1,claude-subagent,Estimates time-varying volatility of financial returns with feedforward neural networks.
+k-fin-02,W2165035706,0,claude-subagent,"Neural network for bankruptcy prediction, not for estimating time-varying variance."
+k-fin-02,W3017452399,0,claude-subagent,"TVP-VAR connectedness measures, not neural network volatility estimation."
+k-fin-02,W3119242104,1,claude-subagent,Neural network (MLP) combined with HAR to forecast time-varying covariance of returns.
+k-fin-02,W7214941567,1,claude-subagent,Evaluates an LSTM for time-varying volatility of equity returns against GARCH.
+k-fin-03,W1492929016,1,claude-subagent,"Shows local bank credit access and banking-market structure affect new-firm entry, which helps answer the question."
+k-fin-03,W1970594241,0,claude-subagent,"Models bank customer relationships under asymmetric information, not effect of local bank competition on new-firm credit."
+k-fin-03,W2110602778,1,claude-subagent,It tests how banking competition and consolidation affect new firm formation and credit access.
+k-fin-03,W2146142289,0,claude-subagent,"Studies loan pricing and distance for small firms, not whether weak bank competition limits credit access for new firms."
+k-fin-03,W2167141920,0,claude-subagent,"Theory of relationship lending under competition, not new firms' access to loans."
+k-fin-03,W3122893280,0,claude-subagent,"Concerns bank entry and expansion mode, not whether weak local competition hinders loans to new firms."
+k-fin-03,W3124451138,1,claude-subagent,It shows that concentrated local banking markets make credit access harder for new entrants.
+k-fin-04,W1579646989,1,claude-subagent,It shows that international diversification benefits vary over 150 years of history.
+k-fin-04,W1980819910,0,claude-subagent,Tests cointegration of markets in one period and does not address whether diversification benefits changed over history.
+k-fin-04,W1990091288,1,claude-subagent,Examines whether international diversification benefits persisted before and after the subprime crisis.
+k-fin-04,W2005432509,1,claude-subagent,"Studies how international diversification benefits change across regimes, with correlations rising in bear markets."
+k-fin-04,W2046764142,0,claude-subagent,"About the politics of capital mobility, not historical diversification benefits across stock markets."
+k-fin-04,W2054825348,1,claude-subagent,It discusses how the benefit of international diversification varied over time with the dollar's trend and the 1995 outcome.
+k-fin-04,W3023758731,0,claude-subagent,Market integration and contagion; abstract does not address diversification benefits over history.
+k-fin-04,W3122935004,0,claude-subagent,"About home bias, not the historical stability of diversification benefits."
+k-fin-05,W1663622626,0,claude-subagent,"It analyses quantitative easing effects on yields, not credit spreads predicting downturns."
+k-fin-05,W2100935590,0,claude-subagent,"About callability and Treasury yield effects on spreads, not predicting downturns."
+k-fin-05,W2108224789,0,claude-subagent,"About EMU government bond spreads, not predicting downturns from corporate-government spreads."
+k-fin-05,W2158366624,1,claude-subagent,It shows corporate credit spreads have predictive power for future economic activity.
+k-fin-05,W2183194451,0,claude-subagent,"Foreign Treasury purchases and the yield curve, not credit spreads predicting recessions."
+k-fin-05,W3121877964,0,claude-subagent,"It explains the level of the spread, not whether it predicts downturns."
+k-fin-05,W3123097597,0,claude-subagent,It relates equity volatility to bond yields and does not test whether the credit spread predicts downturns.
+k-fin-05,W3124925117,0,claude-subagent,"Studies liquidity components of bond spreads, not whether the spread predicts recessions."
+k-fin-05,W3126074134,0,claude-subagent,"Decomposes spreads into credit risk, not about predicting downturns."
+k-fin-06,W1492887676,1,claude-subagent,Directly tests asymmetric GDP responses to oil price increases and decreases.
+k-fin-06,W2010468892,0,claude-subagent,Does not help answer the question from title and abstract.
+k-fin-06,W2015244104,1,claude-subagent,"Finds that positive oil price shocks affect growth strongly while negative ones do not, addressing the asymmetry."
+k-fin-06,W2126812464,1,claude-subagent,Directly tests asymmetric GDP responses to oil price increases versus decreases.
+k-fin-06,W2578275464,1,claude-subagent,Tests asymmetric effects of positive versus negative oil price shocks on GDP.
+k-fin-06,W2768223287,1,claude-subagent,It estimates asymmetric effects of oil price increases and decreases on output.
+k-fin-06,W3122460317,1,claude-subagent,Finds oil price increases affect GDP more than decreases using asymmetric VAR specifications.
+k-fin-07,W2033772453,1,claude-subagent,Estimates the flow-performance relationship showing how investors respond to past winners and losers.
+k-fin-07,W2055337889,1,claude-subagent,"Studies cash flows into and out of mutual funds related to past performance, addressing the fund flow behaviour asked about."
+k-fin-07,W2125520394,0,claude-subagent,It documents momentum returns and says nothing about fund flows.
+k-fin-07,W2143173505,0,claude-subagent,It decomposes mutual fund performance and does not explain investor flow asymmetry.
+k-fin-07,W2160275010,0,claude-subagent,"About analyst forecast dispersion and stock returns, not fund flows and performance."
+k-fin-07,W2165723500,1,claude-subagent,Documents and explains asymmetric flows into past top-performing funds via search costs.
+k-fin-07,W2328819985,0,claude-subagent,"Mutual fund performance versus a Super Bowl predictor, not flow-performance behaviour."
+k-fin-07,W3122890729,0,claude-subagent,"About overtrading by individuals, not fund flow performance chasing."
+k-fin-07,W3125388642,0,claude-subagent,"The disposition effect concerns selling stocks, not fund flows chasing past performance."
+k-fin-08,W2000062594,0,claude-subagent,"About bank loan ratings, not sovereign credit ratings."
+k-fin-08,W2118889105,0,claude-subagent,"About bank loans versus bonds for firms, not sovereign ratings."
+k-fin-08,W2571151137,1,claude-subagent,It analyses the determinants of sovereign ratings and their impact on borrowing costs.
+k-fin-08,W3123460634,0,claude-subagent,"Studies effects on firms of sovereign downgrades, not determinants of ratings or sovereign borrowing costs."
+k-fin-08,W3124818491,0,claude-subagent,"Firm-level effect of rating-based regulation, not sovereign ratings determinants."
+k-fin-08,W3125160976,0,claude-subagent,"It concerns corporate credit ratings and capital structure, not sovereign ratings or borrowing costs."
+k-fin-09,W1559496943,1,claude-subagent,"Models contagion from one bank's insolvency through interbank credit lines, directly relevant to systemic risk spread."
+k-fin-09,W1873829009,0,claude-subagent,"It measures systemic importance via contingent claims, not interbank contagion."
+k-fin-09,W2100070642,0,claude-subagent,"It is about loan risk pricing, not contagion through interbank lending."
+k-fin-09,W2318977435,0,claude-subagent,Z-score firm bankruptcy prediction does not address interbank contagion.
+k-fin-09,W2969431266,0,claude-subagent,Critique of subadditivity; does not provide a way to assess interbank contagion.
+k-fin-09,W3122812694,1,claude-subagent,Network model of interbank loans for assessing contagion and systemic risk.
+k-fin-09,W4230327943,0,claude-subagent,Does not help answer the question from title and abstract.
+k-fin-10,W2002471006,0,claude-subagent,"Studies the credit yield curve slope by maturity, not spread response to government yields or call features."
+k-fin-10,W2100935590,1,claude-subagent,Directly studies how Treasury yield changes affect corporate spreads for callable versus noncallable bonds.
+k-fin-10,W2108224789,0,claude-subagent,"About spreads between euro-area government bonds, not corporate yield gaps or callability."
+k-fin-10,W2153524550,0,claude-subagent,"It studies determinants of Mexican subnational bond spreads, not the response to rising government yields or callability."
+k-fin-10,W3121877964,0,claude-subagent,Explains corporate spreads in general but not their response to rising government yields or callability.
+k-fin-10,W3122458556,0,claude-subagent,"Covers liquidity in yield spreads, not the effect of rising government yields or callability."
+k-fin-10,W3123097597,0,claude-subagent,"About equity volatility and bond yields, not yield spreads under rising Treasury yields or callability."
+k-fin-10,W3124925117,0,claude-subagent,It analyses bond illiquidity and does not address government yield changes or callable bonds.
+k-fin-11,W2117019869,0,claude-subagent,"A general volatility-modelling discussion using the Dow Jones, with no oil and gas futures or recent-events analysis."
+k-fin-11,W2595236609,0,claude-subagent,"Covers tanker freight rate volatility, not oil and gas futures or the pandemic and war."
+k-fin-11,W4206248381,0,claude-subagent,"Covers stock market contagion, not volatility models for oil and gas futures."
+k-fin-11,W4388690350,1,claude-subagent,Compares stochastic volatility models for oil and gas futures including COVID and Ukraine subsamples.
+k-fin-11,W4391261664,0,claude-subagent,"Describes hedging by Chinese firms, with no volatility model comparison for oil and gas futures."
+k-fin-11,W4397009483,0,claude-subagent,"It studies electricity market connectedness, not volatility model comparison for oil and gas futures."
+k-fin-11,W4404334681,0,claude-subagent,"Safe haven assets study, not volatility model comparison for oil and gas futures."
+k-fin-11,W7133622395,0,claude-subagent,Hybrid VaR model for WTI crude only; no gas or Ukraine war comparison of volatility models.
+k-fin-12,W2055359865,0,claude-subagent,"It concerns spot and futures price discovery, not currency swap arbitrage profits."
+k-fin-12,W2082317778,0,claude-subagent,Credit-risk derivative pricing does not explain currency swap arbitrage profits.
+k-fin-12,W2123888799,0,claude-subagent,"About carry-trade crash risk, not profits from currency-swap arbitrage across currency pairs."
+k-fin-12,W2150812635,0,claude-subagent,It values swaps with default risk and does not explain currency swap arbitrage profits.
+k-fin-12,W2161286290,0,claude-subagent,"Capital structure arbitrage with CDS, unrelated to currency swap arbitrage."
+k-fin-12,W2233654803,0,claude-subagent,"It is a thesis on credit derivatives, not currency swap arbitrage."
+k-fin-12,W2933434903,1,claude-subagent,It explains what drives covered profits from forex swap arbitrage across currency pairs.
+k-fin-12,W3121543166,0,claude-subagent,"Goods-market arbitrage and PPP, not currency swap arbitrage profits."
+k-ml-01,W1980721798,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ml-01,W2048508162,1,claude-subagent,Tutorial review of linear and quadratic time-frequency representations.
+k-ml-01,W2132085292,0,claude-subagent,Focuses on instantaneous frequency definitions rather than surveying joint time-frequency representations.
+k-ml-01,W2372554847,1,claude-subagent,Survey of time-frequency analysis methods for signals with time-varying frequency content.
+k-ml-01,W2754962589,0,claude-subagent,It introduces one new time-frequency method rather than surveying the main representations.
+k-ml-01,W2921245937,0,claude-subagent,Proposes one new sharpened time-frequency method rather than surveying the main representations.
+k-ml-02,W2077664060,0,claude-subagent,"Extends EMD to bivariate series, does not study decomposition of pure noise."
+k-ml-02,W2098395403,1,claude-subagent,"Shows EMD behaviour on fractional Gaussian noise as a dyadic filter bank, informing which modes are meaningful."
+k-ml-02,W2129276500,0,claude-subagent,It uses EMD for filtering but the abstract does not describe the behaviour of pure-noise IMFs.
+k-ml-02,W2136625467,0,claude-subagent,The maximum noise fraction transform for multispectral images is not an adaptive oscillatory decomposition of noise.
+k-ml-02,W2138402108,0,claude-subagent,"Analyses EMD on two-tone signals, not on pure noise or judging meaningful components."
+k-ml-02,W2160097539,1,claude-subagent,Characterises EMD of white noise and builds a significance test for components of real signals.
+k-ml-02,W2905938231,0,claude-subagent,"Denoising application paper, does not explain decomposition of pure noise."
+k-ml-02,W4417332512,0,claude-subagent,VMD denoising application; does not show decomposition of pure noise or component significance.
+k-ml-03,W1993220166,0,claude-subagent,It evaluates balancing methods and does not explain why accuracy misleads or what to report instead.
+k-ml-03,W2015452969,1,claude-subagent,Review of imbalanced classification covering evaluation measures beyond accuracy.
+k-ml-03,W2092126505,1,claude-subagent,Explains how accuracy and F-measure are biased under cross-validation with class imbalance and gives guidance.
+k-ml-03,W2099454382,0,claude-subagent,It reviews imbalance ensembles and does not explain evaluation metrics beyond accuracy.
+k-ml-03,W2101807845,1,claude-subagent,Directly explains why fold-averaged accuracy is optimistic on imbalanced data and proposes balanced accuracy with a posterior distribution.
+k-ml-03,W2148143831,0,claude-subagent,Introduces an oversampling method; does not explain why accuracy misleads or what metrics to report.
+k-ml-03,W2896236534,0,claude-subagent,"It focuses on oversampling leakage in cross-validation, not why accuracy misleads or what metrics to report."
+k-ml-03,W2918408501,1,claude-subagent,Analyses how imbalance distorts accuracy and recommends alternative metrics such as MCC.
+k-ml-04,W2074346829,0,claude-subagent,"It is a single neural network application, not a comparison of algorithms under rare fraud."
+k-ml-04,W2785637175,1,claude-subagent,It compares learning algorithms for credit card fraud detection including AdaBoost and majority voting.
+k-ml-04,W3171328115,0,claude-subagent,"Reviews only isolation forest on Kaggle data, not a comparison of algorithms for rare fraud."
+k-ml-04,W4214489515,1,claude-subagent,Compares several classifiers for credit card fraud detection.
+k-ml-04,W4226492624,1,claude-subagent,Compares machine learning and deep learning algorithms for credit card fraud detection on highly imbalanced data.
+k-ml-04,W4401568467,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ml-04,W4401608970,1,claude-subagent,"Compares logistic regression, trees and random forest for credit card fraud detection."
+k-ml-04,W4411172476,1,claude-subagent,"Compares ensemble learning algorithms for credit card fraud detection, which helps answer the question."
+k-ml-05,W2068133992,1,claude-subagent,Extracts features from ultrasonic echo signals with EEMD for bonding quality of composites.
+k-ml-05,W2113327167,0,claude-subagent,"Wavelet packet features for vibration monitoring, not ultrasound bond-quality assessment in composites."
+k-ml-05,W2136549459,0,claude-subagent,"Bearing fault feature extraction, not ultrasonic evaluation of bonding in composite layers."
+k-ml-05,W2784155890,0,claude-subagent,"Generic time-frequency feature extraction, not ultrasound bond-quality assessment in composites."
+k-ml-05,W4285272710,0,claude-subagent,"Features for vibration-based fault diagnosis, not ultrasound echoes in composite bonding."
+k-ml-05,W4404031085,0,claude-subagent,"It is about audio-based machine fault diagnosis, not ultrasound evaluation of composite bonding."
+k-ml-05,W4417332512,0,claude-subagent,"A VMD and NLMS denoising method for weak signals, not feature extraction from ultrasound echoes for composite bond quality."
+k-ml-06,W1973048907,1,claude-subagent,CEEMD is exactly the method that removes the residual noise left by noise-assisted EEMD cheaply.
+k-ml-06,W2000982976,0,claude-subagent,Introduces VMD as an alternative to EMD but does not address removing residual noise after noise-assisted decomposition.
+k-ml-06,W2129276500,0,claude-subagent,"Generic EMD filtering, not removing residual noise left by ensemble noise addition."
+k-ml-06,W2136625467,0,claude-subagent,"Noise removal for multispectral images, not residual noise after noise-assisted signal decomposition."
+k-ml-06,W2905938231,0,claude-subagent,"It is an underwater acoustic denoising pipeline, not a general cheap way to remove residual noise from noise-assisted decomposition."
+k-ml-06,W4417332512,0,claude-subagent,"VMD plus NLMS denoising, not about removing residual noise from noise-assisted decomposition."
+k-ml-07,W129457532,0,claude-subagent,Compares imbalance strategies but does not cover synthetic oversampling (SMOTE) or its development.
+k-ml-07,W1993220166,1,claude-subagent,"It evaluates SMOTE and other over-sampling methods for imbalanced data, so it helps with the question."
+k-ml-07,W2040010062,0,claude-subagent,"Boosting with data generation, not the standard synthetic minority oversampling approach."
+k-ml-07,W2096945460,0,claude-subagent,"Presents RUSBoost, which avoids synthetic oversampling; does not explain the standard synthetic-example method or its development."
+k-ml-07,W2136256517,0,claude-subagent,"It studies ensemble diversity and only uses SMOTE as one component, not explaining the standard oversampling method or its history."
+k-ml-07,W2140102659,0,claude-subagent,General imbalance survey; abstract does not indicate it covers synthetic minority oversampling.
+k-ml-07,W2149308034,1,claude-subagent,It is a survey of class imbalance remedies including data-level resampling.
+k-ml-07,W2800788706,1,claude-subagent,"It is a retrospective on SMOTE, the standard oversampling method, and its development."
+k-ml-08,W1678356000,1,claude-subagent,The original gradient boosting paper explains boosted regression trees for predicting continuous outcomes.
+k-ml-08,W1996796871,0,claude-subagent,"Healthcare intelligible models, not predicting metal concentration in water."
+k-ml-08,W2024046085,0,claude-subagent,"Boosting for classification, with no link to predicting metal concentration in water."
+k-ml-08,W2081746825,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ml-08,W2126292488,0,claude-subagent,BART is a generic Bayesian tree method with no link to predicting metal concentration in drinking water.
+k-ml-08,W2899972464,0,claude-subagent,"A variational inference method for BKMR, not boosted trees for metal concentrations."
+k-ml-08,W4405231087,1,claude-subagent,Uses boosted trees to predict manganese concentration in drinking water from daily measurements.
+k-ml-09,W2317595875,1,claude-subagent,It learns features directly from raw vibration signals for fault diagnosis.
+k-ml-09,W2584994008,1,claude-subagent,"A CNN that learns features directly from raw vibration signals for fault diagnosis, outperforming frequency-feature models."
+k-ml-09,W2740570963,1,claude-subagent,Motivated by replacing hand-crafted features with learned representations for machine fault diagnosis from raw sensor data.
+k-ml-09,W2780844125,0,claude-subagent,"Uses hand-crafted features with wrapper feature selection and an SVM, the opposite of learning features automatically."
+k-ml-09,W2808496542,1,claude-subagent,"It learns fault features directly from raw vibration signals with a CNN, answering the question."
+k-ml-09,W2901901222,0,claude-subagent,It starts from hand-extracted frequency-domain features rather than learning features from raw vibration signals.
+k-ml-09,W4404031085,0,claude-subagent,"Uses hand-crafted audio features, the opposite of learning features from raw signals."
+k-ml-10,W2058983449,0,claude-subagent,Standard supervised bearing diagnosis without any domain adaptation to unseen loads or noise.
+k-ml-10,W2530133016,0,claude-subagent,Benchmark dataset paper without domain adaptation across loads or noise.
+k-ml-10,W2581853886,0,claude-subagent,Supervised bearing diagnosis with no unsupervised cross-condition adaptation.
+k-ml-10,W2901901222,0,claude-subagent,"It does unsupervised clustering on one dataset, not adaptation across operating conditions without target labels."
+k-ml-10,W2912412749,0,claude-subagent,General DL bearing-fault review; abstract does not address transfer across operating conditions without target labels.
+k-ml-10,W4283772667,1,claude-subagent,Domain adaptation for bearing fault diagnosis across working conditions without target labels.
+k-ml-10,W4375854202,0,claude-subagent,It handles noise with supervised deep learning and has no adaptation to new conditions without labels.
+k-ml-10,W7155533920,1,claude-subagent,"Unsupervised cross-domain bearing fault diagnosis under varying loads and noise, exactly the question."
+k-ml-11,W1506031434,1,claude-subagent,"Shows clustering attributes to reduce neural network inputs in credit card fraud detection, addressing input selection."
+k-ml-11,W2074346829,0,claude-subagent,It describes a fraud neural network and does not address selecting input variables.
+k-ml-11,W3005048680,0,claude-subagent,Fraud detection with tuned LightGBM; does not address selecting input variables.
+k-ml-11,W3171328115,0,claude-subagent,It applies isolation forest to fraud detection and does not address choosing input variables.
+k-ml-11,W4214489515,1,claude-subagent,"It uses genetic-algorithm feature selection for credit card fraud detection, directly addressing choosing input variables."
+k-ml-11,W4297347671,0,claude-subagent,General fraud detection review that does not address choosing input variables.
+k-ml-11,W4383560185,1,claude-subagent,Studies which transaction features matter for fraud detection models.
+k-ml-11,W4401568467,0,claude-subagent,Abstract is garbled and does not clearly explain how to choose input variables for fraud detection.
+k-ml-11,W4401608970,0,claude-subagent,Does not help answer the question from title and abstract.
+k-ml-12,W1996796871,1,claude-subagent,Shows GA2Ms with boosted-tree-level accuracy that remain intelligible for healthcare.
+k-ml-12,W2420245003,1,claude-subagent,Discusses interpretable models being as accurate as black boxes and explanation of predictions via LIME.
+k-ml-12,W2778796877,0,claude-subagent,Outlines research agenda for explainable medical AI without addressing accuracy parity with boosted trees.
+k-ml-12,W2942157335,0,claude-subagent,"A study of human trust in stated accuracy, not whether interpretable models match boosted trees."
+k-ml-12,W3046238651,1,claude-subagent,"Survey on explainable modelling versus post-hoc explanation for trustworthy clinical AI, which informs the interpretability versus accuracy question."
+k-ml-12,W4391170193,0,claude-subagent,"About LLM diagnostic reasoning prompts, not interpretable models matching boosted trees."
+k-ml-12,W4391971084,0,claude-subagent,"About prompting LLMs for guideline consistency, not interpretable models matching boosted trees."
+k-ml-12,W4400079353,0,claude-subagent,"It is about an LLM simulated patient for education, not interpretable versus boosted-tree models."
+k-ml-12,W4402387055,0,claude-subagent,"It is an interpretable deep model for medical images, not a comparison of interpretable models with boosted trees."
+k-stat-01,W1971421925,0,claude-subagent,"Detects disjoint communities with betweenness, not overlapping or nested groups."
+k-stat-01,W2015953751,0,claude-subagent,"Modularity spectral method finds disjoint flat communities, not overlapping or hierarchical ones."
+k-stat-01,W2018049970,0,claude-subagent,Describes hierarchical scaling in networks but gives no method for finding overlapping nested groups.
+k-stat-01,W2047940964,0,claude-subagent,Does not help answer the question from title and abstract.
+k-stat-01,W2074617510,0,claude-subagent,"Multislice community detection for time and multiplex networks, not overlapping nested groups."
+k-stat-01,W2089458547,0,claude-subagent,"Detects non-overlapping flat communities, not overlapping or nested ones."
+k-stat-01,W2118608338,1,claude-subagent,"Algorithm for overlapping and hierarchical community detection, exactly the question."
+k-stat-01,W2146591355,0,claude-subagent,It does not address overlapping or hierarchical community detection.
+k-stat-01,W2242741989,0,claude-subagent,"Handles overlapping communities but not nested or hierarchical groups, which the question requires."
+k-stat-02,W1593793857,0,claude-subagent,"Local computation on graphical models, not spatial random connection models."
+k-stat-02,W1888005072,0,claude-subagent,"LINE is a network embedding method, not a model of spatial random graphs with distance and weights."
+k-stat-02,W2066459332,1,claude-subagent,"It models tie probability as a function of distance in a latent social space, directly matching the question."
+k-stat-02,W2096091969,1,claude-subagent,"It presents a latent position model where tie probability depends on distance in a latent space, which explains the model type asked about."
+k-stat-02,W2139701068,0,claude-subagent,"A review of Bayesian neural networks, not spatial random network models."
+k-stat-02,W2149055390,0,claude-subagent,"Describes empirical weighted network metrics, not a spatial random connection model with distance and weights."
+k-stat-02,W2413251540,1,claude-subagent,Models points in space connecting with probability depending on marks and distance.
+k-stat-02,W3007913393,0,claude-subagent,"Learned physics simulation with graph networks, not a spatial random-graph connection model."
+k-stat-02,W4388276157,1,claude-subagent,"It studies weighted random connection models, which are exactly distance- and weight-dependent spatial random networks."
+k-stat-03,W130037070,0,claude-subagent,"Gibbs sampling for mixtures, not a geometric view of closest-member posterior approximation."
+k-stat-03,W2017696952,0,claude-subagent,"Laplace-type posterior approximations, not a geometric view of closest-family approximation."
+k-stat-03,W2031887434,0,claude-subagent,It is a physics lattice counting paper unrelated to variational approximation of posteriors.
+k-stat-03,W2045973738,0,claude-subagent,Likelihood-free MCMC is not a geometric view of variational approximation.
+k-stat-03,W2067392831,0,claude-subagent,"Sequential ABC algorithm, not a geometric view of variational approximation."
+k-stat-03,W2116416291,0,claude-subagent,"It presents ABC regression for population genetics, not a geometric view of variational approximation."
+k-stat-03,W2152977846,0,claude-subagent,"Data augmentation for posterior computation, not geometric view of variational-style approximation."
+k-stat-03,W2775216473,0,claude-subagent,"It gives asymptotics of ABC estimators, not a geometric view of variational approximation."
+k-stat-03,W3025410163,1,claude-subagent,It gives a geometric view of variational inference as iterative projection onto an approximation family.
+k-stat-04,W1994823593,1,claude-subagent,The simulation smoother draws disturbances of state space models for Gibbs sampling.
+k-stat-04,W2022314986,0,claude-subagent,Book on regime-switching state-space models; abstract does not address drawing state shocks for Gibbs sampling.
+k-stat-04,W2033900415,0,claude-subagent,Exact sampling via coupling from the past does not address drawing state-space shocks for Gibbs sampling.
+k-stat-04,W2121448470,1,claude-subagent,Shows how to sample the state vector with Kalman filter inside a Gibbs sampler.
+k-stat-04,W2128981260,0,claude-subagent,"General auxiliary-variable Gibbs sampling, not sampling state space shocks."
+k-stat-04,W2136796925,0,claude-subagent,"A general MCMC overview, not sampling state-space shocks."
+k-stat-05,W101836494,0,claude-subagent,"Gap statistic for number of clusters, unrelated to spacings of order statistics."
+k-stat-05,W2060164407,0,claude-subagent,"Quantile-based stable distribution estimation, not the distribution of spacings between order statistics."
+k-stat-05,W2131670150,0,claude-subagent,Uses the maximum gap for setting physics upper limits and does not describe the distribution of gaps between order statistics.
+k-stat-05,W2274765283,0,claude-subagent,"About recurrent event gap times with censoring, not spacings of order statistics."
+k-stat-05,W2949429361,0,claude-subagent,"About information content of ranked set samples, not distribution of spacings between order statistics."
+k-stat-05,W4235161296,0,claude-subagent,"It is about minimising records in a sequence, not distribution of spacings between order statistics."
+k-stat-05,W4247899490,1,claude-subagent,It reviews the distribution theory of spacings between successive order statistics.
+k-stat-06,W1930624869,0,claude-subagent,Random forests do not combine trees with probabilistic graphical models.
+k-stat-06,W2001614224,1,claude-subagent,Combines tree-based partitioning with Bayesian networks for an interpretable classifier.
+k-stat-06,W2016023958,0,claude-subagent,"Introduction to trees, does not cover combining with graphical models."
+k-stat-06,W2113242816,0,claude-subagent,Random subspace decision forests; no probabilistic graphical models or interpretability angle.
+k-stat-06,W2150165932,0,claude-subagent,It explains individual predictions of any classifier and does not combine trees with graphical models.
+k-stat-06,W2367397349,0,claude-subagent,Rule-based decision sets; no combination of trees with probabilistic graphical models.
+k-stat-06,W3137125108,0,claude-subagent,General interpretable ML survey; does not address combining trees with graphical models.
+k-stat-06,W4410159548,0,claude-subagent,It distils black-box models into trees and does not combine trees with graphical models.
+k-stat-07,W1965359675,1,claude-subagent,Explains why Kaplan-Meier is unsuitable under competing risks and presents alternatives.
+k-stat-07,W2075642745,0,claude-subagent,"Meta-analysis extraction of survival statistics, not competing risks."
+k-stat-07,W2092648747,0,claude-subagent,"It proposes marginal Cox models for multivariate failure times, not competing risks or cumulative incidence."
+k-stat-07,W2109242212,0,claude-subagent,Time-dependent ROC for survival accuracy; says nothing about competing risks or cumulative incidence.
+k-stat-07,W2123664981,0,claude-subagent,"It is about time-dependent ROC curves, not competing risks and the Kaplan-Meier problem."
+k-stat-07,W2144168223,0,claude-subagent,"It covers propensity score methods for survival outcomes, not competing risks or cumulative incidence."
+k-stat-07,W2264767503,1,claude-subagent,Explains why Kaplan-Meier is biased with competing risks and recommends the cumulative incidence function.
+k-stat-07,W4378803918,0,claude-subagent,"Propensity-score variance estimation, not competing risks or cumulative incidence."
+k-stat-08,W1981651168,0,claude-subagent,"About two-step estimator standard errors, not maximum likelihood under misspecification."
+k-stat-08,W2017137572,1,claude-subagent,Directly analyses MLE and test validity under model misspecification.
+k-stat-08,W2065787672,0,claude-subagent,"Covers misspecification only for the Cox proportional hazards partial likelihood, not general ML estimates and tests."
+k-stat-08,W2078129874,0,claude-subagent,"About bias reduction under a correct model, not misspecified maximum likelihood."
+k-stat-08,W2144452471,0,claude-subagent,"Structural-change tests with unknown change point, not behaviour of MLE under misspecification."
+k-stat-08,W2467305554,0,claude-subagent,"About shifted-origin distribution estimation, not behaviour of MLE under misspecification."
+k-stat-08,W4241475070,0,claude-subagent,"A specific lognormal tail-inference example, not a general treatment of MLE under model misspecification."
+k-stat-09,W2604847698,0,claude-subagent,"General multivariate forecasting network, not about satellite navigation station position series."
+k-stat-09,W2766678531,0,claude-subagent,"Theory of deep networks as Gaussian processes, nothing on GNSS station position time series."
+k-stat-09,W2808535700,0,claude-subagent,"It forecasts air and water quality sensors, not satellite navigation station position series."
+k-stat-09,W3026430256,1,claude-subagent,It directly applies a neural network to predict GNSS station position time series and compares it with a statistical method.
+k-stat-09,W3109365969,1,claude-subagent,"A survey of deep learning architectures for time series forecasting, which helps with predicting station position series."
+k-stat-09,W3206232640,0,claude-subagent,"A generic multivariate time series network, not about satellite navigation station position series."
+k-stat-09,W3215058264,0,claude-subagent,"RNN tested on arrhythmia data, not GNSS station time series."
+k-stat-09,W4401567681,0,claude-subagent,"Generic GNN time-series survey, not about GNSS station position series."
+k-stat-10,W2004865199,0,claude-subagent,It predicts dynamic changes in a small corporate mail network rather than describing the structure of large social media graphs.
+k-stat-10,W2073415627,0,claude-subagent,"Signed link prediction, not the structure of friendship graphs."
+k-stat-10,W2101267973,1,claude-subagent,Models the structure of social networks and compares them with real network data.
+k-stat-10,W2115022330,1,claude-subagent,It measures and analyses the structure of large online social network graphs.
+k-stat-10,W2136676173,0,claude-subagent,ERGM specification paper is not about the structure of large social media friendship graphs.
+k-stat-10,W2146591355,1,claude-subagent,Characterises structure of large real-world social networks including online social networks.
+k-stat-10,W2153204928,0,claude-subagent,"It studies the evolution of the Facebook activity network, not the structure of friendship graphs."
+k-stat-10,W2169015768,0,claude-subagent,"General random graph theory with arbitrary degree distributions, not the structure of social media friendship graphs."
+k-stat-10,W2432978112,0,claude-subagent,"It studies community joining and growth, not the overall structure of friendship graphs."
+k-stat-10,W2950723285,0,claude-subagent,It proposes an embedding method for attributed networks and does not describe the structure of social media friendship graphs.
+k-stat-11,W1661121171,0,claude-subagent,Theory of inference for transelliptical graphical models with no mention of an R tool.
+k-stat-11,W1994403842,0,claude-subagent,"Vines are a dependence model, not structure learning or an R tool."
+k-stat-11,W2038374320,0,claude-subagent,Defines mixed graphical models but gives neither structure learning nor an R tool.
+k-stat-11,W2110089108,0,claude-subagent,Does not help answer the question from title and abstract.
+k-stat-11,W2128088446,1,claude-subagent,Describes the bnlearn R package for learning Bayesian network structure from data.
+k-stat-11,W2134312057,0,claude-subagent,"A 1969 nonlinear mapping paper, not graphical model structure learning in R."
+k-stat-11,W2560656592,0,claude-subagent,"R package for visualising regression models, not graphical model structure learning."
+k-stat-11,W2910669580,0,claude-subagent,"A theoretical consistency result for Bayesian graph selection, with no R tool."
+k-stat-11,W2962893407,0,claude-subagent,Develops a specific model class for discrete longitudinal data and mentions no R tool for structure learning.
+k-stat-11,W4295333272,0,claude-subagent,"Theoretical causal models, no structure learning or R tool."
+k-stat-12,W1496753898,0,claude-subagent,Introduces a generalized exponential distribution as an alternative; it does not mainly explain extending the Weibull with extra parameters.
+k-stat-12,W2037234972,1,claude-subagent,It extends the Weibull distribution with an extra shape parameter.
+k-stat-12,W2168504156,1,claude-subagent,It gives a general method for adding a parameter and applies it to obtain an extended Weibull family.
+k-stat-12,W2322260654,1,claude-subagent,Shows how to extend the Weibull distribution with extra parameters via a generator.
+k-stat-12,W2514487384,0,claude-subagent,Compares estimators for the three-parameter Weibull rather than explaining how added parameters make it more flexible.
+k-stat-12,W2898769006,0,claude-subagent,Applies the Weibull to tree diameters without generalising it with extra parameters.
+k-stat-12,W3112946287,1,claude-subagent,Defines a generalized Weibull with an extra parameter and studies its added shape flexibility.
+o-near-02,W1523084741,0,claude-subagent,A 1931 German banking crisis paper says nothing about the Western Roman Empire.
+o-near-05,W3124536211,0,claude-subagent,"About creditor rights and bank loans, not explaining civil versus common law."
+o-near-05,W3125935778,0,claude-subagent,"Finance paper, does not explain civil versus common law systems."
+o-near-06,W2796885425,0,claude-subagent,"A neural-net interpretability method, unrelated to how vaccines train immunity."
+o-near-06,W2798836702,0,claude-subagent,It is about few-shot visual learning and has nothing on vaccines or immunology.
+o-near-06,W2986013765,0,claude-subagent,"Neural network backdoor scanning, unrelated to vaccines and immunity."
+o-near-06,W3200573287,0,claude-subagent,"CNN explanation paper, unrelated to vaccines."
+o-near-06,W4360994880,0,claude-subagent,It is about adversarial attacks on image models and has nothing on vaccines or immunity.
+o-near-06,W4398234270,0,claude-subagent,Data mining on vaccination cases says nothing about how vaccines train immunity.
+o-near-06,W4399498502,0,claude-subagent,"Adversarial robustness model, nothing on vaccines or immunology."
+o-near-06,W4402474671,0,claude-subagent,"It is a machine learning paper using vaccine analogy, not about immunology."
+o-near-08,W2127008730,0,claude-subagent,"Optimal treatment regime estimation, not diabetes symptoms or treatment."
+o-near-08,W2144168223,0,claude-subagent,"It is a propensity score methods paper, nothing on diabetes symptoms or treatment."
+o-near-08,W4415724860,0,claude-subagent,A causal inference case study on diabetes drugs and dementia does not describe symptoms or treatment of type 2 diabetes.
+t-agents-01,W3007672467,1,claude-subagent,REALM lets a language model retrieve from a corpus at inference to answer questions beyond its training.
+t-agents-01,W3008686018,0,claude-subagent,Closed-book QA from model parameters is the opposite of answering about unseen documents.
+t-agents-01,W3199958362,0,claude-subagent,"About LM calibration, not answering questions on unseen documents."
+t-agents-01,W3201174429,0,claude-subagent,"It is a truthfulness benchmark, not about answering questions over unseen documents."
+t-agents-01,W4385571271,1,claude-subagent,Retrieval-augmented prompting lets LLMs answer questions needing knowledge outside their parameters.
+t-agents-01,W4385572149,1,claude-subagent,Retrieval-augmented prompting lets an LLM answer questions using external knowledge it was not trained on.
+t-agents-01,W4391876619,0,claude-subagent,"It analyses use of long contexts, not how models answer questions on unseen documents via retrieval."
+t-agents-02,W4391376033,0,claude-subagent,"About passage selection and noise in RAG, not an explanation of dense passage retrieval."
+t-agents-03,W3008686018,0,claude-subagent,"It is about closed-book knowledge in model parameters, not tool use."
+t-agents-03,W3199958362,0,claude-subagent,It studies LM calibration and does not cover tool calling.
+t-agents-03,W4320165837,1,claude-subagent,Toolformer directly shows how a language model learns to call a calculator and search engines.
+t-agents-03,W4388691863,0,claude-subagent,"Survey of language model behaviour before fine-tuning, not tool use."
+t-agents-03,W4389518608,1,claude-subagent,Benchmark and training for tool-augmented LLMs calling external APIs.
+t-agents-03,W4389520670,0,claude-subagent,Does not help answer the question from title and abstract.
+t-agents-03,W4404835216,0,claude-subagent,"A RAG applications survey, not about tool calling."
+t-agents-04,W3199958362,0,claude-subagent,"About calibration of language models, not step-by-step reasoning."
+t-agents-04,W4385571219,0,claude-subagent,Distils chain-of-thought into small models rather than assessing whether step-by-step prompting helps.
+t-agents-04,W4385571271,0,claude-subagent,It is about interleaving retrieval with chain of thought rather than evaluating whether step-by-step reasoning helps.
+t-agents-04,W4389520103,1,claude-subagent,Shows that chain-of-thought prompting narrows the compositionality gap and improves multi-hop answers.
+t-agents-04,W4389523706,0,claude-subagent,Uses chain-of-thought for self-training but does not assess whether step-by-step reasoning improves answers.
+t-agents-04,W4392359953,1,claude-subagent,Empirically evaluates chain-of-thought prompting against other prompting scenarios on reasoning questions.
+t-agents-05,W2949028947,0,claude-subagent,"It detects machine-generated text, not fabricated facts."
+t-agents-05,W3199958362,1,claude-subagent,It studies calibrating language model confidence to know when answers are likely wrong.
+t-agents-05,W3201174429,1,claude-subagent,TruthfulQA is a benchmark for measuring whether a language model generates false statements.
+t-agents-05,W4200594764,0,claude-subagent,"Detects machine-generated text, not fabricated facts by language models."
+t-agents-05,W4385570481,1,claude-subagent,"Uses retrieved evidence to check and revise unsupported claims by language models, which helps detect fabricated facts."
+t-agents-05,W4388691863,0,claude-subagent,General survey of language model behavior; mentions unfactual output but does not cover detecting it.
+t-agents-05,W4391407054,0,claude-subagent,It reviews knowledge-graph enhancement of language models rather than methods to detect fabricated facts.
+t-agents-05,W4393160654,0,claude-subagent,"Fake news detection, not detecting LM hallucinations."
+t-agents-06,W2063887261,0,claude-subagent,"Classical multiagent decision networks, not LLM collaboration."
+t-agents-06,W4224983028,0,claude-subagent,"It surveys multi-agent optimization and games, not LLM collaboration."
+t-agents-06,W4401628481,0,claude-subagent,"6G-specific multi-agent system, not a general explanation of multi-agent LLM collaboration."
+t-agents-06,W4405185373,0,claude-subagent,"Chemistry-focused review of LLMs and agents, not multi-agent collaboration."
+t-agents-06,W4408411093,1,claude-subagent,It presents a multi-agent LLM conversation framework showing collaboration outperforming single models.
+t-agents-06,W4413427262,1,claude-subagent,Review covering multi-agent collaboration in LLM-based agentic systems.
+t-agents-07,W3121904249,0,claude-subagent,It introduces a benchmark but does not address how to check for benchmark memorisation.
+t-agents-07,W3199958362,0,claude-subagent,It is about calibration of LM confidence and does not address benchmark contamination or task evaluation.
+t-agents-07,W3201174429,0,claude-subagent,"A truthfulness benchmark, not about evaluating models while avoiding benchmark memorisation."
+t-agents-07,W4389520264,0,claude-subagent,"About LLMs for information extraction, not benchmark contamination or evaluation methodology."
+t-agents-07,W4389523706,0,claude-subagent,"About LLM self-improvement, not evaluating models or benchmark memorisation."
+t-agents-07,W4391136507,1,claude-subagent,Survey of how to evaluate large language models.
+t-agents-07,W4392366650,0,claude-subagent,A table-understanding benchmark that does not address contamination or memorisation of benchmarks.
+t-agents-07,W4404403005,0,claude-subagent,"A long-context many-shot benchmark, not about detecting benchmark memorisation."
+t-agents-07,W4404764563,0,claude-subagent,Presents a neuroscience prediction benchmark and does not explain how to detect benchmark memorisation.
+t-agents-08,W3119438769,0,claude-subagent,"Prefix-tuning is a parameter-efficient method, not instruction tuning."
+t-agents-08,W3205270560,0,claude-subagent,"About prompt tuning for NLU, not instruction tuning or why it improves prompt following."
+t-agents-08,W4366330503,0,claude-subagent,"Multimodal instruction tuning model, does not explain instruction tuning for language models in general."
+t-agents-08,W4385570984,0,claude-subagent,Presents a dataset generated for instruction tuning rather than explaining what instruction tuning is or why it works.
+t-agents-08,W4389519226,0,claude-subagent,It is about prompt compression and does not explain instruction tuning.
+t-agents-08,W4390437444,0,claude-subagent,It surveys visual instruction tuning for vision models and does not explain instruction tuning of language models.
+t-agents-08,W4400520863,0,claude-subagent,Applies fine-tuning and prompting to code review and does not explain instruction tuning.
+t-cloud-01,W2075174112,1,claude-subagent,"Contrasts virtual machines and Docker containers, helping explain how they differ."
+t-cloud-01,W2117648703,0,claude-subagent,"Compares x86 virtualization techniques, not containers versus virtual machines."
+t-cloud-01,W2140953464,1,claude-subagent,Contrasts container-based virtualization with hypervisor VMs on isolation and efficiency.
+t-cloud-01,W2151182669,0,claude-subagent,"It covers hardware virtualization and VMs only, with no comparison to containers."
+t-cloud-01,W2936268283,0,claude-subagent,"Container security survey, not a comparison of containers and VMs."
+t-cloud-01,W4285049756,0,claude-subagent,Kubernetes/CI-CD deployment framework; does not really explain container versus VM differences.
+t-cloud-01,W4312503904,0,claude-subagent,It is about data transfer between containers and does not explain container versus VM differences.
+t-cloud-02,W4310614844,1,claude-subagent,Covers autoscaling of resources in Kubernetes clusters.
+t-cloud-03,W1697123834,0,claude-subagent,"Testing OpenFlow applications, unrelated to serverless cold starts."
+t-cloud-03,W1973861090,0,claude-subagent,It reviews web server load balancing and says nothing about serverless cold starts.
+t-cloud-03,W2013936649,0,claude-subagent,"Workload spike modelling, not serverless cold starts."
+t-cloud-03,W2030810346,0,claude-subagent,"It concerns server power management, not serverless cold starts."
+t-cloud-03,W2069278684,0,claude-subagent,A spin lock performance paper has nothing to do with serverless cold starts.
+t-cloud-03,W2142098074,0,claude-subagent,"Working set model for paging, nothing on serverless cold starts."
+t-cloud-03,W2163782777,0,claude-subagent,"Web server software aging, not serverless cold starts."
+t-cloud-03,W2550346074,0,claude-subagent,"About lock-free data structure performance, not serverless cold starts."
+t-cloud-03,W3194428834,0,claude-subagent,Does not help answer the question from title and abstract.
+t-cloud-03,W7124907685,0,claude-subagent,"About stateless network scanning, not serverless cold starts."
+t-cloud-04,W1821462560,0,claude-subagent,"About knowledge distillation, not handling data drift after deployment."
+t-cloud-04,W2133859873,0,claude-subagent,"Run-time Bayesian parameter updating of software reliability models, not ML model drift after deployment."
+t-cloud-04,W2757528734,0,claude-subagent,"It concerns privacy leakage in trained models, not handling data drift after deployment."
+t-cloud-04,W2956281901,0,claude-subagent,The What-If Tool probes model behaviour but does not address monitoring or adapting to data drift after deployment.
+t-cloud-04,W2973193541,0,claude-subagent,"About explainability in deployment, not handling data drift."
+t-cloud-04,W3000074789,0,claude-subagent,"Addresses catastrophic forgetting in continual training, not monitoring or adapting to gradual data drift after deployment."
+t-cloud-04,W3163687107,0,claude-subagent,"It is about resource management for embedded inference, not data drift after deployment."
+t-cloud-04,W4283704460,0,claude-subagent,"It is about the carbon footprint of ML training, not handling data drift after deployment."
+t-cloud-04,W4385576721,0,claude-subagent,"About data leakage and reproducibility, not handling data drift after deployment."
+t-cloud-04,W4401757917,0,claude-subagent,A remaining-useful-life prediction paper that does not address model maintenance under data drift.
+t-cloud-05,W2113606713,0,claude-subagent,"Compares monolith and microservices performance, not how to split reliably."
+t-cloud-05,W2754403750,1,claude-subagent,"Presents a model for extracting microservices from a monolith, addressing how to split an application."
+t-cloud-05,W2794512073,1,claude-subagent,"A catalogue of microservice architecture patterns with advantages, disadvantages and migration lessons."
+t-cloud-05,W2799310732,0,claude-subagent,General microservices overview; abstract gives no guidance on splitting applications reliably.
+t-cloud-05,W2903799441,0,claude-subagent,"About fault analysis and debugging of microservices, not how to split an application reliably."
+t-cloud-05,W2999561215,0,claude-subagent,"It is about locating root causes of performance issues, not about splitting an application into reliable microservices."
+t-cloud-05,W4213108923,0,claude-subagent,"Performance comparison of monolith vs microservices, not guidance on splitting reliably."
+t-cloud-05,W4392981801,0,claude-subagent,Clustering OpenAPI endpoints for decomposition; does not address reliability when splitting into microservices.
+t-cloud-07,W1855233090,0,claude-subagent,"It is about halt-on-failure processors through replication, not agreement or consensus among machines."
+t-cloud-07,W1964729314,1,claude-subagent,Analyses consensus among distributed processes tolerating crash failures under different synchrony assumptions.
+t-cloud-07,W2034791526,1,claude-subagent,"It treats reaching agreement among distributed processors with faulty ones, with algorithms and bounds."
+t-cloud-07,W2035362408,1,claude-subagent,"It is the classic result on consensus among processes when one may crash, directly on topic."
+t-cloud-07,W2073126252,1,claude-subagent,Gives consensus protocols and bounds on tolerable crash failures in asynchronous systems.
+t-cloud-07,W2077240273,1,claude-subagent,Addresses what is needed to solve consensus in asynchronous systems with crash failures.
+t-cloud-07,W2133943294,1,claude-subagent,Shows how consensus can be solved in asynchronous systems with crash failures using failure detectors.
+t-cloud-07,W2543376765,0,claude-subagent,Does not help answer the question from title and abstract.
+t-cloud-07,W2993702769,1,claude-subagent,Discusses agreement among nodes despite crash failures in asynchronous systems and gives algorithms.
+t-cloud-08,W2109546606,0,claude-subagent,"About VM power metering, not placing VMs on hosts to save energy."
+t-cloud-08,W2110374615,1,claude-subagent,Energy-aware VM placement and consolidation algorithms for cloud data centres.
+t-cloud-08,W2159081109,1,claude-subagent,It proposes VM placement and consolidation heuristics to save energy in data centres.
+t-cloud-08,W2553757437,1,claude-subagent,"Addresses VM placement and migration across physical hosts based on forecasted utilization, with energy saving as a goal."
+t-cloud-08,W2764100055,0,claude-subagent,"Predicts VM behaviour for oversubscription, not VM placement for energy saving."
+t-cloud-08,W2998399378,1,claude-subagent,Proposes an energy-aware virtual machine placement and consolidation algorithm for cloud data centres.
+t-cloud-08,W3169417767,0,claude-subagent,It groups users to share VMs and does not address placement of VMs on physical hosts.
+t-cloud-08,W4251091605,0,claude-subagent,"It measures datacenter power usage and provisioning, not VM placement for energy savings."
+t-dl-01,W1690739335,0,claude-subagent,Focuses on hint-based distillation for thin deep students rather than explaining vanishing gradients and their remedies.
+t-dl-01,W1815076433,0,claude-subagent,About recurrent network gradient problems rather than very deep feedforward networks.
+t-dl-01,W2618043096,0,claude-subagent,"Adversarial example defense, not about vanishing gradients in deep networks."
+t-dl-01,W2768346313,0,claude-subagent,"It concerns input gradient regularization for robustness, not vanishing gradients in deep networks."
+t-dl-01,W2951650375,0,claude-subagent,Hyper-parameter practice guide; abstract does not explain vanishing gradients.
+t-dl-01,W2952204734,0,claude-subagent,"About lazy training, not vanishing gradients."
+t-dl-01,W2990045899,1,claude-subagent,It explains the vanishing gradient problem in deep networks and the residual and dense connection remedies.
+t-dl-01,W2994081359,0,claude-subagent,Double descent is not about vanishing gradients in deep networks.
+t-dl-01,W3010768098,1,claude-subagent,Discusses vanishing/exploding gradients in deep networks and a simple fix enabling very deep training.
+t-dl-01,W4407684143,0,claude-subagent,"It concerns vanishing gradients specifically in graph neural networks, not general deep network training tricks."
+t-dl-02,W1904365287,1,claude-subagent,The original dropout paper explaining how random omission prevents co-adaptation and overfitting.
+t-dl-02,W2113839990,0,claude-subagent,It studies catastrophic forgetting and does not explain how dropout prevents overfitting.
+t-dl-02,W2763894180,0,claude-subagent,It analyses generalization dynamics of gradient descent and does not discuss dropout.
+t-dl-02,W2894604724,0,claude-subagent,"About gradient descent convergence in over-parameterized networks, not dropout."
+t-dl-02,W2998508940,0,claude-subagent,"Random Erasing is image augmentation, not dropout."
+t-dl-02,W3000074789,0,claude-subagent,"About catastrophic forgetting and ensembles, not dropout."
+t-dl-02,W3136879969,0,claude-subagent,Does not help answer the question from title and abstract.
+t-dl-02,W3172410951,0,claude-subagent,"About memorisation in adversarial training, not dropout."
+t-dl-03,W1598796236,1,claude-subagent,A survey of RNNs and LSTMs that covers how they handle long-range sequence memory.
+t-dl-03,W2064675550,1,claude-subagent,The original LSTM paper explaining constant error flow and gates for long-range memory.
+t-dl-03,W2136848157,0,claude-subagent,It fixes a continual-input weakness with forget gates rather than explaining why LSTM beats plain RNNs at long memory.
+t-dl-03,W2754051771,0,claude-subagent,Proposes an LSTM-FCN classifier but does not explain why LSTMs remember long-range information better than plain RNNs.
+t-dl-03,W2944851425,1,claude-subagent,Review explaining how LSTM gates handle long-term dependencies that plain RNNs miss.
+t-dl-03,W2981575209,0,claude-subagent,"A video captioning LSTM variant, not an explanation of why LSTMs retain long-range memory better than plain RNNs."
+t-dl-04,W2949202705,0,claude-subagent,"It is a visualization tool for attention, not an explanation of how self-attention works."
+t-dl-04,W3022265721,0,claude-subagent,"It is about interpreting information flow from attention weights, not an explanation of self-attention itself."
+t-dl-04,W3034885317,0,claude-subagent,An image recognition application of self-attention variants that does not explain transformer self-attention.
+t-dl-04,W3112516115,0,claude-subagent,About explaining transformer predictions rather than explaining self-attention itself.
+t-dl-04,W3177318507,0,claude-subagent,"A forecasting model using sparse attention, not an explanation of self-attention."
+t-dl-04,W3187418919,1,claude-subagent,Survey of transformers that also reviews the self-attention mechanism.
+t-dl-05,W1598796236,0,claude-subagent,A 2015 RNN review does not explain why transformers replaced recurrent networks.
+t-dl-05,W2136036867,0,claude-subagent,"Video captioning with RNNs, nothing on transformers replacing recurrent networks."
+t-dl-05,W2866343820,0,claude-subagent,Proposes a new model rather than explaining why transformers replaced RNNs.
+t-dl-05,W3119997354,0,claude-subagent,"A vision survey that only briefly mentions the advantages over recurrent networks, not about language tasks."
+t-dl-05,W3187418919,0,claude-subagent,Vision transformer survey does not explain why transformers replaced RNNs for language.
+t-dl-05,W4402671872,0,claude-subagent,"Abstract is only an author list and proposes linear transformers, not an explanation of why transformers replaced RNNs."
+t-dl-05,W4403525040,0,claude-subagent,It analyses neuron modularity in transformers and does not explain why transformers replaced RNNs.
+t-dl-05,W648786980,0,claude-subagent,Scheduled sampling for RNNs; does not explain why transformers replaced recurrent networks.
+t-dl-06,W1566289585,0,claude-subagent,"It is a book-movie alignment paper, not an explanation of word vector learning."
+t-dl-06,W1969616664,0,claude-subagent,An image description generation system does not explain word embeddings.
+t-dl-06,W2127314673,0,claude-subagent,"Clusters words by context distributions, not an approach for vector embeddings."
+t-dl-06,W2149557440,0,claude-subagent,"Sentence embeddings for image retrieval, not a method for word vectors."
+t-dl-06,W2302086703,0,claude-subagent,"Image captioning paper, not about word embeddings."
+t-dl-06,W2962845008,0,claude-subagent,Does not help answer the question from title and abstract.
+t-dl-06,W4378501023,0,claude-subagent,"Explains language model predictions via integrated gradients, not how words become vectors."
+t-dl-06,W93016980,0,claude-subagent,Uses word embeddings for zero-shot image classification and does not explain how to build them.
+t-dl-07,W1566289585,0,claude-subagent,"Book-movie alignment using a sentence embedding, not an explanation of sentence embeddings for similarity."
+t-dl-07,W1573040851,0,claude-subagent,"A video captioning model, not a method for sentence embeddings for similarity."
+t-dl-07,W7208720237,0,claude-subagent,"A domain-specific embedding fine-tuning framework for coal mining, not an explanation of sentence embeddings for semantic similarity."
+t-dl-08,W2072566913,0,claude-subagent,"Proposes a mini-batch technique, does not guide optimiser or schedule choice."
+t-dl-08,W2242818861,0,claude-subagent,"Covers gradient estimators for stochastic neurons, not optimiser or learning-rate schedule choice."
+t-dl-08,W2436219157,1,claude-subagent,"A review of stochastic gradient methods for training neural networks, covering practical behaviour and step-size issues."
+t-dl-08,W2534068475,0,claude-subagent,"A theoretical paper on adaptive SGD learning rates, not guidance on which optimiser and schedule to use for neural networks."
+t-dl-08,W2544860310,1,claude-subagent,Gives a practical learning rate schedule for SGD training of neural networks.
+t-dl-08,W2900959181,0,claude-subagent,A convergence theory paper that gives no guidance on choosing an optimiser or learning rate schedule.
+t-dl-08,W2998281275,0,claude-subagent,"Proposes one new optimiser, not guidance on optimiser and schedule choice."
+t-dl-08,W3197643364,0,claude-subagent,Proposes a new Adam variant rather than guiding choice of optimiser and learning rate schedule.
+t-dl-08,W7215117271,0,claude-subagent,"It studies mini-batch pruning for SGD, not guidance on choosing an optimiser or learning-rate schedule."
+t-ecmt-01,W1563353245,0,claude-subagent,"A dynamic panel estimator, not guidance on choosing fixed versus random effects."
+t-ecmt-01,W2018712474,0,claude-subagent,"It studies incidental parameters bias in fixed-effects Tobit, not the choice between fixed and random effects."
+t-ecmt-01,W2118086305,0,claude-subagent,It proposes an estimator for time-invariant variables with fixed effects but does not explain when to choose fixed over random effects.
+t-ecmt-01,W2132917208,0,claude-subagent,"Covers causal effects and randomisation, not fixed versus random effects in panel data."
+t-ecmt-01,W2138432709,1,claude-subagent,Directly guides the choice between fixed and random effects for grouped data.
+t-ecmt-01,W3124567902,0,claude-subagent,"Count-data panel models, not a guide to choosing fixed versus random effects."
+t-ecmt-01,W39416193,1,claude-subagent,Discusses fixed versus random effects and correlated random effects alternatives for panel data.
+t-ecmt-02,W1988201884,0,claude-subagent,It proposes an instrument-free copula method and does not explain the consequences of weak instruments.
+t-ecmt-02,W2083485815,1,claude-subagent,Survey of weak instrument consequences and handling.
+t-ecmt-02,W2144210158,1,claude-subagent,Explains that 2SLS fails to be consistent with weak instruments and compares robust estimators.
+t-ecmt-02,W2165144879,1,claude-subagent,It derives the behaviour of IV estimators such as TSLS and LIML under weak instruments.
+t-ecmt-02,W2168458505,0,claude-subagent,"About propensity score variable selection, not weak instruments."
+t-ecmt-02,W3126027997,0,claude-subagent,"About too many instruments in GMM, not weak instruments."
+t-ecmt-02,W4232505725,0,claude-subagent,"It is about relaxing the exclusion restriction, not about weak instruments."
+t-ecmt-03,W2096684396,1,claude-subagent,Shows conventional DD inference with state-level policy variation across years is unreliable and evaluates corrections.
+t-ecmt-03,W2467288387,0,claude-subagent,It is a broad overview that does not address staggered adoption problems with two-way fixed effects.
+t-ecmt-03,W2979586175,1,claude-subagent,It shows two-way fixed effects estimates can be misleading with heterogeneous effects and proposes an alternative.
+t-ecmt-03,W3121705696,0,claude-subagent,Proposes a synthetic-control generalisation but does not address the bias of two-way fixed effects with staggered adoption.
+t-ecmt-03,W3125057276,0,claude-subagent,Synthetic control paper does not address problems of two-way fixed effects DiD with staggered adoption.
+t-ecmt-03,W3125512578,0,claude-subagent,Nonlinear DiD generalisation; the abstract does not address bias of two-way fixed effects under staggered adoption.
+t-ecmt-03,W4283387379,1,claude-subagent,Explains bias of staggered TWFE DiD and alternatives.
+t-ecmt-04,W3121705696,1,claude-subagent,Explains synthetic control and how control units are used to impute counterfactuals.
+t-ecmt-04,W3125057276,1,claude-subagent,"Introduces synthetic control methods, including how comparison units are weighted to form the control."
+t-ecmt-05,W2087677959,0,claude-subagent,"Threshold autoregressive models for time series, not regression discontinuity bandwidth choice."
+t-ecmt-05,W2096734231,0,claude-subagent,Threshold regression estimation is not about bandwidth selection in regression discontinuity.
+t-ecmt-05,W2110849068,0,claude-subagent,"Threshold time-series models, not regression discontinuity bandwidth selection."
+t-ecmt-05,W2131670150,0,claude-subagent,"Physics upper-limit method, unrelated to regression discontinuity bandwidth."
+t-ecmt-05,W2907932858,0,claude-subagent,"About overlap weights for propensity scores, not regression discontinuity bandwidth selection."
+t-ecmt-05,W3122948292,0,claude-subagent,Propensity score matching does not address choosing a bandwidth in a regression discontinuity design.
+t-ecmt-05,W4224034983,0,claude-subagent,"It covers generalized propensity scores for continuous treatment, not bandwidth choice in regression discontinuity."
+t-ecmt-05,W4256240690,0,claude-subagent,A threshold-based study of securitisation that does not discuss bandwidth choice.
+t-ecmt-05,W4393143518,0,claude-subagent,"About admissions test-optional policies, not regression discontinuity bandwidth selection."
+t-ecmt-06,W1994110039,1,claude-subagent,Develops tests for cointegration of nonstationary series.
+t-ecmt-06,W2046738567,0,claude-subagent,"Unit root and fractional integration tests, not cointegration tests."
+t-ecmt-06,W2110603299,1,claude-subagent,The foundational paper on cointegration and tests for it among nonstationary series.
+t-ecmt-06,W2156339602,0,claude-subagent,"Panel-data regression limit theory, not a tutorial on cointegration tests for ordinary nonstationary series."
+t-ecmt-06,W3122205792,0,claude-subagent,"Panel unit root and cointegration methodology for large panels, not a general cointegration test explanation."
+t-ecmt-06,W3123833473,0,claude-subagent,It concerns panel cointegration critical values rather than explaining cointegration testing for series.
+t-ecmt-07,W1587744912,0,claude-subagent,Reviews monetary policy evidence but the abstract does not explain how to trace impulse responses with multivariate time series.
+t-ecmt-07,W1994110039,0,claude-subagent,"Cointegration rank tests, not impulse responses in a multivariate system."
+t-ecmt-07,W2002367469,0,claude-subagent,"It is about cointegration of real interest rates, not impulse responses from a multivariate model."
+t-ecmt-07,W2023718188,0,claude-subagent,"Long-memory inflation modelling, not impulse responses in a multivariate system."
+t-ecmt-07,W2116388354,0,claude-subagent,"It is a unit root test paper, not about VAR impulse responses."
+t-ecmt-07,W2168876779,0,claude-subagent,A band pass filter paper does not explain impulse responses to an interest rate shock in a multivariate model.
+t-ecmt-07,W3124444187,0,claude-subagent,"Time-varying VAR for monetary policy, not a general guide to impulse responses of GDP and inflation."
+t-ecmt-07,W3125175487,0,claude-subagent,"Constructs a monetary shock measure, does not explain multivariate impulse response estimation."
+t-ecmt-08,W2099222146,0,claude-subagent,"Failure prediction study, not about lagged dependent variable bias in short panels."
+t-ecmt-08,W2148402268,0,claude-subagent,Does not help answer the question from title and abstract.
+t-ecmt-08,W2318977435,0,claude-subagent,Z-score bankruptcy prediction paper says nothing about lagged dependent variable bias in short panels.
+t-ecmt-08,W2792694713,0,claude-subagent,"A bankruptcy prediction paper, not about lagged-dependent-variable bias in short panels."
+t-ecmt-08,W3121786372,0,claude-subagent,"Financial constraints index via GMM, does not explain lagged-dependent-variable bias in short panels."
+t-ecmt-08,W3123201237,0,claude-subagent,"A bankruptcy hazard model paper, not about lagged-outcome bias in short panels."
+t-ecmt-08,W3123912718,0,claude-subagent,An empirical momentum study that does not discuss dynamic panel bias with short time dimension.
+t-ecmt-08,W4247747078,0,claude-subagent,"Concerns predictive regressions with a lagged stochastic regressor, not many firms with few years."
+t-ecmt-08,W4321770003,0,claude-subagent,"Logit and probit prediction of reorganisation failure, not the dynamic panel lagged outcome problem."
+t-ecmt-08,W4387139088,0,claude-subagent,An empirical cost-of-debt study that does not discuss lagged dependent variable bias in short panels.
+t-econ-01,W1483979169,0,claude-subagent,"About central bank credibility and independence, not how interest rate rises reduce inflation."
+t-econ-01,W1530036297,0,claude-subagent,Calibrates Brazilian central bank preferences; does not explain the transmission mechanism.
+t-econ-01,W2065572315,0,claude-subagent,"It covers central bank independence, not the transmission of interest rates to inflation."
+t-econ-01,W2072447383,0,claude-subagent,Central bank independence measures do not explain the interest rate transmission to inflation.
+t-econ-01,W2074991346,0,claude-subagent,"Estimates central bank loss-function preferences in Jordan, not the mechanism by which rate rises lower inflation."
+t-econ-01,W2124580597,0,claude-subagent,It estimates a central bank reaction function and does not explain how rate rises reduce inflation.
+t-econ-01,W2167468761,0,claude-subagent,"Central banker delegation and inflation commitment, not the interest-rate transmission channel."
+t-econ-02,W1483979169,1,claude-subagent,"It covers central bank credibility, reputation and independence theory and evidence."
+t-econ-02,W1492318834,0,claude-subagent,A country-specific policy paper on moving to inflation targeting does not really explain inflation targeting credibility.
+t-econ-02,W2003451358,0,claude-subagent,"Theory of policymaker credibility under discretion, not inflation targeting."
+t-econ-02,W2074206127,1,claude-subagent,"Discusses inflation targeting as a monetary strategy, its advantages and limits for emerging markets."
+t-econ-02,W3125135614,1,claude-subagent,Reviews monetary policy rules including inflation targeting and the gains from credible commitment.
+t-econ-03,W1483979169,0,claude-subagent,Does not help answer the question from title and abstract.
+t-econ-03,W1975063543,1,claude-subagent,Analyses optimal monetary policy at the zero lower bound.
+t-econ-03,W2028988097,1,claude-subagent,Directly analyses what monetary policy can do when the policy rate is stuck at the zero lower bound.
+t-econ-03,W2057366755,1,claude-subagent,Explains the liquidity trap and monetary policy limits at zero interest rates.
+t-econ-03,W2072447383,0,claude-subagent,"About central bank independence and inflation, not policy options at the zero lower bound."
+t-econ-03,W2124974534,0,claude-subagent,"A model of monetary policy as financial stability regulation, not about tools at the zero lower bound."
+t-econ-03,W3122997816,0,claude-subagent,"About ECB as lender of last resort, not options at the zero lower bound."
+t-econ-03,W3125135614,0,claude-subagent,Reviews monetary policy rules in a New Keynesian setting without addressing options at the zero lower bound.
+t-econ-03,W3125252370,0,claude-subagent,A Japan-specific empirical study of expectations that only poses the question of options at the zero lower bound.
+t-econ-04,W2093503007,0,claude-subagent,It tests forward rate unbiasedness rather than explaining why exchange rates are hard to forecast beyond a random walk.
+t-econ-04,W2127659392,0,claude-subagent,Shows exchange rates predict commodity prices and does not explain why exchange rates are hard to forecast.
+t-econ-04,W2159723913,0,claude-subagent,"About Treasury yield forecasts, not exchange rate forecasting versus a random walk."
+t-econ-04,W3121595883,0,claude-subagent,"About US inflation forecasting, not exchange rates."
+t-econ-04,W3123598380,0,claude-subagent,"Random walk test for stock returns, not exchange rate forecasting."
+t-econ-04,W3124674560,0,claude-subagent,It reclassifies exchange rate regimes and does not address forecasting against a random walk.
+t-econ-04,W4256569773,0,claude-subagent,"About emerging markets' exchange rate management, not forecasting versus random walk."
+t-econ-05,W1928774084,1,claude-subagent,Applies and evaluates early-warning indicators for currency crises.
+t-econ-05,W2369986752,0,claude-subagent,"It is an early-warning system for oil price shocks, not currency crisis indicators."
+t-econ-05,W2946229544,0,claude-subagent,"Concerns financial-cycle indicators for banking crises in the Nordics, not currency crisis indicators."
+t-econ-05,W2955799926,1,claude-subagent,Presents early warning indicators for currency market turbulence.
+t-econ-05,W4306153925,0,claude-subagent,"It is about enterprise financial distress, not currency crisis indicators."
+t-econ-06,W2020046435,1,claude-subagent,Empirically studies antecedents of devaluations and speculative attacks on fixed exchange rates.
+t-econ-06,W2046004231,0,claude-subagent,"It covers the euro crisis, not what makes a fixed exchange rate collapse."
+t-econ-06,W2081308040,0,claude-subagent,It documents sudden stops in the euro area and does not explain what makes fixed exchange rates collapse.
+t-econ-06,W2128180562,0,claude-subagent,Sudden stops in capital flows is only loosely related to why fixed exchange rates collapse.
+t-econ-06,W2155441609,0,claude-subagent,"About pegs and monetary policy independence, not causes of peg collapse."
+t-econ-06,W2166715979,1,claude-subagent,"Title addresses fixed exchange rate regimes and their fragility, matching the question although the abstract is garbled."
+t-econ-06,W2907798246,0,claude-subagent,Does not help answer the question from title and abstract.
+t-econ-06,W4256569773,0,claude-subagent,"Fear of floating concerns countries that claim to float, not what causes pegs to collapse."
+t-econ-07,W2051074140,0,claude-subagent,"About oil shocks and inflation, not the unemployment-inflation trade-off."
+t-econ-07,W2076301377,1,claude-subagent,"Nobel lecture reviewing the Phillips curve and its breakdown, directly addresses the question."
+t-econ-07,W2125534266,0,claude-subagent,"A 1973 output-inflation tradeoff study, not the unemployment-inflation Phillips curve today."
+t-econ-07,W2320686922,0,claude-subagent,"A theoretical 1967 comment on optimal inflation and unemployment, not evidence on whether the Phillips curve still holds."
+t-econ-07,W3121975725,0,claude-subagent,"About inflation uncertainty regimes, not the Phillips curve trade-off."
+t-econ-07,W3123935426,0,claude-subagent,"Estimates a Phillips curve driven by marginal cost, not the unemployment-inflation tradeoff the question asks about."
+t-econ-07,W3125450854,0,claude-subagent,It proposes a sticky-information model and does not test the unemployment-inflation tradeoff.
+t-econ-08,W1587744912,0,claude-subagent,It reviews monetary policy effects and says nothing about dating recessions.
+t-econ-08,W1978975086,0,claude-subagent,"About credit and the costs of recessions, not how recession start and end dates are determined."
+t-econ-08,W2022314986,1,claude-subagent,Covers regime-switching models used for detecting business cycle turning points and recessions.
+t-econ-08,W2074812030,1,claude-subagent,Regime-switching model proposed as an objective criterion for dating recessions.
+t-econ-08,W2765638419,0,claude-subagent,"About potential output revisions after recessions, not dating recessions."
+t-econ-08,W3121786260,0,claude-subagent,It estimates fiscal multipliers in recessions and does not explain dating recessions.
+t-econ-08,W3123675599,0,claude-subagent,"About consequences of financial crises, not dating recessions."
+t-fin-01,W2061369663,1,claude-subagent,Compares covariance estimators including Ledoit-Wolf shrinkage for out-of-sample minimum-variance portfolios.
+t-fin-01,W2163969674,1,claude-subagent,It shows how estimation error in the sample-based mean-variance model hurts out-of-sample performance and evaluates remedies.
+t-fin-01,W2555763236,1,claude-subagent,Addresses estimation error in sample-based portfolios and covariance shrinkage and regularization to improve out-of-sample performance.
+t-fin-01,W3122780569,1,claude-subagent,Explains instability of covariance-based quadratic optimizers out of sample and proposes a more robust alternative.
+t-fin-01,W7214456038,1,claude-subagent,It proposes covariance shrinkage to improve out-of-sample portfolio performance.
+t-fin-02,W1829764747,0,claude-subagent,Empirical stochastic-volatility pricing bias study; does not derive the European call price or explain its assumptions.
+t-fin-02,W1966926926,0,claude-subagent,"It is about model-free implied volatility, not deriving the call price and its assumptions."
+t-fin-02,W2064978316,0,claude-subagent,It derives a stochastic-volatility option formula rather than explaining the standard European call derivation and its assumptions.
+t-fin-02,W2091205586,0,claude-subagent,"Concerns default risk in corporate bond coupons, not derivation of European call prices."
+t-fin-02,W2148080284,0,claude-subagent,"Stochastic-volatility option pricing, not a derivation of the basic European call price and assumptions."
+t-fin-02,W2157858527,0,claude-subagent,"Stochastic volatility option pricing, not a basic derivation of European call pricing and its assumptions."
+t-fin-03,W2098612888,1,claude-subagent,Textbook covering derivative valuation and Monte Carlo simulation.
+t-fin-03,W2157858527,1,claude-subagent,Shows Monte Carlo simulation for pricing options under stochastic volatility.
+t-fin-03,W2179356764,0,claude-subagent,"A nonparametric state-price density estimator, not Monte Carlo option pricing."
+t-fin-03,W2883128068,0,claude-subagent,"Deep BSDE solver for swaptions, does not explain Monte Carlo option pricing."
+t-fin-04,W1973572831,0,claude-subagent,A day-end price anomaly says nothing about volatility clustering or modelling it.
+t-fin-04,W2108032253,0,claude-subagent,"Concerns the information content of trades via a VAR, not volatility clustering or how to model it."
+t-fin-04,W2134807435,0,claude-subagent,"Intertemporal asset pricing theory, not volatility clustering."
+t-fin-04,W2139080644,0,claude-subagent,Documents price-volume relations and conditional volatility but does not explain or model volatility clustering.
+t-fin-04,W2166536772,0,claude-subagent,It models jumps in prices and volatility rather than volatility clustering (e.g. GARCH).
+t-fin-04,W3123598380,0,claude-subagent,It tests the random walk hypothesis with variance ratios and does not explain or model volatility clustering.
+t-fin-04,W3123753686,0,claude-subagent,"About long-term abnormal returns after corporate events, not volatility clustering or its modelling."
+t-fin-04,W3124640994,0,claude-subagent,"About institutional investors and equity prices, not volatility clustering."
+t-fin-04,W4225884093,0,claude-subagent,"Optimal execution under regime switching, not volatility clustering."
+t-fin-05,W2066815740,1,claude-subagent,"Uses realized semivariances from high-frequency data, illustrating realized volatility estimation and forecasting."
+t-fin-05,W2140585983,1,claude-subagent,It develops the econometrics of realized volatility from intraday data.
+t-fin-05,W2155804346,1,claude-subagent,"Econometric theory of realized covariation from high frequency data, covering realized volatility measures."
+t-fin-05,W3121364726,1,claude-subagent,Foundational paper on realized volatility from high-frequency data.
+t-fin-05,W3121487129,1,claude-subagent,It develops a realized volatility estimator for noisy high-frequency data.
+t-fin-05,W3121532596,1,claude-subagent,Realized kernels for volatility estimation from high-frequency data.
+t-fin-05,W7215032844,1,claude-subagent,Concerns realized covariance from high-frequency data and testing realized volatility models.
+t-fin-06,W2015800048,1,claude-subagent,It tests which macroeconomic risk factors are priced in stock returns beyond the market.
+t-fin-06,W2104204963,1,claude-subagent,Multifactor model explaining cross-sectional stock returns beyond market risk.
+t-fin-06,W2113305199,1,claude-subagent,It shows that factors beyond the market explain cross-sectional return differences.
+t-fin-06,W2149170345,0,claude-subagent,It links size and book-to-market factors in earnings to returns but does not really explain which factors drive average returns.
+t-fin-06,W3121786372,0,claude-subagent,"Narrow paper on a financial constraints factor, not a general explanation of cross-sectional return factors."
+t-fin-06,W3124154869,1,claude-subagent,Examines size and book-to-market characteristics explaining cross-sectional returns beyond the market.
+t-fin-06,W3125591525,0,claude-subagent,"Studies one specific factor (media coverage), not an overview of factors explaining average returns."
+t-fin-07,W2000062594,0,claude-subagent,Does not help answer the question from title and abstract.
+t-fin-07,W2004818833,0,claude-subagent,"A theoretical default correlation model, not how banks estimate default probabilities."
+t-fin-07,W2008301397,1,claude-subagent,Explains and evaluates the Merton distance-to-default model for estimating default probability.
+t-fin-07,W2139245512,0,claude-subagent,"Models firm default intensity from bond prices, not how banks estimate borrower default probability."
+t-fin-07,W2165053060,0,claude-subagent,"It addresses default correlation and latent factors, not estimating a borrower's default probability."
+t-fin-07,W2788025656,1,claude-subagent,"Builds and compares models that predict loan default probability, directly answering how default probability is estimated."
+t-fin-07,W4312571121,0,claude-subagent,"Sovereign default probabilities from CDS, not how banks estimate borrower default."
+t-fin-07,W4390195768,1,claude-subagent,Explains using Altman's bankruptcy prediction framework to estimate a firm's default probability for lending decisions.
+t-fin-08,W3122944446,1,claude-subagent,It shows media tone predicts stock market movements.
+t-fin-08,W3123118666,0,claude-subagent,"It models volatility response to returns-based news, not textual tone predicting returns."
+t-fin-08,W3123993840,0,claude-subagent,"About information uncertainty and price continuation, not the tone of news or social media."
+t-fin-08,W3125591525,0,claude-subagent,"Studies the amount of media coverage, not the tone of news or social media."
+t-fin-08,W3126053622,1,claude-subagent,Tests whether the sentiment of online posts predicts stock volatility and returns.
+t-fin-08,W7214797244,1,claude-subagent,Survey of whether news and social media sentiment predicts returns.
+t-ml-01,W139374846,0,claude-subagent,"It is about cross-validated pruning of a single tree, not why ensembles beat a deep tree."
+t-ml-01,W1930624869,1,claude-subagent,Explains how combining many trees built in random subspaces improves accuracy and generalisation over a single tree.
+t-ml-01,W2016023958,0,claude-subagent,Introduces single trees only and does not explain why ensembles beat a deep tree.
+t-ml-01,W2016352379,0,claude-subagent,"Tree bagging with clustering, does not explain why ensembles beat single trees."
+t-ml-01,W2024046085,1,claude-subagent,Explains statistically why boosting combinations of trees outperform single classifiers.
+t-ml-01,W2096451472,0,claude-subagent,It compares AUC and accuracy as evaluation measures and says nothing about ensembles of trees.
+t-ml-01,W2113242816,1,claude-subagent,Random subspace forests explain why combining trees improves generalization over single trees.
+t-ml-01,W2117085409,0,claude-subagent,"Empirical comparison of ensemble methods, does not explain why ensembles beat a single tree."
+t-ml-01,W4306309329,0,claude-subagent,"It is about optimizing single sparse weighted trees, not why ensembles beat a single tree."
+t-ml-03,W2040615655,0,claude-subagent,"Cross-validation error estimation, but nothing on splitting when also tuning hyperparameters."
+t-ml-03,W2765525760,0,claude-subagent,"Cross-validation for Gaussian process hyperparameters, not a data splitting scheme for tuning plus error estimation."
+t-ml-03,W2896236534,0,claude-subagent,"It is about oversampling inside cross-validation for imbalanced data, not splitting for hyperparameter tuning."
+t-ml-03,W3021503072,0,claude-subagent,"Oversampling vs undersampling study, not data splitting for tuning and error estimation."
+t-ml-03,W4226017353,1,claude-subagent,It gives guidance on how to split data into training and test sets.
+t-ml-03,W4323076561,0,claude-subagent,"It concerns tuning metrics for causal estimators, not general data splitting for out-of-sample error with tuning."
+t-ml-03,W4415320529,0,claude-subagent,"Physics-informed Gaussian process parameter estimation, not data splitting for hyperparameter tuning."
+t-ml-04,W2150165932,1,claude-subagent,Proposes a method to explain individual predictions of any classifier.
+t-ml-04,W2597603852,0,claude-subagent,Influence functions trace predictions to training points rather than explaining which features drove a prediction.
+t-ml-04,W2606462007,1,claude-subagent,"Proposes a model-agnostic perturbation framework explaining black-box predictions, though image-focused."
+t-ml-04,W2923915248,1,claude-subagent,Explains Shapley-value explanations of individual predictions and handles dependent features.
+t-ml-04,W2981836045,0,claude-subagent,"A black-box versus white-box overview, not methods for explaining individual predictions."
+t-ml-04,W2994120362,1,claude-subagent,Introduces a local rule and counterfactual explanation method for individual black-box predictions.
+t-ml-04,W3176714582,1,claude-subagent,It covers LIME-style local explanations of individual black-box predictions.
+t-ml-04,W3200880768,1,claude-subagent,"Evaluates SHAP and LIME, two methods for explaining individual predictions of black-box models."
+t-ml-05,W1930624869,0,claude-subagent,Introduces random decision forests but says nothing about feature importance.
+t-ml-05,W2052825782,0,claude-subagent,Introduces survival forests and does not address feature importance for random forests.
+t-ml-05,W2059989526,0,claude-subagent,It analyses variance of purely random forests and does not cover feature importance.
+t-ml-05,W2084714454,0,claude-subagent,It extends random forests to multiple responses and does not explain variable importance measures.
+t-ml-05,W3013330736,0,claude-subagent,"Introduces an rforest Stata command, and the abstract does not mention feature importance."
+t-ml-05,W3126673261,1,claude-subagent,Compares feature importance measures including random forest importances.
+t-ml-05,W4385681410,0,claude-subagent,"About importance for causal forests, not general random forest feature importance."
+t-ml-06,W1970261191,0,claude-subagent,"Review of class imbalance, not probability calibration."
+t-ml-06,W1973682096,0,claude-subagent,It argues simple classifiers are nearly as good and does not address probability calibration.
+t-ml-06,W2012942264,1,claude-subagent,Directly addresses calibrating classifier scores into accurate probability estimates.
+t-ml-06,W2098021754,0,claude-subagent,"Bayes error estimation, not probability calibration."
+t-ml-06,W2099454382,0,claude-subagent,It reviews ensembles for class imbalance and does not address probability calibration.
+t-ml-06,W2101807845,0,claude-subagent,"About balanced accuracy, not probability calibration."
+t-ml-06,W2104094955,0,claude-subagent,"Domain adaptation theory, not probability calibration."
+t-ml-06,W2217007515,0,claude-subagent,"It addresses probability bias caused by undersampling, not the general fix for an overconfident classifier."
+t-ml-07,W2053691501,0,claude-subagent,"Cluster event-log prediction, not remaining useful life from sensor data."
+t-ml-07,W2094924503,0,claude-subagent,It classifies failure events from supercomputer logs rather than estimating remaining run time from sensor data.
+t-ml-07,W2114106396,1,claude-subagent,It predicts remaining bearing life from vibration sensor data with neural networks.
+t-ml-07,W2782932266,0,claude-subagent,"Forecasting with missing smart-meter data, not remaining useful life of machines."
+t-ml-07,W3006585575,1,claude-subagent,Proposes an LSTM-attention model predicting machine remaining useful life from sensor data.
+t-ml-07,W3025035827,0,claude-subagent,"Predicts cloud task failures from logs, not remaining useful life from machine sensor data."
+t-ml-07,W3043657149,0,claude-subagent,Does not help answer the question from title and abstract.
+t-ml-07,W4311358050,1,claude-subagent,"Predicts remaining useful life of machinery from multi-sensor data with an LSTM, directly answering the question."
+t-ml-07,W4401757917,1,claude-subagent,Predicts remaining useful life of machines from sensor data with RNNs.
+t-ml-08,W2013206978,0,claude-subagent,Evaluates density forecasts for risk models and does not show how to get prediction intervals from ML regressors.
+t-ml-08,W2060050130,0,claude-subagent,It discusses model uncertainty narrowing prediction intervals but does not show how to get them from ML regressors.
+t-ml-08,W2069119359,0,claude-subagent,"Gives confidence intervals for coefficients in high-dimensional linear models, not prediction intervals for ML regression."
+t-ml-08,W2136464549,0,claude-subagent,"About break-point regression, not prediction intervals for ML models."
+t-ml-08,W2171642892,0,claude-subagent,"About penalised regression for risk models with few events, not prediction intervals from ML regression."
+t-ml-08,W2420245003,0,claude-subagent,"It covers model-agnostic explanations (LIME), not prediction intervals."
+t-ml-08,W3187359107,1,claude-subagent,It presents a method for obtaining prediction intervals from regression models.
+t-ml-08,W7161912148,1,claude-subagent,Presents tree-based methods that produce predictive intervals and distributions from ML regression.
+t-stat-01,W1863440143,1,claude-subagent,Covers hurdle and zero-inflated count regression in R with medical visit data.
+t-stat-01,W2024761771,1,claude-subagent,"Explains Poisson, overdispersed Poisson and negative binomial regression as alternatives to OLS for counts."
+t-stat-01,W2033374689,0,claude-subagent,Does not help answer the question from title and abstract.
+t-stat-01,W2039493274,0,claude-subagent,"Dose-response with polynomials and splines, not count models with excess zeros."
+t-stat-01,W2074703669,0,claude-subagent,"About prognostic Cox model strategies, not count regression with excess zeros."
+t-stat-01,W2119634512,1,claude-subagent,Zero-inflated Poisson regression directly addresses count outcomes with excess zeros.
+t-stat-01,W2133992176,1,claude-subagent,"An introduction to Poisson, negative binomial and excess-zero models for count outcomes."
+t-stat-01,W2152701363,0,claude-subagent,"Robust regression, not models for zero-heavy count outcomes."
+t-stat-01,W2157355630,0,claude-subagent,"Reviews flexible models for survival and binary outcomes, not count data with excess zeros."
+t-stat-02,W1974268958,1,claude-subagent,Covers multilevel modelling of nested school and student data and avoiding independence assumptions.
+t-stat-02,W2090330784,0,claude-subagent,"It is about choosing the number of classes in mixture models, not multilevel modelling."
+t-stat-02,W2336254838,0,claude-subagent,"It covers latent class predictors in regression mixtures, not multilevel models for nested students."
+t-stat-02,W2787362478,0,claude-subagent,A KNN/ANN classification of student results that ignores the nested structure of the data.
+t-stat-02,W3015351929,0,claude-subagent,"About resampling for imbalanced student performance prediction, not multilevel modelling."
+t-stat-02,W4316469706,0,claude-subagent,"Class imbalance sampling paper, not multilevel modelling."
+t-stat-02,W4392202731,0,claude-subagent,"LLM automatic scoring, not multilevel modelling of nested data."
+t-stat-03,W1990420052,1,claude-subagent,P-splines with a difference penalty and criteria for choosing the penalty parameter directly answer how to set smoothness.
+t-stat-03,W2018105224,0,claude-subagent,"Asymptotic theory of smooth backfitting, not about choosing the amount of smoothing."
+t-stat-03,W2059571939,0,claude-subagent,"STAR time series models, not choosing smoothness for a nonlinear age effect."
+t-stat-03,W2109785413,1,claude-subagent,It presents a criterion for choosing the smoothing parameter in nonparametric regression.
+t-stat-03,W2131254103,0,claude-subagent,Trajectory spline smoother for motion data does not address choosing smoothness for an age effect.
+t-stat-03,W2136326182,1,claude-subagent,Covers choosing smoothing via penalized likelihood and equivalent degrees of freedom for spline curves over age.
+t-stat-03,W2140308441,0,claude-subagent,It describes the construction of low-rank thin plate smoothers and does not address choosing the degree of smoothness.
+t-stat-03,W2141232370,0,claude-subagent,"Bayesian nonlinear mixed model, does not address choosing smoothness of a curve."
+t-stat-03,W2593643174,1,claude-subagent,It explains how smoothing parameters for penalised spline smooths are estimated and selected.
+t-stat-04,W1969415786,0,claude-subagent,It is about spike and slab selection and does not compare ridge and lasso under correlated predictors.
+t-stat-04,W2119862467,0,claude-subagent,Brief lasso retrospective does not compare ridge and lasso under correlated predictors.
+t-stat-04,W2122825543,1,claude-subagent,Elastic net compares to lasso and handles correlated predictors via grouping effect.
+t-stat-04,W2135046866,1,claude-subagent,"Introduces the lasso and compares its properties with ridge regression, useful for the ridge versus lasso question."
+t-stat-04,W2140514146,0,claude-subagent,Does not help answer the question from title and abstract.
+t-stat-04,W2610955137,0,claude-subagent,Adaptive ridge for fixed-effects selection in mixed models does not explain ridge versus lasso under correlated predictors.
+t-stat-04,W4393399740,0,claude-subagent,Studies ridge with a variance profile and does not compare ridge with lasso under correlated predictors.
+t-stat-04,W7170042287,0,claude-subagent,"Robust gamma ridge estimator, does not compare ridge and lasso."
+t-stat-04,W7222885122,0,claude-subagent,A lasso plus random forest hybrid does not compare ridge and lasso under correlated predictors.
+t-stat-05,W2043432627,0,claude-subagent,Proposes annealing MCMC samplers and does not give convergence diagnostics.
+t-stat-05,W2049882758,1,claude-subagent,Textbook on MCMC including a chapter on convergence diagnostics.
+t-stat-05,W2079374698,1,claude-subagent,Proposes a diagnostic for assessing MCMC convergence and mixing and compares it with other diagnostics.
+t-stat-05,W2093223772,1,claude-subagent,It gives methods for monitoring convergence of multiple MCMC chains.
+t-stat-05,W2102862543,1,claude-subagent,It reviews and compares MCMC convergence diagnostics and gives practical recommendations.
+t-stat-05,W2136796925,0,claude-subagent,"Theory and methods of MCMC sampling, but the abstract does not address diagnosing convergence."
+t-stat-05,W2920804790,1,claude-subagent,Presents improved R-hat convergence diagnostics for MCMC with practical recommendations.
+t-stat-05,W2976194262,1,claude-subagent,Review of MCMC convergence diagnostics and stopping rules.
+t-stat-06,W1964475341,1,claude-subagent,"Covers propensity-score matching for estimating treatment effects from observational data, with analysis guidelines."
+t-stat-06,W2036193982,1,claude-subagent,An introduction to propensity score methods for estimating treatment effects from confounded observational data.
+t-stat-06,W2111635289,1,claude-subagent,Explains propensity-score matching for estimating treatment effects from observational data.
+t-stat-06,W2127008730,0,claude-subagent,"Optimal treatment regimes from longitudinal data, not basic confounding adjustment for treatment effects."
+t-stat-06,W2144168223,1,claude-subagent,It is a tutorial on propensity score methods for estimating treatment effects from observational data.
+t-stat-06,W2164498941,1,claude-subagent,Propensity score matching and stratification to balance treated and untreated groups in observational data.
+t-stat-06,W2616141209,0,claude-subagent,Compares observational studies with RCTs but does not explain methods to adjust for treated/untreated differences.
+t-stat-06,W4244207817,0,claude-subagent,"It handles missing treatment observability with bounds, not confounded observational treatment effect estimation."
+t-stat-06,W4327923959,0,claude-subagent,Specialised deep representation method for treatment effects; not an accessible explanation of the general approach.
+t-stat-06,W4403160013,0,claude-subagent,"It is a specialised distributional DiD estimator, not a general approach for confounded observational treatment comparisons."
+t-stat-07,W4404352839,0,claude-subagent,It is about variance-reduced conformal training and does not explain the coverage guarantee itself.
+t-stat-07,W7127559471,0,claude-subagent,"A software library description, not an explanation of conformal coverage guarantees."
+t-stat-08,W1971421925,1,claude-subagent,Presents a method for detecting community structure in networks.
+t-stat-08,W2047940964,1,claude-subagent,"Presents an algorithm for detecting communities in networks, directly answering the question."
+t-stat-08,W2074617510,1,claude-subagent,Community detection framework via quality functions for tightly connected node groups.
+t-stat-08,W2089458547,1,claude-subagent,Presents a fast algorithm for detecting community structure in networks.
+t-stat-08,W2095293504,1,claude-subagent,Presents community detection algorithms for finding densely connected groups of nodes.
+t-stat-08,W2118608338,1,claude-subagent,Community detection algorithm for finding densely connected node groups in networks.
+t-stat-08,W2146591355,1,claude-subagent,It studies identifying communities of densely connected nodes in large networks.
+t-stat-08,W2242741989,1,claude-subagent,"Presents an algorithm for finding communities (densely connected node groups) in networks, with a definition of what communities are."
+t-stat-08,W2470861207,1,claude-subagent,Presents a method for clustering networks into densely connected groups.

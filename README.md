@@ -12,9 +12,9 @@ that must cite the papers it used, or say that the database has nothing relevant
 built the way a company would build an internal AI system over its own documents: a data
 pipeline, a database, an HTTP API, a chat UI, a tool for an AI assistant, a statistical
 evaluation of retrieval quality on a held-out test set, and a cloud deployment on Azure.
-The current corpus has 7,186 papers in statistics, econometrics, machine learning, deep
-learning, LLMs and agents, economics, finance and cloud infrastructure: 7,163 from the
-initial download, 20 added by the first weekly refresh and 3 by the first cloud refresh.
+The corpus the evaluation ran on has 7,205 papers in statistics, econometrics, machine
+learning, deep learning, LLMs and agents, economics, finance and cloud infrastructure:
+7,162 from the initial download and 43 added by three weekly refreshes (October 2026).
 
 **Stack:** Python · PostgreSQL + pgvector · FastAPI · LangChain · LangGraph · MCP · Ollama · Groq · Streamlit · n8n · Docker · GitHub Actions · Azure Container Apps · Azure Database for PostgreSQL
 

@@ -112,8 +112,9 @@ flowchart LR
 
 ## Features
 
-Every behaviour can be switched in `config/syllabus.yaml`; the defaults are the best
-settings measured. Full details: [docs/features.md](docs/features.md).
+Every behaviour can be switched in `config/syllabus.yaml`; the defaults are the settings
+that did best on the development set (the reranker's gain there did not hold up on the
+held-out test set, see [Evaluation](#evaluation)). Full details: [docs/features.md](docs/features.md).
 
 - **Credibility rules**: peer-reviewed venues (CWTS core list), trusted preprint servers
   only, no open-upload repositories such as Zenodo, real abstracts (30+ words), English, no retracted papers.
@@ -235,8 +236,9 @@ On the 34 development questions:
 The hits match `scripts/08_pooled_evaluate.py`; its MRR (0.76 and 0.64) counts the top 10.
 Per-question results of both runs: [public LangSmith comparison](https://smith.langchain.com/public/aa3364a7-4317-4d2f-8e36-da216e628ed5/d/compare?selectedSessions=c11bfd89-8bcb-4010-8605-708c0a4fc8f5,d8bf79e5-dfd8-4063-aef8-54e26d2595fd).
 The answer experiment asks the Groq model whether every claim in an answer is supported by
-the cited papers: 10/10 answers grounded. The judge is the model that wrote the answers and
-judges whole answers, so it is more lenient than the per-citation check above.
+the cited papers: 9/10 answers grounded in the latest run (December 2026). The judge is the
+model that wrote the answers and judges whole answers, so it is more lenient than the
+per-citation check in [eval/README.md](eval/README.md) and than the blind Claude judge above.
 
 With tracing on, every request is one trace with separate runs for vector search, reranking
 and the LLM call (tokens, and cost at Groq's list price), tagged with the model, git commit

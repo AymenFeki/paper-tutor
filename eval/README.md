@@ -85,13 +85,16 @@ so these are lower bounds:
 
 What this shows:
 
-- **The reranker helps**: it finds a relevant paper in the top 5 for 30 of 34 questions
-  (vector search: 25) and ranks it higher (MRR 0.76 vs 0.64). This is why it is on.
+- **The reranker looked better here**: it finds a relevant paper in the top 5 for 30 of 34
+  questions (vector search: 25) and ranks it higher (MRR 0.76 vs 0.64). This is why it was
+  switched on. On the held-out test set the gain did not hold up (hit@5 +0.019, 95% CI
+  [−0.031, 0.069]; see [report/report.md](report/report.md)).
 - **Hybrid search hurts on its own** (MRR 0.64 → 0.50): full-text search pushes up papers
   that share words with the question but answer something else. On top of the
   reranker it adds nothing (0.72 vs 0.76), so it stays off.
-- The intervals still overlap: with 34 questions the reranker's gain is a clear signal,
-  but the close variants cannot be ranked against each other.
+- The intervals overlap: with 34 questions even the reranker's gain is not significant
+  (exact McNemar p = 0.125, power 0.32), and the close variants cannot be ranked against
+  each other.
 - The bge-small and Qwen3 rows still have 14 and 16 unjudged top-5 papers (the 6 newer
   questions were never pooled for them), so their numbers may be a little too low.
 

@@ -109,7 +109,7 @@ def passes_threshold(paper, short_query, settings):
 
     Short keyword queries are judged by the reranker score: their embedding similarity is about
     the same for on- and off-topic queries. Longer questions are judged by the similarity, which
-    separates them better than the reranker score does (see README, Evaluation).
+    separates them better than the reranker score does (see eval/README.md, thresholds).
     """
     if short_query:
         return paper["rerank_score"] >= settings["min_rerank_score_short"]

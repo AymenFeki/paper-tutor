@@ -4,11 +4,20 @@
 
 ## Evaluation and answers
 
-- **Most relevance judgments come from an LLM.** 75 of 444 are human; a hand-checked
-  sample agreed 19/20 with the LLM labels, but the set is still small (34 questions).
+- **Relevance labels come from an LLM.** All 1,210 labels of the held-out test set are
+  LLM-generated (blind Claude subagents) and not yet validated by a human
+  (`scripts/20_label.py` collects human labels). On the development set, 75 of 444
+  judgments are human; a hand-checked sample agreed 19/20 with the LLM labels.
+- **The answer verdicts come from two LLM judges that agree only moderately** (kappa 0.34,
+  95% CI [0.10, 0.56]); neither is a reference ([eval/report/report.md](../eval/report/report.md)).
+- **The reranker is on without evidence that it helps**: chosen on 34 development
+  questions, its gain did not hold up on 160 held-out queries (hit@5 +0.019, 95% CI
+  [−0.031, 0.069]). It stays on so the deployed retriever is the one that was evaluated.
+- **The test queries were written by an LLM**, not collected from students.
 - **The thresholds were chosen on the queries they are tested on.** 30 new held-out
-  queries (including 5–6 words) are also all answered or refused correctly. But the
-  similarity margin for longer queries is small (0.03–0.05 from the threshold on both
+  queries (including 5–6 words) are also all answered or refused correctly, but the
+  held-out test set found a gap: 4 of 15 academic questions from outside the eight areas
+  are answered from papers that are not relevant. The similarity margin for longer queries is small (0.03–0.05 from the threshold on both
   sets), and a 6-word query with only 2 matching papers in the database is still
   answered (see [eval/README.md](../eval/README.md)).
 - **Citations from the 8B model are not always faithful**, even with the strict prompt,

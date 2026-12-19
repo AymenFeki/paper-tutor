@@ -282,7 +282,8 @@ The most important ones; the full list is in [docs/limitations.md](docs/limitati
 - **Relevance labels come from an LLM.** The 1,210 labels of the test set are not yet
   validated by a human; of the 444 development-set judgments, 75 are human.
 - **The reranker is on by default without evidence that it helps**: on held-out queries
-  its effect on hit@5 is +1.9 points, with an interval from −3 to +7.
+  its effect on hit@5 is +1.9 points, with an interval from −3 to +7. It stays on so that the
+  deployed retriever is the one all reported numbers were measured on.
 - **Citations from the 8B model are not always faithful**, even with the strict prompt,
   and the faithfulness check uses the same 8B model as judge
   ([#7](https://github.com/AymenFeki/paper-tutor/issues/7)).

@@ -178,8 +178,11 @@ embeddings:
       max_seq_length: 512        # same truncation as bge-small; longer inputs run out of memory on MPS
 
 retrieval:
-  # rerank on, hybrid off: with full pooled judgments, reranking raised MRR (0.64 -> 0.76) and
-  # hybrid lowered it (0.64 -> 0.50); see eval/README.md
+  # rerank on: it raised MRR on the 34 development questions (0.62 -> 0.76), but on the 160 held-out
+  # test queries it has no measurable effect (hit@5 +0.019, 95% CI [-0.031, 0.069]; MRR -0.006).
+  # Kept on so the deployed retriever is the one every reported number was measured on; the
+  # reranker model is loaded anyway for short queries (see threshold below). eval/report/report.md
+  # hybrid off: it lowered MRR on the development set (0.64 -> 0.50); see eval/README.md
   hybrid: false                 # also run Postgres full-text search and fuse both rankings (Reciprocal Rank Fusion)
   rrf_k: 60                     # RRF constant: score = sum of 1 / (rrf_k + rank); 60 is the usual default
   rerank: true                 # rescore the candidates with a cross-encoder
